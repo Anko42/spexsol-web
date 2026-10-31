@@ -9,7 +9,7 @@ Company ID (IČO): 57004196. VAT ID (DIČ): 2122528089.
 
 - [Home](https://spexsol.sk/en): services, offer, FAQ, contact form
 - [Products & partnerships](https://spexsol.sk/en/products): apps and websites built, past collaborations
-- [Case studies](https://spexsol.sk/en/case-studies): concept case studies showing problem framing and solution design
+- [Case studies](https://spexsol.sk/en/case-studies): one internal AI assistant in production (JARVIS) plus concept case studies showing problem framing and solution design
   - [FieldFlow](https://spexsol.sk/en/case-studies/fieldflow): concept (not a delivered product) for turning photographed field service reports into structured, human-reviewed records with AI-assisted extraction. Status: Concept / Planned MVP. No client, no measured results.
   - [InvoiceFlow](https://spexsol.sk/en/case-studies/invoiceflow): concept (not a delivered product) for collecting supplier invoices in one place, extracting key fields with AI assistance and routing them through human approval. Status: Concept / Planned MVP. No client, no measured results.
   - [QuoteFlow](https://spexsol.sk/en/case-studies/quoteflow): concept (not a delivered product) for building B2B quotes from templates with agreed pricing rules, manager approval of exceptions and versioned proposals. Status: Concept / Planned MVP. No client, no measured results.

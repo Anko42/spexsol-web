@@ -7,6 +7,7 @@ type Figure = { inputTag: string; outputTag: string; outputStatus?: string; inpu
 
 /** Three-panel schema per concept: input → proposed fields → output. Schematic, not screenshots. Text lives in caseStudies.json `figures`. */
 const CONCEPTS: Record<string, { input: (f: Figure) => ReactNode; output: (f: Figure) => ReactNode }> = {
+  jarvis: { input: (f) => <Chat tag={f.inputTag} />, output: (f) => <Doc tag={f.outputTag} status={f.outputStatus} /> },
   fieldflow: { input: (f) => <Photo tag={f.inputTag} />, output: (f) => <Doc tag={f.outputTag} /> },
   invoiceflow: { input: (f) => <Inbox tag={f.inputTag} />, output: (f) => <Table tag={f.outputTag} cols={4} rows={5} /> },
   quoteflow: { input: (f) => <Catalog tag={f.inputTag} />, output: (f) => <Doc tag={f.outputTag} status={f.outputStatus} /> },
@@ -322,6 +323,16 @@ function Ticket({ tag, steps }: { tag: string; steps?: string[] }) {
 /* ---- Card marks (32×32, 1.5 stroke) ---- */
 
 const MARKS: Record<string, ReactNode> = {
+  // chat bubble feeding a gated tool call: lock before the arrow
+  jarvis: (
+    <>
+      <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h9A2.5 2.5 0 0 1 17 6.5v6a2.5 2.5 0 0 1-2.5 2.5H9l-4 3.5V15H5.5A2.5 2.5 0 0 1 3 12.5z" />
+      <path d="M6.5 8.5h7M6.5 11.5h4.5" strokeWidth="1.2" />
+      <rect x="19" y="16" width="10" height="9" rx="1.5" />
+      <path d="M21.5 16v-2.5a2.5 2.5 0 0 1 5 0V16" />
+      <path d="M24 19.5v2" strokeWidth="1.2" />
+    </>
+  ),
   // photo frame handing off to a document
   fieldflow: (
     <>
