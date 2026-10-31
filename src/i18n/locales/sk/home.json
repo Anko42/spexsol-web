@@ -1,6 +1,6 @@
 {
   "hero": {
-    "titleBefore": "Stále riadite firmu cez",
+    "titleBefore": "Stále sa pri riadení firmy spoliehate na",
     "words": [
       "Excel",
       "papiere",
@@ -8,10 +8,10 @@
       "kopírovanie"
     ],
     "titleAfter": "?",
-    "titleFull": "Stále riadite firmu cez Excel a papiere?",
-    "subtitle": "Nahradíme ich aplikáciami, automatizáciami a AI, ktoré sedia na to, ako pracujete — navrhne, postaví a podporí ich jeden inžinier, s ktorým hovoríte priamo.",
-    "cta": "Opíšte váš projekt",
-    "ctaSecondary": "Čo staviame",
+    "titleFull": "Stále sa pri riadení firmy spoliehate na Excel a papiere?",
+    "subtitle": "Nahradíme ich aplikáciami, automatizáciou a AI podľa toho, ako pracujete. Všetko navrhne, vyvinie a bude podporovať jeden vývojár, s ktorým komunikujete priamo.",
+    "cta": "Opíšte svoj projekt",
+    "ctaSecondary": "Pozrite si, čo vyvíjame",
     "note": "Odpoveď do 1 pracovného dňa",
     "widget": {
       "title": "Ukážkový projekt",
@@ -30,22 +30,22 @@
   "ceo": {
     "name": "Andrej Skalický",
     "role": "Zakladateľ",
-    "tagline": "Staviam spoľahlivé systémy a nástroje pre produktové tímy.",
+    "tagline": "Vyvíjam spoľahlivé systémy a nástroje pre produktové tímy.",
     "email": "skalicky@spexsol.sk",
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
   "contact": {
     "title": "Ozvite sa",
-    "subtitle": "Napíšte, čo staviate. Nezáväzne, odpovieme do jedného pracovného dňa.",
+    "subtitle": "Napíšte nám, čo potrebujete vyriešiť. Odpovieme do jedného pracovného dňa. Nezáväzne.",
     "fullName": "Celé meno",
     "fullNamePlaceholder": "Jana Kováčová",
-    "email": "Email",
+    "email": "E-mail",
     "emailPlaceholder": "jana@firma.sk",
     "phone": "Telefón (nepovinné)",
     "phonePlaceholder": "+421 900 000 000",
     "company": "Spoločnosť (nepovinné)",
     "companyPlaceholder": "Vaša firma",
-    "topic": "O čo ide",
+    "topic": "Čo vás zaujíma",
     "topics": {
       "mvp": "MVP",
       "product": "Produkt",
@@ -53,32 +53,32 @@
       "ai": "AI",
       "advisory": "Konzultácia",
       "other": "Iné",
-      "retainer": "Mesačne"
+      "retainer": "Mesačná spolupráca"
     },
     "brief": "Čo potrebujete",
     "briefPlaceholder": "Pár riadkov o vašom projekte…",
     "privacy": {
-      "labelBefore": "Prečítal som si ",
-      "linkText": "zásady ochrany osobných údajov",
+      "labelBefore": "Potvrdzujem prečítanie ",
+      "linkText": "zásad ochrany osobných údajov",
       "labelAfter": " a súhlasím s nimi.",
-      "error": "Prosím, potvrďte zásady ochrany osobných údajov"
+      "error": "Potvrďte súhlas so zásadami ochrany osobných údajov"
     },
     "errors": {
-      "nameRequired": "Zadajte prosím svoje meno",
-      "emailInvalid": "Zadajte platnú emailovú adresu",
+      "nameRequired": "Zadajte svoje meno",
+      "emailInvalid": "Zadajte platnú e-mailovú adresu",
       "phoneInvalid": "Zadajte platné telefónne číslo",
-      "messageTooShort": "Správa musí mať aspoň 10 znakov",
-      "messageRequired": "Napíšte prosím krátku správu"
+      "messageTooShort": "Napíšte správu s aspoň 10 znakmi",
+      "messageRequired": "Napíšte krátku správu"
     },
-    "submit": "Odoslať",
+    "submit": "Odoslať správu",
     "submitting": "Odosiela sa…",
-    "success": "Ďakujeme — správa dorazila. Ozveme sa do jedného pracovného dňa.",
-    "errorFallback": "Správu sa nepodarilo odoslať. Skúste znova alebo napíšte na skalicky@spexsol.sk.",
+    "success": "Ďakujeme za správu. Ozveme sa do jedného pracovného dňa.",
+    "errorFallback": "Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na skalicky@spexsol.sk.",
     "replyNote": "Odpoveď do 1 pracovného dňa"
   },
   "products": {
     "title": "Naša práca",
-    "description": "Aplikácie a weby, ktoré sme postavili. Pozrite si, čo dodávame.",
+    "description": "Aplikácie a weby, ktoré sme vytvorili. Pozrite si naše projekty.",
     "cta": "Pozrieť produkty"
   },
   "services": {
@@ -86,7 +86,7 @@
       "title": "MVP za pár týždňov",
       "description": "Prvá verzia, za ktorú reálny zákazník zaplatí. Web a iOS, 4 až 8 týždňov, rozsah dohodnutý vopred.",
       "deliverables": [
-        "Písomný zoznam na prvý mesiac",
+        "Písomný plán na prvý mesiac",
         "Prvá verzia na webe alebo iOS",
         "TestFlight a App Store",
         "Analytika od prvého dňa",
@@ -105,7 +105,7 @@
     },
     "automation": {
       "title": "Automatizácie a skripty",
-      "description": "Koniec s Excelom. Interné nástroje, procesy a integrácie šité na to, ako naozaj pracujete.",
+      "description": "Menej ručnej práce v tabuľkách. Interné nástroje, automatizácia procesov a integrácie prispôsobené tomu, ako pracujete.",
       "deliverables": [
         "Analýza procesov",
         "Skripty a integrácie",
@@ -114,20 +114,20 @@
       ]
     },
     "ai": {
-      "title": "AI integrácie",
-      "description": "LLM funkcie, ktoré majú zmysel — agenti, RAG a štruktúrované výstupy, nie ukážky.",
+      "title": "Integrácie AI",
+      "description": "Praktické funkcie s jazykovými modelmi: AI agenti, vyhľadávanie vo vašich dokumentoch (RAG) a štruktúrované výstupy.",
       "deliverables": [
         "Posúdenie využitia",
         "RAG / agenti",
         "Štruktúrované výstupy",
-        "Monitoring nákladov a kvality"
+        "Sledovanie nákladov a kvality"
       ]
     },
     "advisory": {
       "title": "Konzultácie a audity",
       "description": "Druhý pohľad na architektúru, kód a rozhodnutia, ktoré za nimi stoja.",
       "deliverables": [
-        "Code review",
+        "Kontrola kódu",
         "Audit architektúry",
         "Písomná správa",
         "Následný hovor"
@@ -145,12 +145,12 @@
   },
   "work": {
     "title": "Produkty a prípadové štúdie",
-    "subtitle": "Produkty sú hotové aplikácie, ktoré sami vyvíjame a prevádzkujeme. Prípadové štúdie sú koncepty, ktoré ukazujú, ako pristupujeme k problému, plus jeden interný systém v produkcii — nie práca dodaná klientom.",
+    "subtitle": "Vyvíjame a prevádzkujeme vlastné aplikácie. V prípadových štúdiách ukazujeme návrhy riešení a jeden interný systém v prevádzke. Pri každom uvádzame jeho stav; nejde o projekty dodané klientom.",
     "all": "Všetky prípadové štúdie"
   },
   "studio": {
     "title": "S kým budete pracovať",
-    "body": "SpexSol je zámerne malé štúdio. Hovoríte priamo s človekom, ktorý píše kód — žiadni account manažéri, žiadne odovzdávanie."
+    "body": "SpexSol je zámerne malé štúdio. Komunikujete priamo s človekom, ktorý píše kód, bez sprostredkovateľov a odovzdávania zadania medzi ľuďmi."
   },
   "figures": {
     "product": {
@@ -185,23 +185,23 @@
     }
   },
   "offer": {
-    "heading": "Ako sa dá s nami pracovať",
+    "heading": "Ako môžeme spolupracovať",
     "lead": "Neúčtujeme hodiny. Dohodneme sa na rozsahu a cene vopred, podľa toho, čo potrebujete.",
     "monthly": {
       "tag": "Dlhodobo",
-      "title": "Mesačné partnerstvo",
-      "description": "Pracujeme na vašom zozname priorít, hotové zmeny vidíte pravidelne. Čo je prvé, rozhodujete vy.",
+      "title": "Mesačná spolupráca",
+      "description": "Pracujeme podľa vašich priorít a pravidelne vám ukazujeme hotové zmeny. O poradí úloh rozhodujete vy.",
       "points": [
-        "Priority meníte podľa toho, čo sa naučíte",
-        "Jeden inžinier s AI nástrojmi, bez prostredníkov",
-        "Predplatné pozastavíte alebo ukončíte kedykoľvek"
+        "Priority upravujete podľa nových zistení",
+        "Jeden vývojár s nástrojmi AI, bez sprostredkovateľov",
+        "Spoluprácu môžete pozastaviť alebo ukončiť každý mesiac"
       ],
       "cta": "Chcem mesačnú spoluprácu"
     },
     "fixed": {
       "tag": "Jednorazovo",
       "title": "Projekt za pevnú cenu",
-      "description": "Hodí sa, keď viete, čo chcete. Ak ešte nie, začneme auditom a písomným plánom. Potom rozsah, jedna cena, dodávka.",
+      "description": "Vhodné, keď máte jasnú predstavu. Ak ju ešte nemáte, začneme auditom a písomným plánom. Potom dohodneme rozsah, pevnú cenu a termín dodania.",
       "points": [
         "Rozsah a termín písomne, jedna cena",
         "Priebežné ukážky počas vývoja",
@@ -215,15 +215,15 @@
     "items": [
       {
         "q": "Kto vlastní výsledok?",
-        "a": "Vy. Repozitár, databázu aj hosting zakladáme na vaše meno. Nič u nás nezostáva ako rukojemník."
+        "a": "Vy. Repozitár, databázu aj hosting zakladáme na vaše meno. Máte k nim prístup a môžete pokračovať aj s iným vývojárom."
       },
       {
         "q": "S kým budem riešiť detaily?",
         "a": "Priamo s Andrejom, ktorý váš softvér píše. Žiadne medzičlánky."
       },
       {
-        "q": "Čo ak ochoriete alebo skončíte?",
-        "a": "Všetko je vo vašom repozitári: kód, dokumentácia aj dôvody rozhodnutí. Zadanie je spísané a zmeny majú testy, takže ktokoľvek skúsený môže pokračovať."
+        "q": "Čo ak ochoriete alebo prestanete pracovať?",
+        "a": "Vo vašom repozitári je kód, dokumentácia aj zdôvodnenie rozhodnutí. Zadanie je spísané a zmeny pokrývajú testy, takže ďalší skúsený vývojár môže nadviazať na hotovú prácu."
       },
       {
         "q": "Ako využívate AI pri vývoji?",

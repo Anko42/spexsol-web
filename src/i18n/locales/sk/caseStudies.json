@@ -31,7 +31,7 @@
     "eyebrow": "V prevádzke / interný projekt",
     "category": "AI asistenti · Automatizácia procesov · Fakturácia",
     "tagline": "Jeden asistent v Slacku: číta poštu, vystavuje faktúry a rezervuje kurty. V SpexSole beží denne od augusta 2026.",
-    "title": "AI asistent, ktorý sami používame",
+    "title": "AI asistent, ktorého sami používame",
     "intro": "Jarvis je náš interný asistent: Slack bot postavený na Claude, ktorý triedi e-maily, pripravuje a vystavuje faktúry a samostatne rezervuje športové kurty. V produkcii je od augusta 2026. Postavili sme ho pre chod SpexSolu a preto, aby sme vedeli, čo AI automatizácia naozaj potrebuje, skôr než ju navrhneme klientom.",
     "cta": "Porozprávajme sa o vašej verzii",
     "illustrationCaption": "Schéma systému",
@@ -47,8 +47,8 @@
       "status": "Stav",
       "category": "Kategória",
       "audience": "Pre koho",
-      "audienceValue": "Interná prevádzka SpexSolu; rovnaký vzor sedí každému malému tímu zavalenému rutinnou administratívou",
-      "live": "Naživo"
+      "audienceValue": "Interná prevádzka SpexSolu; podobné riešenie môže pomôcť malým tímom s množstvom rutinnej administratívy",
+      "live": "V prevádzke"
     },
     "challenge": {
       "heading": "Kam išiel náš vlastný čas",
@@ -91,7 +91,7 @@
       "items": [
         "Denný prehľad pošty: čo z posledných 24 hodín naozaj čaká na odpoveď.",
         "Faktúra vystavená zo správy v Slacku, s pripraveným PDF aj sprievodným e-mailom.",
-        "Dostupnosť kurtov v troch areáloch v cache a na rezerváciu, s verejným náhľadom len na čítanie.",
+        "Prehľad dostupnosti kurtov v troch areáloch s možnosťou rezervácie a verejným náhľadom len na čítanie.",
         "Administrátorské rozhranie, ktoré ukazuje presne to, čo systém posiela modelu."
       ],
       "disclaimer": "Interné nasadenie, jeden tím. Body vyššie opisujú rozsah, nie namerané úspory u klienta."
@@ -111,7 +111,7 @@
     },
     "closing": {
       "heading": "Chcete to pre svoj tím?",
-      "body": "Väčšina Jarvisa je znovu použiteľná: brána pre nástroje, integračná vrstva, auditná stopa. Porozprávajme sa, ktorú z vašich rutinných úloh by prevzal ako prvú.",
+      "body": "Väčšinu Jarvisa môžeme použiť znova: riadenie prístupu k nástrojom, integračnú vrstvu aj auditnú stopu. Porozprávajme sa, ktorú z vašich rutinných úloh by mohol prevziať ako prvú.",
       "cta": "Ozvite sa"
     },
     "meta": {
@@ -337,7 +337,7 @@
         "Menej chýb pri kopírovaní a vo vzorcoch.",
         "Rovnaké cenové a schvaľovacie pravidlá pre celý tím.",
         "Prehľadná história zmien a verzií.",
-        "Prehľad o otvorených ponukách a tých, ktoré čakajú na krok."
+        "Prehľad o otvorených ponukách a tých, ktoré čakajú na ďalší krok."
       ],
       "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
     },
@@ -570,7 +570,7 @@
     "value": {
       "heading": "Menej zabudnutých požiadaviek a jasná zodpovednosť",
       "items": [
-        "Menovitý zodpovedný za každú požiadavku.",
+        "Jasne určený riešiteľ každej požiadavky.",
         "Prehľadná história porúch a opráv, v ktorej sa dá hľadať.",
         "Menej požiadaviek, na ktoré sa zabudlo."
       ],
@@ -765,7 +765,7 @@
       "status": "Stav",
       "category": "Kategória",
       "audience": "Pre koho",
-      "audienceValue": "HR, IT podpora, onboarding a tímy s rozsiahlejšou dokumentáciou"
+      "audienceValue": "Personálne oddelenia, IT podpora a tímy, ktoré zaškoľujú nových kolegov alebo pracujú s rozsiahlou dokumentáciou"
     },
     "challenge": {
       "heading": "Kde dnes vzniká zbytočná práca",
@@ -803,7 +803,7 @@
       "heading": "Čo by to mohlo priniesť",
       "items": [
         "Menej času stráveného hľadaním informácií.",
-        "Jednoduchší onboarding nových kolegov.",
+        "Jednoduchšie zaškolenie nových kolegov.",
         "Lepšia využiteľnosť existujúcej dokumentácie."
       ],
       "disclaimer": "Očakávané prínosy konceptu, nie namerané výsledky."
@@ -915,7 +915,7 @@
       "volume": "Koľko položiek spracujete mesačne?",
       "minutesPerItem": "Koľko minút trvá spracovanie jednej položky?",
       "hourlyCost": "Koľko stojí hodina práce (€)?",
-      "reduction": "Akú časť ručnej práce by bolo možné odstrániť (%)"
+      "reduction": "Akú časť ručnej práce by bolo možné odstrániť (%)?"
     },
     "outputs": {
       "hours": "Odhad ušetrených hodín mesačne",
@@ -1238,11 +1238,11 @@
     }
   },
   "live": {
-    "title": "Postavené a v prevádzke",
-    "intro": "Čo sami prevádzkujeme v produkcii už dnes. Interné projekty, označené ako také."
+    "title": "Vyvinuté a v prevádzke",
+    "intro": "Interné projekty, ktoré už sami používame v každodennej prevádzke."
   },
   "workflow": {
     "title": "Automatizácia procesov",
-    "intro": "Navrhované riešenia bežnej administratívy: dokumenty dnu, štruktúrované dáta von."
+    "intro": "Návrhy na zjednodušenie bežnej administratívy: od dokumentov k prehľadným údajom."
   }
 }

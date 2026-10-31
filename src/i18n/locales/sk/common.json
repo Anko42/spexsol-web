@@ -4,7 +4,7 @@
     "back": "Späť",
     "products": "Produkty a spolupráce",
     "contact": "Kontakt",
-    "productsShort": "Práce",
+    "productsShort": "Projekty",
     "caseStudies": "Prípadové štúdie",
     "caseStudiesShort": "Štúdie"
   },
@@ -22,15 +22,15 @@
     "company": {
       "legal": "SpexSol s. r. o. · Bojničky 2, 920 55 Bojničky, Slovensko · IČO: 57004196 · DIČ: 2122528089"
     },
-    "tagline": "Softvér postavený s rozmyslom. Malé inžinierske štúdio zo Slovenska.",
+    "tagline": "Softvér vytvorený s rozmyslom. Malé softvérové štúdio zo Slovenska.",
     "studio": "Štúdio",
-    "legal": "Právne"
+    "legal": "Právne informácie"
   },
   "skip": "Preskočiť na obsah",
   "meta": {
     "home": {
-      "title": "SpexSol — Softvér postavený s rozmyslom",
-      "description": "Malé slovenské softvérové štúdio. Webové a mobilné aplikácie, automatizácia, AI integrácie a audity kódu. Mesačná alebo fixná spolupráca."
+      "title": "SpexSol — Softvér vytvorený s rozmyslom",
+      "description": "Malé slovenské softvérové štúdio. Webové a mobilné aplikácie, automatizácia, integrácie AI a audity kódu. Mesačná spolupráca alebo projekt za pevnú cenu."
     }
   }
 }

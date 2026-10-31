@@ -100,7 +100,7 @@ export function CookieConsent() {
               consentModal: {
                 title: 'Používame cookies',
                 description:
-                  'Používame nevyhnutné cookies na fungovanie stránky a voliteľné analytické cookies na pochopenie jej využívania. Svoju voľbu môžete kedykoľvek zmeniť.',
+                  'Používame nevyhnutné cookies na fungovanie stránky a voliteľné analytické cookies na zistenie, ako ju návštevníci používajú. Svoju voľbu môžete kedykoľvek zmeniť.',
                 acceptAllBtn: 'Prijať všetky',
                 acceptNecessaryBtn: 'Odmietnuť všetky',
                 showPreferencesBtn: 'Spravovať nastavenia',
@@ -127,7 +127,7 @@ export function CookieConsent() {
                   {
                     title: 'Viac informácií',
                     description:
-                      'Podrobnosti nájdete v <a href="/sk/privacy-policy">Ochrane súkromia</a>.',
+                      'Podrobnosti nájdete v <a href="/sk/privacy-policy">zásadách ochrany osobných údajov</a>.',
                   },
                 ],
               },

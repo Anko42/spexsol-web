@@ -8,11 +8,11 @@
         "heading": "1. Prehľad",
         "bodyBefore": "Vaše súkromie je pre nás dôležité. Spoločnosť ",
         "brand": "SpexSol s. r. o.",
-        "bodyAfter": " (ďalej len „SpexSol\", „my\", „nás\", „naše\") sa zaväzuje rešpektovať vaše súkromie a dodržiavať všetky platné právne predpisy týkajúce sa osobných údajov, ktoré o vás môžeme zhromažďovať, a to v rámci našej webovej stránky, mobilných aplikácií a ďalších služieb, ktoré vlastníme a prevádzkujeme. Tieto zásady sa vzťahujú na marketingovú stránku SpexSol a na iOS aplikácie publikované spoločnosťou SpexSol."
+        "bodyAfter": " (ďalej len „SpexSol“, „my“, „nás“, „naše“) sa zaväzuje rešpektovať vaše súkromie a dodržiavať všetky platné právne predpisy týkajúce sa osobných údajov, ktoré o vás môžeme zhromažďovať, a to v rámci našej webovej stránky, mobilných aplikácií a ďalších služieb, ktoré vlastníme a prevádzkujeme. Tieto zásady sa vzťahujú na marketingovú stránku SpexSol a na iOS aplikácie publikované spoločnosťou SpexSol."
       },
       "collection": {
         "heading": "2. Aké údaje zhromažďujeme",
-        "intro": "Údaje, ktoré zhromažďujeme, spadajú do jednej z dvoch kategórií: údaje „dobrovoľne poskytnuté\" a údaje „automaticky zhromažďované\". Dobrovoľne poskytnuté údaje sú akékoľvek údaje, ktoré nám vedome a aktívne poskytnete pri používaní našich služieb. Automaticky zhromažďované údaje sú údaje, ktoré nám automaticky zasielajú vaše zariadenia pri prístupe k našim produktom a službám.",
+        "intro": "Údaje, ktoré zhromažďujeme, spadajú do jednej z dvoch kategórií: údaje „dobrovoľne poskytnuté“ a údaje „automaticky zhromažďované“. Dobrovoľne poskytnuté údaje sú akékoľvek údaje, ktoré nám vedome a aktívne poskytnete pri používaní našich služieb. Automaticky zhromažďované údaje sú údaje, ktoré nám automaticky zasielajú vaše zariadenia pri prístupe k našim produktom a službám.",
         "logDataHeading": "Záznamy o prístupe (Log Data)",
         "logDataBody": "Pri návšteve našej webovej stránky môže náš poskytovateľ hostingu uchovávať krátkodobé serverové záznamy obsahujúce vašu IP adresu, identifikátor prehliadača (user agent), požadovanú cestu a časovú značku. Tieto záznamy slúžia výhradne na prevádzku služby a na odhaľovanie zneužitia alebo bezpečnostných incidentov. Naše iOS aplikácie odosielajú diagnostiku pádov a chýb prostredníctvom služby Firebase Crashlytics; podrobnosti nájdete v sekcii 9 (Súbory cookie a sledovacie technológie).",
         "personalHeading": "Osobné údaje",
@@ -77,7 +77,7 @@
       },
       "cookies": {
         "heading": "9. Súbory cookie a sledovacie technológie",
-        "body": "Naša marketingová webová stránka používa Google Tag Manager a Google Analytics 4 (merací identifikátor G-BTY6T00NQ0) na pochopenie toho, ako návštevníci stránku používajú. Tieto nástroje sa načítavajú s nastavením Google Consent Mode v2 predvolene na „denied\" (zamietnuté) a aktivujú sa až po tom, ako prijmete analytické cookies cez náš cookie banner. Svoj súhlas môžete kedykoľvek zmeniť alebo odvolať pomocou odkazu „Nastavenia cookies\" v päte stránky. Ak analytické cookies odmietnete, nenastavia sa žiadne analytické ani reklamné cookies a neodošlú sa žiadne merané údaje. Jediné ďalšie automaticky zhromažďované údaje sú krátkodobé serverové záznamy o prístupe opísané v sekcii 2, ktoré uchováva náš poskytovateľ hostingu na účely bezpečnosti a prevencie zneužitia. Naše iOS aplikácie používajú Firebase Crashlytics na nahlasovanie pádov a chýb a Firebase Analytics na anonymné štatistiky používania; nepoužívajú reklamné identifikátory, nesledujú vás naprieč inými aplikáciami ani webovými stránkami a nežiadajú o povolenie App Tracking Transparency."
+        "body": "Naša marketingová webová stránka používa Google Tag Manager a Google Analytics 4 (merací identifikátor G-BTY6T00NQ0) na pochopenie toho, ako návštevníci stránku používajú. Tieto nástroje sa načítavajú s nastavením Google Consent Mode v2 predvolene na „denied“ (zamietnuté) a aktivujú sa až po tom, ako prijmete analytické cookies cez náš cookie banner. Svoj súhlas môžete kedykoľvek zmeniť alebo odvolať pomocou odkazu „Nastavenia cookies“ v päte stránky. Ak analytické cookies odmietnete, nenastavia sa žiadne analytické ani reklamné cookies a neodošlú sa žiadne merané údaje. Jediné ďalšie automaticky zhromažďované údaje sú krátkodobé serverové záznamy o prístupe opísané v sekcii 2, ktoré uchováva náš poskytovateľ hostingu na účely bezpečnosti a prevencie zneužitia. Naše iOS aplikácie používajú Firebase Crashlytics na nahlasovanie pádov a chýb a Firebase Analytics na anonymné štatistiky používania; nepoužívajú reklamné identifikátory, nesledujú vás naprieč inými aplikáciami ani webovými stránkami a nežiadajú o povolenie App Tracking Transparency."
       },
       "rights": {
         "heading": "10. Vaše práva a kontrola nad osobnými údajmi",
@@ -100,7 +100,7 @@
       },
       "changes": {
         "heading": "13. Zmeny týchto zásad",
-        "body": "Podľa nášho uváženia môžeme zmeniť tieto zásady ochrany osobných údajov s cieľom zohľadniť aktualizácie našich obchodných procesov, aktuálnych prijateľných postupov alebo legislatívnych či regulačných zmien. Ak sa rozhodneme tieto zásady zmeniť, zmeny zverejníme tu na tom istom odkaze, prostredníctvom ktorého pristupujete k týmto zásadám, a aktualizujeme dátum „Posledná aktualizácia\" v hornej časti tejto stránky."
+        "body": "Podľa nášho uváženia môžeme zmeniť tieto zásady ochrany osobných údajov s cieľom zohľadniť aktualizácie našich obchodných procesov, aktuálnych prijateľných postupov alebo legislatívnych či regulačných zmien. Ak sa rozhodneme tieto zásady zmeniť, zmeny zverejníme tu na tom istom odkaze, prostredníctvom ktorého pristupujete k týmto zásadám, a aktualizujeme dátum „Posledná aktualizácia“ v hornej časti tejto stránky."
       },
       "gdpr": {
         "heading": "14. Doplňujúce informácie podľa GDPR (EÚ)",
@@ -130,7 +130,7 @@
       "ccpa": {
         "heading": "15. Doplňujúce informácie pre Kaliforniu (USA)",
         "dntHeading": "Do Not Track",
-        "dntBody": "Niektoré prehliadače majú funkciu „Do Not Track\", ktorá vám umožňuje povedať webovým stránkam, že si neželáte byť sledovaní. V súčasnosti na signály prehliadača „Do Not Track\" nereagujeme.",
+        "dntBody": "Niektoré prehliadače majú funkciu „Do Not Track“, ktorá vám umožňuje povedať webovým stránkam, že si neželáte byť sledovaní. V súčasnosti na signály prehliadača „Do Not Track“ nereagujeme.",
         "noticeHeading": "Oznámenie o zhromažďovaní údajov v Kalifornii",
         "noticeBody": "Za posledných 12 mesiacov sme zhromaždili nasledujúce kategórie osobných údajov uvedených v zákone California Consumer Privacy Act: identifikátory (ako meno, e-mailová adresa a IP adresa) a informácie o aktivite na internete alebo inej elektronickej sieti (ako história prehliadania a informácie o interakcii s našimi službami). Tieto informácie zhromažďujeme na obchodné účely opísané v týchto zásadách.",
         "rightsHeading": "Právo vedieť a právo na vymazanie",
@@ -160,9 +160,9 @@
         "collectionIntro": "Water Me ukladá vaše rastliny, fotografie, históriu polievania, pripomienky a nastavenia lokálne na vašom zariadení. Pripomienky sa plánujú priamo na zariadení; žiadne údaje o notifikáciách ho neopúšťajú. Zariadenie opúšťajú tieto údaje:",
         "collectionItems": {
           "01": "Diagnostika pádov a výkonu — odosielaná do služby Firebase Crashlytics (pozri sekciu 9).",
-          "02": "Analytika používania — anonymné udalosti v aplikácii (napríklad „rastlina pridaná\", „pripomienka odložená\", „zobrazený paywall\") a zobrazenia obrazoviek, odosielané do služby Firebase Analytics, aby sme vedeli, ktoré funkcie sa používajú. Identifikátor dodávateľa (IDFV) ani reklamný identifikátor sa nezhromažďujú.",
+          "02": "Analytika používania — anonymné udalosti v aplikácii (napríklad „rastlina pridaná“, „pripomienka odložená“, „zobrazený paywall“) a zobrazenia obrazoviek, odosielané do služby Firebase Analytics, aby sme vedeli, ktoré funkcie sa používajú. Identifikátor dodávateľa (IDFV) ani reklamný identifikátor sa nezhromažďujú.",
           "03": "Identifikátor inštalácie — náhodný identifikátor vygenerovaný pri prvom spustení. Odosiela sa s požiadavkami na náš server na uplatnenie limitov férového používania a na rozpoznanie vašich nákupov. Nie je prepojený s vaším menom, e-mailom ani Apple ID.",
-          "04": "Fotografie rastlín na AI identifikáciu (Premium) — keď na fotografii ťuknete na „Identifikovať\", zmenšená kópia tejto fotografie sa odošle na náš server a ďalej do Claude API spoločnosti Anthropic, ktoré vráti druh rastliny a odporúčania starostlivosti. Fotografiu ani výsledok na našich serveroch neukladáme; Anthropic nepoužíva údaje z API na trénovanie svojich modelov. Výsledok sa ukladá iba na vašom zariadení.",
+          "04": "Fotografie rastlín na AI identifikáciu (Premium) — keď na fotografii ťuknete na „Identifikovať“, zmenšená kópia tejto fotografie sa odošle na náš server a ďalej do Claude API spoločnosti Anthropic, ktoré vráti druh rastliny a odporúčania starostlivosti. Fotografiu ani výsledok na našich serveroch neukladáme; Anthropic nepoužíva údaje z API na trénovanie svojich modelov. Výsledok sa ukladá iba na vašom zariadení.",
           "05": "Zdieľané zoznamy rastlín — ak vytvoríte odkaz na zdieľanie, údaje, ktoré sa rozhodnete zdieľať (vaše zobrazované meno, názvy rastlín a nádob, fotografie rastlín a nádob, plány polievania a záznam polievania), sa nahrajú na naše servery, aby si ich ľudia s odkazom mohli zobraziť a, pokiaľ zdieľanie neoznačíte iba na čítanie, zaznamenávať polievania. Uchovávanie a doba uloženia sú opísané v sekcii 8.",
           "06": "Stav nákupu — keď si kúpite alebo obnovíte Premium, náš poskytovateľ predplatného RevenueCat dostane váš identifikátor inštalácie a doklad o nákupe od Apple. Vaše platobné údaje nikdy nevidíme.",
           "07": "Atestácia zariadenia — každá požiadavka na náš server obsahuje token Firebase App Check získaný zo služby Apple App Attest, ktorý preukazuje, že požiadavka pochádza z pravej kópie aplikácie."
@@ -182,7 +182,7 @@
     "title": "Podmienky používania",
     "lastUpdatedLabel": "Posledná aktualizácia",
     "lastUpdated": "29. októbra 2026",
-    "intro": "Vitajte v SpexSol. Tieto Podmienky používania („Podmienky\") upravujú váš prístup k webovej stránke SpexSol, mobilným aplikáciám a súvisiacim službám (spolu „služby\") poskytovaným spoločnosťou SpexSol s. r. o. („SpexSol\", „my\", „nás\", „naše\") a ich používanie. Prístupom k službám alebo ich používaním súhlasíte s týmito Podmienkami a s našimi Zásadami ochrany súkromia. Ak s nimi nesúhlasíte, službu nepoužívajte.",
+    "intro": "Vitajte v SpexSol. Tieto Podmienky používania („Podmienky“) upravujú váš prístup k webovej stránke SpexSol, mobilným aplikáciám a súvisiacim službám (spolu „služby“) poskytovaným spoločnosťou SpexSol s. r. o. („SpexSol“, „my“, „nás“, „naše“) a ich používanie. Prístupom k službám alebo ich používaním súhlasíte s týmito Podmienkami a s našimi Zásadami ochrany osobných údajov. Ak s nimi nesúhlasíte, službu nepoužívajte.",
     "sections": {
       "acceptance": {
         "heading": "1. Súhlas s podmienkami",
@@ -207,7 +207,7 @@
           "Niektoré funkcie našich iOS aplikácií sú ponúkané ako platené predplatné alebo nákupy v aplikácii. Všetky platby, fakturácia, obnovenia a vrátenie peňazí za nákupy uskutočnené prostredníctvom App Store sú spracúvané spoločnosťou Apple v súlade s podmienkami vášho Apple ID účtu, a nie spoločnosťou SpexSol.",
           "Predplatné sa automaticky obnovuje, pokiaľ automatické obnovenie nevypnete najmenej 24 hodín pred koncom aktuálneho obdobia. Predplatné môžete spravovať a zrušiť v nastaveniach svojho Apple ID. Zrušenie nadobudne účinnosť na konci aktuálneho fakturačného obdobia; už uhradené sumy sa nevracajú s výnimkou prípadov vyžadovaných zákonom alebo politikami spoločnosti Apple.",
           "Ceny, funkcie a rozsah bezplatných a platených úrovní sa môžu meniť. Ak je to potrebné, o podstatných zmenách vás budeme informovať pred ich účinnosťou.",
-          "Predplatné a nákupy v aplikácii sú viazané na Apple ID použité pri nákupe a sú dostupné na všetkých vašich zariadeniach prihlásených týmto Apple ID. Na opätovnú aktiváciu na novom alebo preinštalovanom zariadení použite „Obnoviť nákupy\" v nastaveniach aplikácie."
+          "Predplatné a nákupy v aplikácii sú viazané na Apple ID použité pri nákupe a sú dostupné na všetkých vašich zariadeniach prihlásených týmto Apple ID. Na opätovnú aktiváciu na novom alebo preinštalovanom zariadení použite „Obnoviť nákupy“ v nastaveniach aplikácie."
         ]
       },
       "aiFeatures": {
@@ -224,7 +224,7 @@
       },
       "appleEula": {
         "heading": "8. Apple App Store — dodatočné podmienky",
-        "intro": "Nasledujúce podmienky sa vzťahujú na akúkoľvek aplikáciu SpexSol, ktorú získate z Apple App Store („Aplikácia\"). Tieto podmienky vyžaduje spoločnosť Apple Inc. („Apple\") a uplatňujú sa nad rámec ostatných týchto Podmienok.",
+        "intro": "Nasledujúce podmienky sa vzťahujú na akúkoľvek aplikáciu SpexSol, ktorú získate z Apple App Store („Aplikácia“). Tieto podmienky vyžaduje spoločnosť Apple Inc. („Apple“) a uplatňujú sa nad rámec ostatných týchto Podmienok.",
         "items": {
           "01": "Tieto Podmienky sú uzavreté výhradne medzi vami a SpexSol, nie so spoločnosťou Apple. Za Aplikáciu a jej obsah je výhradne zodpovedný SpexSol, nie Apple.",
           "02": "Apple vám udeľuje neprenosnú licenciu na používanie Aplikácie na akomkoľvek zariadení značky Apple, ktoré vlastníte alebo ovládate, v rozsahu povolenom Pravidlami používania v Podmienkach služieb Apple Media.",
@@ -232,7 +232,7 @@
           "04": "Apple nezodpovedá za žiadne záruky na produkt, či už výslovné alebo zákonom predpokladané. V prípade, že Aplikácia nezodpovedá akejkoľvek platnej záruke, môžete o tom informovať Apple, a Apple vám vráti prípadnú kúpnu cenu Aplikácie; v maximálnom rozsahu povolenom platným právom Apple nemá voči Aplikácii žiadne ďalšie záručné povinnosti.",
           "05": "Za riešenie akýchkoľvek nárokov týkajúcich sa Aplikácie alebo jej používania je zodpovedný SpexSol, nie Apple, vrátane (i) nárokov zo zodpovednosti za výrobok, (ii) akéhokoľvek nároku, že Aplikácia nespĺňa akúkoľvek platnú právnu alebo regulačnú požiadavku, a (iii) nárokov vyplývajúcich z právnych predpisov na ochranu spotrebiteľa alebo podobných právnych predpisov.",
           "06": "V prípade akéhokoľvek nároku tretej strany, že Aplikácia alebo jej používanie porušuje práva duševného vlastníctva tejto tretej strany, je za vyšetrenie, obhajobu, urovnanie a vyriešenie takého nároku výhradne zodpovedný SpexSol — nie Apple.",
-          "07": "Vyhlasujete, že sa nenachádzate v krajine, ktorá podlieha embargu vlády USA alebo je označená za krajinu „podporujúcu terorizmus\", a že nie ste uvedení na žiadnom zozname vlády USA obsahujúcom zakázané alebo obmedzené strany.",
+          "07": "Vyhlasujete, že sa nenachádzate v krajine, ktorá podlieha embargu vlády USA alebo je označená za krajinu „podporujúcu terorizmus“, a že nie ste uvedení na žiadnom zozname vlády USA obsahujúcom zakázané alebo obmedzené strany.",
           "08": "Apple a dcérske spoločnosti Apple sú treťou stranou s priamym prospechom z týchto Podmienok, a akceptovaním týchto Podmienok bude mať Apple právo (a bude sa to považovať za akceptovanie tohto práva) vymáhať tieto Podmienky voči vám ako tretia strana s priamym prospechom."
         }
       },
@@ -243,7 +243,7 @@
       "disclaimers": {
         "heading": "10. Vyhlásenia a obmedzenie zodpovednosti",
         "paragraphs": [
-          "Služby sú poskytované „tak, ako sú\" a „podľa dostupnosti\" bez akýchkoľvek záruk, výslovných alebo implicitných. SpexSol nezaručuje, že služby budú bez prerušenia, bez chýb alebo vhodné na konkrétny účel.",
+          "Služby sú poskytované „tak, ako sú“ a „podľa dostupnosti“ bez akýchkoľvek záruk, výslovných alebo implicitných. SpexSol nezaručuje, že služby budú bez prerušenia, bez chýb alebo vhodné na konkrétny účel.",
           "V maximálnom rozsahu povolenom zákonom SpexSol nezodpovedá za žiadne nepriame, náhodné, osobitné ani následné škody vyplývajúce z používania služieb. Naša celková zodpovednosť za akýkoľvek nárok týkajúci sa služieb je obmedzená na vyššiu z týchto súm: (a) sumu, ktorú ste nám prípadne zaplatili počas dvanástich mesiacov pred vznikom nároku, alebo (b) 50 EUR.",
           "Nič v týchto Podmienkach nevylučuje ani neobmedzuje žiadnu zodpovednosť, ktorú nemožno vylúčiť alebo obmedziť podľa platného práva."
         ]
@@ -258,7 +258,7 @@
       },
       "changes": {
         "heading": "13. Zmeny týchto podmienok",
-        "body": "Tieto Podmienky môžeme upraviť, aby odrážali zmeny v našich službách, platnej legislatíve alebo obchodnej praxi. V takom prípade aktualizujeme dátum „Posledná aktualizácia\" v hornej časti tejto stránky. Podstatné zmeny vám oznámime prostredníctvom služieb alebo inými primeranými prostriedkami."
+        "body": "Tieto Podmienky môžeme upraviť, aby odrážali zmeny v našich službách, platnej legislatíve alebo obchodnej praxi. V takom prípade aktualizujeme dátum „Posledná aktualizácia“ v hornej časti tejto stránky. Podstatné zmeny vám oznámime prostredníctvom služieb alebo inými primeranými prostriedkami."
       },
       "consumerRights": {
         "heading": "14. Práva spotrebiteľa",
@@ -273,7 +273,7 @@
       },
       "general": {
         "heading": "16. Všeobecné ustanovenia",
-        "body": "Tieto Podmienky spolu s našimi Zásadami ochrany súkromia predstavujú celú dohodu medzi vami a SpexSol týkajúcu sa služieb a nahrádzajú akékoľvek predchádzajúce dohody. Ak je niektoré ustanovenie týchto Podmienok neplatné alebo nevymáhateľné, ostatné ustanovenia zostávajú v plnej platnosti a účinnosti. Naše neuplatnenie niektorého práva alebo ustanovenia neznamená vzdanie sa tohto práva alebo ustanovenia. Tieto Podmienky nemôžete postúpiť ani previesť bez nášho predchádzajúceho písomného súhlasu; my ich môžeme postúpiť v súvislosti s fúziou, akvizíciou alebo predajom majetku. Tieto Podmienky a Zásady ochrany súkromia sú zverejnené v angličtine. Ak sú naše aplikácie dostupné v iných jazykoch, rozhodujúca je anglická verzia."
+        "body": "Tieto Podmienky spolu s našimi Zásadami ochrany osobných údajov predstavujú celú dohodu medzi vami a SpexSol týkajúcu sa služieb a nahrádzajú akékoľvek predchádzajúce dohody. Ak je niektoré ustanovenie týchto Podmienok neplatné alebo nevymáhateľné, ostatné ustanovenia zostávajú v plnej platnosti a účinnosti. Naše neuplatnenie niektorého práva alebo ustanovenia neznamená vzdanie sa tohto práva alebo ustanovenia. Tieto Podmienky nemôžete postúpiť ani previesť bez nášho predchádzajúceho písomného súhlasu; my ich môžeme postúpiť v súvislosti s fúziou, akvizíciou alebo predajom majetku. Tieto Podmienky a Zásady ochrany osobných údajov sú zverejnené v angličtine. Ak sú naše aplikácie dostupné v iných jazykoch, rozhodujúca je anglická verzia."
       },
       "contact": {
         "heading": "17. Kontaktujte nás",
@@ -283,7 +283,7 @@
         "ico": "IČO: 57004196",
         "dic": "DIČ: 2122528089",
         "registry": "Zapísaná v Obchodnom registri Okresného súdu Trnava, oddiel: Sro, vložka č.: 59763/T",
-        "emailLabel": "Email"
+        "emailLabel": "E-mail"
       }
     },
     "cta": {

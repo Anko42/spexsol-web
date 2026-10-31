@@ -1,12 +1,12 @@
 {
   "pageTitle": "Produkty a spolupráce",
-  "pageSubtitle": "Aplikácie a weby, ktoré SpexSol postavil, a firmy, s ktorými pracoval <name>Andrej</name>.",
+  "pageSubtitle": "Aplikácie a weby, ktoré vytvoril SpexSol, a firmy, s ktorými spolupracoval <name>Andrej</name>.",
   "empty": "Produkty tu čoskoro pribudnú.",
   "viewDetails": "Zobraziť detail",
   "backToProducts": "Späť na produkty",
   "cta": {
     "title": "Máte nápad?",
-    "subtitle": "Napíšte, čo chcete postaviť. Odpovieme s úprimnými ďalšími krokmi.",
+    "subtitle": "Opíšte svoj nápad. Povieme vám, ako by sme postupovali a čo odporúčame ako prvý krok.",
     "button": "Začať projekt"
   },
   "sections": {
@@ -14,7 +14,7 @@
     "screenshots": "Snímky obrazovky"
   },
   "links": {
-    "appStore": "Stiahnuť v App Store",
+    "appStore": "Stiahnuť z App Store",
     "playStore": "Získať na Google Play",
     "website": "Otvoriť web"
   },
@@ -22,7 +22,7 @@
     "ios": "iOS",
     "android": "Android",
     "web": "Web",
-    "cross-platform": "Multiplatformové"
+    "cross-platform": "Viac platforiem"
   },
   "spec": {
     "category": "Kategória",
@@ -31,20 +31,20 @@
   },
   "collab": {
     "title": "Firmy, s ktorými pracoval <name>Andrej</name>",
-    "subtitle": "Cez SpexSol a predtým ako freelancer.",
+    "subtitle": "V rámci SpexSolu aj predtým na voľnej nohe.",
     "ongoing": "Prebieha",
     "group": {
       "spexsol": "Cez SpexSol",
-      "before": "Predtým, ako freelancer"
+      "before": "Predtým na voľnej nohe"
     },
     "via": {
       "spexsol": "SpexSol",
       "employee": "Zamestnanec",
-      "freelance": "Freelance"
+      "freelance": "Na voľnej nohe"
     }
   },
   "meta": {
     "title": "Produkty a spolupráce — SpexSol",
-    "description": "Aplikácie a weby, ktoré SpexSol postavil, a firmy, s ktorými sme spolupracovali."
+    "description": "Aplikácie a weby, ktoré vytvoril SpexSol, a firmy, s ktorými spolupracoval Andrej Skalický."
   }
 }

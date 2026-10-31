@@ -1,16 +1,16 @@
 {
-  "pageTitle": "Začnime rozhovor",
-  "pageSubtitle": "Povedzte nám, čo staviate. Odpovieme do jedného pracovného dňa.",
+  "pageTitle": "Porozprávajme sa",
+  "pageSubtitle": "Povedzte nám, čo potrebujete vyriešiť. Odpovieme do jedného pracovného dňa.",
   "meta": {
     "title": "Kontakt — SpexSol",
-    "description": "Povedzte nám, čo staviate. Odpovieme do jedného pracovného dňa."
+    "description": "Povedzte nám, čo potrebujete vyriešiť. Odpovieme do jedného pracovného dňa."
   },
   "assessment": {
     "pageTitle": "Čo by sa dalo vo vašej firme automatizovať?",
-    "pageSubtitle": "Opíšte nám opakujúci sa proces, tabuľku alebo ručné odovzdávanie práce. Preveríme, či by ho cielený softvér dokázal zjednodušiť.",
+    "pageSubtitle": "Opíšte opakujúci sa proces, prácu s tabuľkami alebo ručné odovzdávanie úloh. Posúdime, či ich softvér na mieru dokáže zjednodušiť.",
     "meta": {
       "title": "Posúdenie automatizácie — SpexSol",
-      "description": "Opíšte nám opakujúci sa proces, tabuľku alebo ručné odovzdávanie práce. Preveríme, či by ho cielený softvér dokázal zjednodušiť."
+      "description": "Opíšte opakujúci sa proces, prácu s tabuľkami alebo ručné odovzdávanie úloh. Posúdime, či ich softvér na mieru dokáže zjednodušiť."
     }
   }
 }
