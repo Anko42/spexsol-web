@@ -25,7 +25,18 @@ function CaseStudiesIndex() {
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
       <PageHeader eyebrow={t('eyebrow')} title={t('pageTitle')} subtitle={t('pageSubtitle')} />
-      <CaseStudyList group="workflow" />
+      <section aria-labelledby="live-title">
+        <SectionHead id="live-title" title={t('live.title')} description={t('live.intro')} />
+        <div className="mt-8">
+          <CaseStudyList group="live" />
+        </div>
+      </section>
+      <section aria-labelledby="workflow-title" className="mt-24">
+        <SectionHead id="workflow-title" title={t('workflow.title')} description={t('workflow.intro')} />
+        <div className="mt-8">
+          <CaseStudyList group="workflow" />
+        </div>
+      </section>
       <section aria-labelledby="ai-title" className="mt-24">
         <SectionHead id="ai-title" title={t('ai.title')} description={t('ai.intro')} />
         <div className="mt-8">

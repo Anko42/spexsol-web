@@ -1,6 +1,6 @@
-export type CaseStudyStatus = 'concept'
+export type CaseStudyStatus = 'concept' | 'production'
 
-export type CaseStudyGroup = 'workflow' | 'ai'
+export type CaseStudyGroup = 'live' | 'workflow' | 'ai'
 
 export interface CaseStudy {
   /** URL slug and i18n key under the `caseStudies` namespace. */
@@ -8,10 +8,13 @@ export interface CaseStudy {
   status: CaseStudyStatus
   /** Index page section. */
   group: CaseStudyGroup
+  /** Public URL of the running system, if any. */
+  link?: string
 }
 
 // Concepts and case studies. Copy lives in src/i18n/locales/*/caseStudies.json under the slug.
 export const caseStudies: CaseStudy[] = [
+  { slug: 'jarvis', status: 'production', group: 'live', link: 'https://badminton.spexsol.sk' },
   { slug: 'fieldflow', status: 'concept', group: 'workflow' },
   { slug: 'invoiceflow', status: 'concept', group: 'workflow' },
   { slug: 'quoteflow', status: 'concept', group: 'workflow' },

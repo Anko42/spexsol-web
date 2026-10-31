@@ -2,12 +2,13 @@
   "eyebrow": "SpexSol / Solution Examples",
   "pageTitle": "Less admin. More time for work that matters.",
   "pageSubtitle": "Invoices buried in inboxes, timesheets scattered across spreadsheets, or requests lost in chat? Explore practical ways custom software could make everyday work easier.",
-  "disclosure": "These are proposed solutions, not launched products or completed client projects.",
+  "disclosure": "Except where marked as in production, these are proposed solutions, not launched products or completed client projects.",
   "indexCta": "Let's talk about your workflow",
   "backToList": "Back to solution examples",
   "conceptIllustration": "Concept illustration",
   "status": {
-    "concept": "Proposed solution"
+    "concept": "Proposed solution",
+    "production": "In production"
   },
   "sections": {
     "challenge": "The challenge",
@@ -24,6 +25,99 @@
   "meta": {
     "title": "Business Solution Examples | SpexSol",
     "description": "Explore practical custom software ideas for service reports, invoices, quotes, timesheets, inventory and maintenance requests."
+  },
+  "jarvis": {
+    "name": "JARVIS: AI Operations Assistant",
+    "eyebrow": "In production / internal project",
+    "category": "AI assistants · Workflow automation · Invoicing",
+    "tagline": "One Slack assistant that reads the inbox, issues invoices and books courts. Running daily at SpexSol since August 2026.",
+    "title": "An AI assistant we run ourselves",
+    "intro": "Jarvis is our in-house assistant: a Slack bot built on Claude that triages email, drafts and issues invoices and books sports courts on its own. It has been in production since August 2026. We built it to run SpexSol, and to learn what AI automation really needs before we propose it to clients.",
+    "cta": "Talk about your version",
+    "illustrationCaption": "System schema",
+    "sections": {
+      "challenge": "The challenge",
+      "solution": "What we built",
+      "workflow": "How it works",
+      "value": "What it does",
+      "principles": "Design rules",
+      "nextSteps": "What we learned"
+    },
+    "spec": {
+      "status": "Status",
+      "category": "Category",
+      "audience": "Who it's for",
+      "audienceValue": "SpexSol internal operations; the same pattern fits any small team buried in routine admin",
+      "live": "Live"
+    },
+    "challenge": {
+      "heading": "Where our own time was going",
+      "body": "Reading mail for things that need a reply. Writing invoices and the email that goes with them. Chasing court bookings that open at odd hours. Small tasks, every day, each demanding attention at the wrong moment."
+    },
+    "solution": {
+      "heading": "What we built",
+      "body": "A Slack-first assistant. Claude decides which tool to call; code decides what is allowed. Anything that spends money or sends a message outside waits for explicit confirmation. Integrations run through self-hosted n8n, so credentials never reach the model. Booking is deterministic browser automation, with the model used only to repair a broken step."
+    },
+    "workflow": {
+      "steps": [
+        {
+          "title": "Ask",
+          "body": "A message in Slack, or a scheduled job at 10:00 each morning."
+        },
+        {
+          "title": "Decide",
+          "body": "Claude picks a tool from a typed registry and fills in its arguments."
+        },
+        {
+          "title": "Gate",
+          "body": "The executor checks permissions, budget and retries before anything runs."
+        },
+        {
+          "title": "Act",
+          "body": "Search mail, draft an email, generate an EN 16931 invoice PDF, check or book a court."
+        },
+        {
+          "title": "Confirm",
+          "body": "Bookings and outgoing email need a button press or a spoken yes."
+        },
+        {
+          "title": "Log",
+          "body": "Every call, token and decision lands in Postgres with an audit trail."
+        }
+      ]
+    },
+    "value": {
+      "heading": "What it does today",
+      "items": [
+        "Daily mail digest: what from the last 24 hours actually needs a reply.",
+        "Invoices issued from a Slack message, with the PDF and covering email drafted.",
+        "Court availability across three venues cached and bookable, with a public read-only view.",
+        "An admin UI that shows exactly what the system sends to the model."
+      ],
+      "disclaimer": "Internal deployment, one team. The points above describe scope, not measured client savings."
+    },
+    "principles": {
+      "heading": "Rules we did not bend",
+      "items": [
+        "The model proposes; code enforces. Approval is a gate in the executor, not a line in a prompt.",
+        "Only sender, subject and a short snippet leave the mailbox. Never the body.",
+        "Deterministic automation for predictable steps; AI only where the input is unstructured.",
+        "Everything self-hosted on one server, admin access over a private network only."
+      ]
+    },
+    "nextSteps": {
+      "heading": "What it taught us",
+      "body": "A second venue broke assumptions the first one hid, so adapters now read their configuration off the page instead of from constants. Token spend had to be measured per turn before it could be managed. These are the lessons we bring to a client project on day one."
+    },
+    "closing": {
+      "heading": "Want this for your team?",
+      "body": "Most of Jarvis is reusable: the tool gate, the integration layer, the audit trail. Let's talk about which of your routine tasks it could absorb first.",
+      "cta": "Get in touch"
+    },
+    "meta": {
+      "title": "JARVIS, AI assistant in production | SpexSol",
+      "description": "Slack assistant built on Claude that triages mail, issues invoices and books courts. Running at SpexSol since August 2026."
+    }
   },
   "fieldflow": {
     "name": "Service Report Digitization",
@@ -829,6 +923,34 @@
     }
   },
   "figures": {
+    "jarvis": {
+      "inputTag": "slack",
+      "outputTag": "action",
+      "outputStatus": "confirmed",
+      "fields": [
+        {
+          "label": "tool",
+          "value": "issue_invoice"
+        },
+        {
+          "label": "client",
+          "value": "Acme s.r.o."
+        },
+        {
+          "label": "amount",
+          "value": "1 250,00 €"
+        },
+        {
+          "label": "gate",
+          "value": "approval required"
+        },
+        {
+          "label": "email",
+          "value": "— draft, not sent",
+          "ok": false
+        }
+      ]
+    },
     "fieldflow": {
       "inputTag": "img",
       "outputTag": "pdf",
@@ -1114,5 +1236,13 @@
       "done",
       "closed"
     ]
+  },
+  "live": {
+    "title": "Built and running",
+    "intro": "What we run ourselves, in production, today. Internal projects, labelled as such."
+  },
+  "workflow": {
+    "title": "Workflow automation",
+    "intro": "Proposed solutions for everyday admin: documents in, structured data out."
   }
 }

@@ -53,28 +53,35 @@ function CaseStudyDetail() {
             </Spec>
             <Spec term={t(`${k}.spec.category`)}>{t(`${k}.category`)}</Spec>
             <Spec term={t(`${k}.spec.audience`)}>{t(`${k}.spec.audienceValue`)}</Spec>
+            {caseStudy.link && (
+              <Spec term={t(`${k}.spec.live`)}>
+                <a href={caseStudy.link} target="_blank" rel="noopener" className="link-underline font-medium">
+                  {new URL(caseStudy.link).host}
+                </a>
+              </Spec>
+            )}
           </dl>
         </div>
       </PageHeader>
 
-      <ConceptIllustration slug={k} caption={t('conceptIllustration')} />
+      <ConceptIllustration slug={k} caption={t([`${k}.illustrationCaption`, 'conceptIllustration'])} />
 
-      <Section id="challenge" label={t('sections.challenge')} heading={t(`${k}.challenge.heading`)}>
+      <Section id="challenge" label={t([`${k}.sections.challenge`, 'sections.challenge'])} heading={t(`${k}.challenge.heading`)}>
         <Prose>{t(`${k}.challenge.body`)}</Prose>
       </Section>
 
-      <Section id="solution" label={t('sections.solution')} heading={t(`${k}.solution.heading`)}>
+      <Section id="solution" label={t([`${k}.sections.solution`, 'sections.solution'])} heading={t(`${k}.solution.heading`)}>
         <Prose>{t(`${k}.solution.body`)}</Prose>
       </Section>
 
       <section aria-labelledby="workflow-title" className="mt-24">
-        <SectionHead id="workflow-title" title={t('sections.workflow')} />
+        <SectionHead id="workflow-title" title={t([`${k}.sections.workflow`, 'sections.workflow'])} />
         <div className="mt-8">
           <WorkflowSteps steps={steps} />
         </div>
       </section>
 
-      <Section id="value" label={t('sections.value')} heading={t(`${k}.value.heading`)}>
+      <Section id="value" label={t([`${k}.sections.value`, 'sections.value'])} heading={t(`${k}.value.heading`)}>
         <Bullets items={valueItems} />
         <p className="mt-6 max-w-[68ch] border-l-2 border-line pl-4 text-[14px] leading-6 text-fg-muted">
           {t(`${k}.value.disclaimer`)}
@@ -83,13 +90,13 @@ function CaseStudyDetail() {
 
       <Section
         id="principles"
-        label={t('sections.principles')}
+        label={t([`${k}.sections.principles`, 'sections.principles'])}
         heading={t(`${k}.principles.heading`)}
       >
         <Bullets items={principles} />
       </Section>
 
-      <Section id="next" label={t('sections.nextSteps')} heading={t(`${k}.nextSteps.heading`)}>
+      <Section id="next" label={t([`${k}.sections.nextSteps`, 'sections.nextSteps'])} heading={t(`${k}.nextSteps.heading`)}>
         <Prose>{t(`${k}.nextSteps.body`)}</Prose>
       </Section>
 
