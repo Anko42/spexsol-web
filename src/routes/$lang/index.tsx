@@ -27,79 +27,85 @@ function Home() {
   const lang = useLang()
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-      <Hero />
-
-      <section
-        id="services"
-        aria-labelledby="services-title"
-        className="scroll-mt-24 py-16 lg:py-24"
-      >
-        <div className="mb-8 lg:mb-10">
-          <SectionHead
-            id="services-title"
-            title={t('services.heading')}
-            description={t('services.lead')}
-          />
+    <>
+      <div className="rounded-b-shell bg-brand">
+        <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+          <Hero />
         </div>
-        <ServicesShowcase />
-      </section>
+      </div>
 
-      {/* Work: shown once there is something to show */}
-      {(products.length > 0 || caseStudies.length > 0) && (
-        <section aria-labelledby="work-title" className="py-16 lg:py-24">
-          <SectionHead
-            id="work-title"
-            title={t('work.title')}
-            description={t('work.subtitle')}
-          />
-          <ul className="mt-8 border-b border-line">
-            {products.map((product) => (
-              <li key={product.slug}>
-                <ProductCard product={product} />
-              </li>
-            ))}
-            {caseStudies.slice(0, 3).map((c) => (
-              <li key={c.slug}>
-                <CaseStudyCard caseStudy={c} />
-              </li>
-            ))}
-          </ul>
-          <Link
-            to="/$lang/case-studies"
-            params={{ lang }}
-            className="link-underline mt-8 inline-block text-[15px] font-medium text-fg"
-          >
-            {t('work.all')} <span aria-hidden="true">→</span>
-          </Link>
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <section
+          id="services"
+          aria-labelledby="services-title"
+          className="scroll-mt-24 py-16 lg:py-24"
+        >
+          <div className="mb-8 lg:mb-10">
+            <SectionHead
+              id="services-title"
+              title={t('services.heading')}
+              description={t('services.lead')}
+            />
+          </div>
+          <ServicesShowcase />
         </section>
-      )}
 
-      <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 pt-16 pb-8 lg:pt-24 lg:pb-12">
-        <div className="mb-8 lg:mb-10">
-          <SectionHead
-            id="offer-title"
-            title={t('offer.heading')}
-            description={t('offer.lead')}
-          />
-        </div>
-        <Offer />
-      </section>
+        {/* Work: shown once there is something to show */}
+        {(products.length > 0 || caseStudies.length > 0) && (
+          <section aria-labelledby="work-title" className="py-16 lg:py-24">
+            <SectionHead
+              id="work-title"
+              title={t('work.title')}
+              description={t('work.subtitle')}
+            />
+            <ul className="mt-8 border-b border-line">
+              {products.map((product) => (
+                <li key={product.slug}>
+                  <ProductCard product={product} />
+                </li>
+              ))}
+              {caseStudies.slice(0, 3).map((c) => (
+                <li key={c.slug}>
+                  <CaseStudyCard caseStudy={c} />
+                </li>
+              ))}
+            </ul>
+            <Link
+              to="/$lang/case-studies"
+              params={{ lang }}
+              className="link-underline mt-8 inline-block text-[15px] font-medium text-fg"
+            >
+              {t('work.all')} <span aria-hidden="true">→</span>
+            </Link>
+          </section>
+        )}
 
-      <section aria-labelledby="faq-title" className="py-8 lg:py-12">
-        <div className="mb-6 lg:mb-8">
-          <SectionHead id="faq-title" title={t('faq.heading')} />
-        </div>
-        <Faq />
-      </section>
+        <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 pt-16 pb-8 lg:pt-24 lg:pb-12">
+          <div className="mb-8 lg:mb-10">
+            <SectionHead
+              id="offer-title"
+              title={t('offer.heading')}
+              description={t('offer.lead')}
+            />
+          </div>
+          <Offer />
+        </section>
 
-      <section
-        id="contact"
-        aria-labelledby="contact-title"
-        className="scroll-mt-24 pb-8 pt-8 lg:pt-12"
-      >
-        <ContactSection />
-      </section>
-    </div>
+        <section aria-labelledby="faq-title" className="py-8 lg:py-12">
+          <div className="mb-6 lg:mb-8">
+            <SectionHead id="faq-title" title={t('faq.heading')} />
+          </div>
+          <Faq />
+        </section>
+
+        <section
+          id="contact"
+          aria-labelledby="contact-title"
+          className="scroll-mt-24 pb-8 pt-8 lg:pt-12"
+        >
+          <ContactSection />
+        </section>
+      </div>
+    </>
   )
 }

@@ -2,13 +2,14 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { cn } from '~/lib/utils'
 
-type StepState = 'done' | 'active' | 'todo'
+type StepState = 'done' | 'active' | 'todo' | 'grow'
 
 const STEPS: Array<{ key: string; state: StepState; meta: string }> = [
   { key: 'discovery', state: 'done', meta: 'done' },
   { key: 'design', state: 'done', meta: 'done' },
   { key: 'build', state: 'active', meta: 'progress' },
   { key: 'launch', state: 'todo', meta: 'store' },
+  { key: 'grow', state: 'grow', meta: 'growMeta' },
 ]
 
 function StepDot({ state }: { state: StepState }) {
@@ -19,6 +20,7 @@ function StepDot({ state }: { state: StepState }) {
         state === 'done' && 'bg-accent',
         state === 'active' && 'border-2 border-accent',
         state === 'todo' && 'border border-fg-muted/50',
+        state === 'grow' && 'bg-grow',
       )}
     >
       {state === 'active' && (
@@ -37,16 +39,16 @@ export function ProjectWidget({ word }: { word: string }) {
   const reduce = useReducedMotion()
 
   return (
-    <div aria-hidden="true" className="relative mx-auto w-full max-w-[440px] lg:flex lg:h-full lg:flex-col">
+    <div aria-hidden="true" className="relative mx-auto w-full max-w-[440px]">
       {/* Replaces chip, synced with the headline word */}
       <div
         className={cn(
           chipClass,
-          'mb-3 lg:absolute lg:-left-6 lg:-top-5 lg:z-10 lg:mb-0',
+          '!bg-grow mb-3 lg:absolute lg:-left-6 lg:-top-5 lg:z-10 lg:mb-0',
         )}
       >
-        <span className="text-fg-muted">{t('hero.widget.replaces')}</span>
-        <span className="relative inline-flex overflow-hidden text-fg">
+        <span className="text-grow-fg">{t('hero.widget.replaces')}</span>
+        <span className="relative inline-flex overflow-hidden text-grow-fg">
           <AnimatePresence mode="popLayout" initial={false}>
             <motion.span
               key={word}
@@ -54,7 +56,7 @@ export function ProjectWidget({ word }: { word: string }) {
               animate={{ opacity: 1, filter: 'blur(0px)' }}
               exit={{ opacity: 0, transition: { duration: 0.2 } }}
               transition={{ duration: 0.3, ease: [0.32, 0.72, 0, 1] }}
-              className="line-through decoration-accent decoration-2"
+              className="line-through decoration-current decoration-2"
             >
               {word}
             </motion.span>
@@ -62,8 +64,8 @@ export function ProjectWidget({ word }: { word: string }) {
         </span>
       </div>
 
-      <div className="shell lg:flex lg:flex-1 lg:flex-col">
-        <div className="core p-5 lg:flex lg:flex-1 lg:flex-col">
+      <div className="shell">
+        <div className="core p-5">
           <div className="flex items-center gap-3">
             <img
               src="/andrej.png"
@@ -76,9 +78,9 @@ export function ProjectWidget({ word }: { word: string }) {
             <span className="ml-auto font-mono text-[11px] text-fg-muted">#014</span>
           </div>
 
-          <ol className="well mt-4 divide-y divide-line-soft lg:flex lg:flex-1 lg:flex-col">
+          <ol className="well mt-4 divide-y divide-line-soft">
             {STEPS.map((step) => (
-              <li key={step.key} className="px-4 py-3 lg:flex lg:flex-1 lg:flex-col lg:justify-center">
+              <li key={step.key} className="px-4 py-3">
                 <div className="flex items-center gap-3">
                   <StepDot state={step.state} />
                   <span
@@ -90,7 +92,12 @@ export function ProjectWidget({ word }: { word: string }) {
                   >
                     {t(`hero.widget.${step.key}`)}
                   </span>
-                  <span className="ml-auto text-[12px] tabular-nums text-fg-muted">
+                  <span
+                    className={cn(
+                      'ml-auto text-[12px] tabular-nums',
+                      step.state === 'grow' ? 'text-grow-text' : 'text-fg-muted',
+                    )}
+                  >
                     {t(`hero.widget.${step.meta}`)}
                   </span>
                 </div>

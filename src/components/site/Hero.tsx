@@ -15,6 +15,11 @@ const SWAP_MS = 3000
 const FACE_EM = 1.15
 const TITLE =
   'text-[clamp(2.5rem,5.5vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.035em]'
+// Rolling word: serif italic on an amber highlight. The pause spacer must share it.
+const FACE = 'rounded-lg bg-grow px-2 font-display font-medium italic tracking-tight text-grow-fg'
+// Light-outline buttons on the green block.
+const ON_BRAND_OUTLINE =
+  'bg-transparent text-fg shadow-[inset_0_0_0_1px_var(--brand-muted)] hover:bg-brand-fg/10 hover:shadow-[inset_0_0_0_1px_var(--brand-fg)]'
 
 function useRollingIndex(paused: boolean) {
   const reduce = useReducedMotion()
@@ -45,13 +50,13 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid grid-cols-1 items-center gap-14 pb-16 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-24"
+      className="grid grid-cols-1 items-center gap-14 pb-10 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-16"
     >
       <motion.div
         initial="hidden"
         animate="visible"
         variants={staggerContainer}
-        className="lg:col-span-7"
+        className="on-brand lg:col-span-7"
       >
         <motion.div variants={staggerItem} className="relative">
           <h1 id="hero-title" className={`${TITLE} text-fg`}>
@@ -59,11 +64,11 @@ export function Hero() {
             <span aria-hidden="true">
               {t('hero.titleBefore')}{' '}
               <span
-                className="relative block font-semibold tracking-[-0.035em] text-accent"
+                className="relative block"
                 style={{ height: `${FACE_EM}em`, perspective: '10em' }}
               >
                 {/* reserves the widest face so the line never jumps */}
-                <span className="invisible">
+                <span className={`invisible ${FACE}`}>
                   {longest}
                   {t('hero.titleAfter')}
                 </span>
@@ -86,8 +91,8 @@ export function Hero() {
                       animate={{ opacity: i === face ? 1 : 0.25 }}
                       transition={{ duration: 0.5 }}
                     >
-                      {w}
-                      <span className="text-fg">
+                      <span className={FACE}>
+                        {w}
                         {t('hero.titleAfter')}
                       </span>
                     </motion.span>
@@ -102,15 +107,16 @@ export function Hero() {
               className={`${TITLE} pointer-events-none absolute inset-x-0 bottom-0 flex items-center whitespace-nowrap`}
               style={{ height: `${FACE_EM}em` }}
             >
-              <span aria-hidden="true" className="invisible">
-                {longest}
+              {/* follows the visible word, so the control sits right after it */}
+              <span aria-hidden="true" className={`invisible ${FACE}`}>
+                {word}
                 {t('hero.titleAfter')}
               </span>
               <Button
                 type="button"
                 variant="outline"
                 size="icon"
-                className="pointer-events-auto ml-3"
+                className={`pointer-events-auto ml-3 ${ON_BRAND_OUTLINE}`}
                 onClick={() => setPaused((p) => !p)}
                 aria-pressed={paused}
                 aria-label={t('hero.pauseAnimation')}
@@ -136,13 +142,13 @@ export function Hero() {
         </motion.p>
 
         <motion.div variants={staggerItem} className="mt-9 flex flex-wrap items-center gap-3">
-          <Button asChild size="lg" variant="accent">
+          <Button asChild size="lg" variant="accent" className="bg-brand-fg text-brand hover:bg-brand-fg/90">
             <a href="#contact">
               {t('hero.cta')}
               <ButtonArrow>↓</ButtonArrow>
             </a>
           </Button>
-          <Button asChild size="lg" variant="outline">
+          <Button asChild size="lg" variant="outline" className={ON_BRAND_OUTLINE}>
             <a href="#services">{t('hero.ctaSecondary')}</a>
           </Button>
         </motion.div>
@@ -166,7 +172,8 @@ export function Hero() {
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1], delay: 0.25 }}
-        className="lg:col-span-5 lg:self-stretch"
+        // overlaps the green block's bottom edge
+        className="relative z-10 -mb-24 lg:col-span-5 lg:-mb-28 lg:self-end"
       >
         <ProjectWidget word={word} />
       </motion.div>
