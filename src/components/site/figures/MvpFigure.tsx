@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { useTranslation } from 'react-i18next'
 import { cn } from '~/lib/utils'
 
@@ -26,33 +27,37 @@ export function MvpFigure() {
           </span>
         </div>
         <div
-          className="mt-4 grid gap-1"
-          style={{ gridTemplateColumns: `repeat(${WEEKS}, minmax(0, 1fr))` }}
+          className="mt-3 grid items-center gap-x-1 gap-y-0.5 sm:mt-4 sm:gap-y-1"
+          style={{ gridTemplateColumns: `auto repeat(${WEEKS}, minmax(0, 1fr))` }}
         >
           {Array.from({ length: WEEKS }, (_, i) => (
             <span
               key={i}
+              style={{ gridColumn: i + 2 }}
               className="text-center font-mono text-[8px] tabular-nums text-fg-muted sm:text-[9px]"
             >
               {t('figures.mvp.week')} {i + 1}
             </span>
           ))}
           {PHASES.map(([start, span, key], i) => (
-            <span
-              key={key}
-              style={{ gridColumn: `${start + 1} / span ${span}` }}
-              className={cn(
-                'truncate px-1.5 text-[8px] font-medium leading-5 sm:text-[10px] sm:leading-6',
-                i === PHASES.length - 1
-                  ? 'bg-accent text-bg'
-                  : 'bg-accent/20 text-fg',
-              )}
-            >
-              {t(`figures.mvp.${key}`)}
-            </span>
+            <Fragment key={key}>
+              <span
+                style={{ gridColumn: 1 }}
+                className="whitespace-nowrap pr-1 text-[8px] font-medium leading-4 text-fg sm:text-[10px] sm:leading-6"
+              >
+                {t(`figures.mvp.${key}`)}
+              </span>
+              <span
+                style={{ gridColumn: `${start + 2} / span ${span}` }}
+                className={cn(
+                  'h-4 sm:h-6',
+                  i === PHASES.length - 1 ? 'bg-accent' : 'bg-accent/20',
+                )}
+              />
+            </Fragment>
           ))}
         </div>
-        <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[9px] text-fg-muted sm:text-[10px]">
+        <ul className="mt-3 sm:mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[9px] text-fg-muted sm:text-[10px]">
           {(t('figures.mvp.facts', { returnObjects: true }) as string[]).map((f) => (
             <li key={f} className="flex items-center gap-1">
               <span className="text-accent">✓</span>

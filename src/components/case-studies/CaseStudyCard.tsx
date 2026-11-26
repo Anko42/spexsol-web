@@ -29,7 +29,7 @@ export function CaseStudyCard({ caseStudy }: { caseStudy: CaseStudy }) {
         <h3 className="text-balance text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
           {t(`${k}.name`)}
         </h3>
-        <p className="mt-1 line-clamp-2 text-[14px] leading-6 text-fg-muted">{t(`${k}.tagline`)}</p>
+        <p className="mt-1 md:line-clamp-2 text-[14px] leading-6 text-fg-muted">{t(`${k}.tagline`)}</p>
         <span className={`${tagClass} mt-2 sm:hidden`}>{t(`status.${caseStudy.status}`)}</span>
       </div>
       <div className="hidden flex-wrap gap-2 sm:flex">
