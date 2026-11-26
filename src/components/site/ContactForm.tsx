@@ -231,13 +231,11 @@ export function ContactForm({ defaultTopic = 'product' }: { defaultTopic?: Conta
         </div>
 
         <div className="flex flex-col gap-2">
-          <Label htmlFor="topic-select">{t('contact.topic')}</Label>
-
-          {/* Pills (sm and up) */}
+          <Label>{t('contact.topic')}</Label>
           <div
             role="radiogroup"
             aria-label={t('contact.topic')}
-            className="well hidden w-fit max-w-full flex-wrap gap-1 !rounded-[22px] p-1 sm:flex"
+            className="well flex w-fit max-w-full flex-wrap gap-1 !rounded-[22px] p-1"
           >
             {CONTACT_TOPICS.map((value) => {
               const selected = topic === value
@@ -260,23 +258,6 @@ export function ContactForm({ defaultTopic = 'product' }: { defaultTopic?: Conta
               )
             })}
           </div>
-
-          {/* Native select (mobile) */}
-          <select
-            id="topic-select"
-            value={topic}
-            onChange={(e) => setTopic(e.target.value as ContactTopic)}
-            className={cn(
-              'sm:hidden',
-              'h-11 w-full rounded-field border border-line bg-input px-3 text-base text-fg',
-            )}
-          >
-            {CONTACT_TOPICS.map((value) => (
-              <option key={value} value={value}>
-                {t(`contact.topics.${value}`)}
-              </option>
-            ))}
-          </select>
         </div>
 
         <div className="flex flex-col gap-2">
