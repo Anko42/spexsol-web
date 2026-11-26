@@ -13,7 +13,7 @@ export function Offer() {
   const { t } = useTranslation('home')
   const ga = useGoogleAnalytics()
   return (
-    <div className="well grid grid-cols-1 gap-2 !rounded-[22px] p-2 md:grid-cols-2">
+    <div className="well grid grid-cols-1 gap-4 md:gap-2 !rounded-[22px] p-2 md:grid-cols-2">
       {PLANS.map(({ key, topic }) => (
         <div
           key={key}

@@ -13,6 +13,8 @@ import { staggerContainer, staggerItem } from '~/lib/motion-presets'
 const SWAP_MS = 3000
 // Cube face height; half of it is the distance from the axis to each face.
 const FACE_EM = 1.15
+const TITLE =
+  'text-[clamp(2.5rem,5.5vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.035em]'
 
 function useRollingIndex(paused: boolean) {
   const reduce = useReducedMotion()
@@ -43,7 +45,7 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid grid-cols-1 items-center gap-14 pb-20 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-28"
+      className="grid grid-cols-1 items-center gap-14 pb-16 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-24"
     >
       <motion.div
         initial="hidden"
@@ -51,52 +53,80 @@ export function Hero() {
         variants={staggerContainer}
         className="lg:col-span-7"
       >
-        <motion.h1
-          id="hero-title"
-          variants={staggerItem}
-          className="text-[clamp(2.5rem,5.5vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.035em] text-fg"
-        >
-          <span className="sr-only">{t('hero.titleFull')}</span>
-          <span aria-hidden="true">
-            {t('hero.titleBefore')}{' '}
-            <span
-              className="relative block font-semibold tracking-[-0.035em] text-accent"
-              style={{ height: `${FACE_EM}em`, perspective: '10em' }}
+        <motion.div variants={staggerItem} className="relative">
+          <h1 id="hero-title" className={`${TITLE} text-fg`}>
+            <span className="sr-only">{t('hero.titleFull')}</span>
+            <span aria-hidden="true">
+              {t('hero.titleBefore')}{' '}
+              <span
+                className="relative block font-semibold tracking-[-0.035em] text-accent"
+                style={{ height: `${FACE_EM}em`, perspective: '10em' }}
+              >
+                {/* reserves the widest face so the line never jumps */}
+                <span className="invisible">
+                  {longest}
+                  {t('hero.titleAfter')}
+                </span>
+                <motion.span
+                  className="absolute inset-0 [transform-style:preserve-3d]"
+                  style={{ transformOrigin: `50% 50% -${FACE_EM / 2}em` }}
+                  initial={false}
+                  animate={{ rotateX: animating ? index * 90 : 0 }}
+                  transition={{ type: 'spring', duration: 0.9, bounce: 0.15 }}
+                >
+                  {words.map((w, i) => (
+                    <motion.span
+                      key={w}
+                      className="absolute inset-0 flex items-center whitespace-nowrap [backface-visibility:hidden]"
+                      style={{
+                        transform: `rotateX(${-90 * i}deg)`,
+                        transformOrigin: `50% 50% -${FACE_EM / 2}em`,
+                      }}
+                      initial={false}
+                      animate={{ opacity: i === face ? 1 : 0.25 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      {w}
+                      <span className="text-fg">
+                        {t('hero.titleAfter')}
+                      </span>
+                    </motion.span>
+                  ))}
+                </motion.span>
+              </span>
+            </span>
+          </h1>
+          {/* Outside the h1 so it stays out of the heading name; sits right after the rolling word. */}
+          {animating && (
+            <div
+              className={`${TITLE} pointer-events-none absolute inset-x-0 bottom-0 flex items-center whitespace-nowrap`}
+              style={{ height: `${FACE_EM}em` }}
             >
-              {/* reserves the widest face so the line never jumps */}
-              <span className="invisible">
+              <span aria-hidden="true" className="invisible">
                 {longest}
                 {t('hero.titleAfter')}
               </span>
-              <motion.span
-                className="absolute inset-0 [transform-style:preserve-3d]"
-                style={{ transformOrigin: `50% 50% -${FACE_EM / 2}em` }}
-                initial={false}
-                animate={{ rotateX: animating ? index * 90 : 0 }}
-                transition={{ type: 'spring', duration: 0.9, bounce: 0.15 }}
+              <Button
+                type="button"
+                variant="outline"
+                size="icon"
+                className="pointer-events-auto ml-3"
+                onClick={() => setPaused((p) => !p)}
+                aria-pressed={paused}
+                aria-label={t('hero.pauseAnimation')}
+                title={t('hero.pauseAnimation')}
               >
-                {words.map((w, i) => (
-                  <motion.span
-                    key={w}
-                    className="absolute inset-0 flex items-center whitespace-nowrap [backface-visibility:hidden]"
-                    style={{
-                      transform: `rotateX(${-90 * i}deg)`,
-                      transformOrigin: `50% 50% -${FACE_EM / 2}em`,
-                    }}
-                    initial={false}
-                    animate={{ opacity: i === face ? 1 : 0.25 }}
-                    transition={{ duration: 0.5 }}
-                  >
-                    {w}
-                    <span className="text-fg">
-                      {t('hero.titleAfter')}
-                    </span>
-                  </motion.span>
-                ))}
-              </motion.span>
-            </span>
-          </span>
-        </motion.h1>
+                <svg viewBox="0 0 16 16" className="size-3.5" fill="currentColor" aria-hidden="true">
+                  {paused ? (
+                    <path d="M5 3.5v9l7-4.5-7-4.5Z" />
+                  ) : (
+                    <path d="M5 3.5h2v9H5zM9 3.5h2v9H9z" />
+                  )}
+                </svg>
+              </Button>
+            </div>
+          )}
+        </motion.div>
 
         <motion.p
           variants={staggerItem}
@@ -115,25 +145,6 @@ export function Hero() {
           <Button asChild size="lg" variant="outline">
             <a href="#services">{t('hero.ctaSecondary')}</a>
           </Button>
-          {animating && (
-            <Button
-              type="button"
-              variant="outline"
-              size="icon"
-              onClick={() => setPaused((p) => !p)}
-              aria-pressed={paused}
-              aria-label={t('hero.pauseAnimation')}
-              title={t('hero.pauseAnimation')}
-            >
-              <svg viewBox="0 0 16 16" className="size-3.5" fill="currentColor" aria-hidden="true">
-                {paused ? (
-                  <path d="M5 3.5v9l7-4.5-7-4.5Z" />
-                ) : (
-                  <path d="M5 3.5h2v9H5zM9 3.5h2v9H9z" />
-                )}
-              </svg>
-            </Button>
-          )}
         </motion.div>
         <motion.div variants={staggerItem} className="mt-6 flex items-center gap-3">
           <Image
@@ -144,7 +155,9 @@ export function Hero() {
             className="size-8 rounded-full border border-line object-cover object-top"
           />
           <p className="label">
-            <span className="text-fg">{t('ceo.name')}</span> · {t('ceo.role')} · {t('hero.note')}
+            <span className="text-fg">{t('ceo.name')}</span> · {t('ceo.role')}
+            <span className="max-sm:hidden"> · </span>
+            <span className="block sm:inline">{t('hero.note')}</span>
           </p>
         </motion.div>
       </motion.div>
@@ -153,7 +166,7 @@ export function Hero() {
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1], delay: 0.25 }}
-        className="lg:col-span-5"
+        className="lg:col-span-5 lg:self-stretch"
       >
         <ProjectWidget word={word} />
       </motion.div>

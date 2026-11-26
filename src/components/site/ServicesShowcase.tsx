@@ -132,64 +132,66 @@ export function ServicesShowcase() {
           aria-labelledby={`service-tab-${topic}`}
           className="lg:col-span-7"
         >
-          <div className="shell">
-            <div className="core relative h-[260px] overflow-hidden sm:h-[340px] lg:h-auto">
-              <AnimatePresence mode="wait" initial={false}>
-                <motion.div
-                  key={topic}
-                  className="absolute inset-0 lg:static"
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -8 }}
-                  transition={{ duration: 0.25, ease: [0.32, 0.72, 0, 1] }}
-                >
-                  <Figure />
-                </motion.div>
-              </AnimatePresence>
-            </div>
-          </div>
-          <div className="mt-5 flex flex-col gap-4 px-1">
-            <p className="max-w-[48ch] text-[15px] leading-6 text-fg-muted lg:hidden">
-              {t(`services.${topic}.description`)}
-            </p>
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <ul
-                aria-label={t("services.deliverablesLabel")}
-                className="flex flex-wrap gap-2"
-              >
-                {(
-                  t(`services.${topic}.deliverables`, {
-                    returnObjects: true,
-                  }) as string[]
-                ).map((item) => (
-                  <li
-                    key={item}
-                    className="inline-flex h-8 items-center gap-1.5 rounded-full bg-surface px-3 text-[13px] text-fg shadow-[0_0_0_1px_var(--line-soft)]"
+          <div className="lg:sticky lg:top-28">
+            <div className="shell">
+              <div className="core relative h-[260px] overflow-hidden sm:h-[340px] lg:h-auto">
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.div
+                    key={topic}
+                    className="absolute inset-0 lg:static"
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -8 }}
+                    transition={{ duration: 0.25, ease: [0.32, 0.72, 0, 1] }}
                   >
-                    <span
-                      aria-hidden="true"
-                      className="text-[11px] text-accent"
+                    <Figure />
+                  </motion.div>
+                </AnimatePresence>
+              </div>
+            </div>
+            <div className="mt-5 flex flex-col gap-4 px-1">
+              <p className="max-w-[48ch] text-[15px] leading-6 text-fg-muted lg:hidden">
+                {t(`services.${topic}.description`)}
+              </p>
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <ul
+                  aria-label={t("services.deliverablesLabel")}
+                  className="flex flex-wrap gap-2"
+                >
+                  {(
+                    t(`services.${topic}.deliverables`, {
+                      returnObjects: true,
+                    }) as string[]
+                  ).map((item) => (
+                    <li
+                      key={item}
+                      className="inline-flex h-8 items-center gap-1.5 rounded-full bg-surface px-3 text-[13px] text-fg shadow-[0_0_0_1px_var(--line-soft)]"
                     >
-                      ✓
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <a
-                href="#contact"
-                onClick={(e) => {
-                  e.preventDefault();
-                  ga.event("select_content", {
-                    content_type: "service_card",
-                    item_id: topic,
-                  });
-                  selectContactTopic(topic);
-                }}
-                className="link-underline shrink-0 self-start text-[15px] font-medium text-fg sm:self-center"
-              >
-                {t("cards.cta")} <span aria-hidden="true">→</span>
-              </a>
+                      <span
+                        aria-hidden="true"
+                        className="text-[11px] text-accent"
+                      >
+                        ✓
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    ga.event("select_content", {
+                      content_type: "service_card",
+                      item_id: topic,
+                    });
+                    selectContactTopic(topic);
+                  }}
+                  className="link-underline shrink-0 self-start text-[15px] font-medium text-fg sm:self-center"
+                >
+                  {t("cards.cta")} <span aria-hidden="true">→</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>

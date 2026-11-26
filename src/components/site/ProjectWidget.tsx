@@ -37,7 +37,7 @@ export function ProjectWidget({ word }: { word: string }) {
   const reduce = useReducedMotion()
 
   return (
-    <div aria-hidden="true" className="relative mx-auto w-full max-w-[440px]">
+    <div aria-hidden="true" className="relative mx-auto w-full max-w-[440px] lg:flex lg:h-full lg:flex-col">
       {/* Replaces chip, synced with the headline word */}
       <div
         className={cn(
@@ -62,8 +62,8 @@ export function ProjectWidget({ word }: { word: string }) {
         </span>
       </div>
 
-      <div className="shell">
-        <div className="core p-5">
+      <div className="shell lg:flex lg:flex-1 lg:flex-col">
+        <div className="core p-5 lg:flex lg:flex-1 lg:flex-col">
           <div className="flex items-center gap-3">
             <img
               src="/andrej.png"
@@ -76,9 +76,9 @@ export function ProjectWidget({ word }: { word: string }) {
             <span className="ml-auto font-mono text-[11px] text-fg-muted">#014</span>
           </div>
 
-          <ol className="well mt-4 divide-y divide-line-soft">
+          <ol className="well mt-4 divide-y divide-line-soft lg:flex lg:flex-1 lg:flex-col">
             {STEPS.map((step) => (
-              <li key={step.key} className="px-4 py-3">
+              <li key={step.key} className="px-4 py-3 lg:flex lg:flex-1 lg:flex-col lg:justify-center">
                 <div className="flex items-center gap-3">
                   <StepDot state={step.state} />
                   <span
