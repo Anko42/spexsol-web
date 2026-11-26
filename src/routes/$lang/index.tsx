@@ -75,7 +75,7 @@ function Home() {
         </section>
       )}
 
-      <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 py-16 lg:py-24">
+      <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 pt-16 pb-10 lg:pt-24 lg:pb-14">
         <div className="mb-8 lg:mb-10">
           <SectionHead
             id="offer-title"
@@ -86,7 +86,7 @@ function Home() {
         <Offer />
       </section>
 
-      <section aria-labelledby="faq-title" className="pb-16 lg:pb-24">
+      <section aria-labelledby="faq-title" className="pb-6 lg:pb-10">
         <div className="mb-6 lg:mb-8">
           <SectionHead id="faq-title" title={t('faq.heading')} />
         </div>
