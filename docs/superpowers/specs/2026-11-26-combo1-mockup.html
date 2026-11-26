@@ -1,0 +1,188 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono&display=swap">
+<style>
+ .cb{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+ .cb .card-image{padding:0;overflow:hidden}
+ .p{font-family:Geist,system-ui;font-size:10.5px;line-height:1.45;color:#17160f;background:#f3f1ec}
+ .p .nav{margin:0 auto;width:66%;height:24px;border-radius:99px;background:#fdfcfa;box-shadow:0 0 0 1px rgba(23,22,15,.1);display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:8.5px;color:#5e5b52}
+ .p .h1{font-weight:700;letter-spacing:-.04em;line-height:.95}
+ .p .h2{font-weight:700;letter-spacing:-.03em;font-size:19px;line-height:1}
+ .p .mut{color:#5e5b52}
+ .p .btn{display:inline-block;padding:6px 11px;border-radius:99px;font-size:8.5px;font-weight:500}
+ .p .wid{background:#fdfcfa;border-radius:12px;box-shadow:0 0 0 1px rgba(23,22,15,.1),0 14px 30px -18px rgba(23,22,15,.35);padding:9px;font-size:8.5px;color:#17160f}
+ .p .row{display:flex;justify-content:space-between;padding:5px 6px;border-bottom:1px solid rgba(23,22,15,.06)}
+ .p .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#166534;margin-right:5px;vertical-align:middle}
+ .p .mono{font-family:'Geist Mono',monospace;font-size:7.5px;letter-spacing:.08em}
+ .p .tag-b{font:7px 'Geist Mono';background:#dcebdd;color:#166534;padding:1px 5px;border-radius:4px}
+ .p .tag-g{font:7px 'Geist Mono';background:#fbe9c2;color:#8a5a00;padding:1px 5px;border-radius:4px}
+ .p .card2{background:#fdfcfa;border-radius:12px;box-shadow:0 0 0 1px rgba(23,22,15,.08);padding:12px}
+ .p .li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid rgba(23,22,15,.08)}
+ @media(max-width:1100px){.cb{grid-template-columns:1fr}}
+</style>
+
+<h2>Two ways to combine them</h2>
+<p class="subtitle">Both: amber = "grow" (E), full-offer strip (C), dark band for services (B). Difference is the hero: green block (A) vs sage side panel (F). Scroll each. Click the one you prefer.</p>
+
+<div class="cards cb">
+
+<!-- COMBO 1 -->
+<div class="card" data-choice="combo-1-green" onclick="toggleSelect(this)">
+ <div class="card-image"><div class="p">
+
+  <!-- hero A -->
+  <div style="background:#166534;color:#f2f7ef;padding:12px 0 0;border-radius:0 0 26px 26px">
+   <div class="nav" style="background:rgba(242,247,239,.1);box-shadow:0 0 0 1px rgba(242,247,239,.22);color:#cfe3d4"><b style="color:#fff">spexsol.sk</b><span>Products · Case studies · Contact · en/sk</span></div>
+   <div style="display:grid;grid-template-columns:1.15fr 1fr;gap:18px;padding:30px 28px 0;align-items:start">
+    <div>
+     <div class="h1" style="font-size:34px">Still running your business on <span style="color:#1d1b17;background:#f2c96b;padding:0 4px;border-radius:4px">spreadsheets?</span></div>
+     <div style="margin-top:10px;color:#cfe3d4;max-width:270px">We build the app, then make sure it's measured, found on Google and in AI answers, and ahead of your competitors.</div>
+     <div style="margin-top:12px"><span class="btn" style="background:#f2f7ef;color:#166534">Describe your project ↓</span> <span class="btn" style="box-shadow:inset 0 0 0 1px rgba(242,247,239,.45)">See what we build</span></div>
+     <div style="margin-top:12px;color:#a9cdb4;font-size:8.5px">● Andrej Skalicky · Founder · reply within 1 business day</div>
+    </div>
+    <div class="wid" style="margin-bottom:-34px;position:relative">
+     <span style="position:absolute;top:-9px;left:12px;background:#f2c96b;border-radius:99px;padding:2px 8px;font-size:7.5px;font-weight:600">Replaces spreadsheets</span>
+     <div style="font-weight:600;margin:6px 0 4px">Example project <span class="mono mut" style="float:right">#014</span></div>
+     <div class="row"><span><i class="dot"></i>Discovery</span><span class="mut">Done</span></div>
+     <div class="row"><span><i class="dot"></i>Design</span><span class="mut">Done</span></div>
+     <div class="row"><span><i class="dot"></i>Build</span><span class="mut">Week 3 of 6</span></div>
+     <div class="row"><span><i class="dot" style="background:none;box-shadow:inset 0 0 0 1px #999"></i>Launch</span><span class="mut">App Store</span></div>
+     <div class="row" style="border:0"><span><i class="dot" style="background:#e0a92e"></i>Grow</span><span style="color:#8a5a00">analytics · SEO</span></div>
+    </div>
+   </div>
+   <div style="height:26px"></div>
+  </div>
+
+  <!-- strip C+E -->
+  <div style="margin:44px 28px 0;display:grid;grid-template-columns:repeat(5,1fr);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(23,22,15,.1)">
+   <div style="background:#166534;color:#f2f7ef;padding:10px 8px"><div class="mono" style="opacity:.7">BUILD</div><b>App &amp; web</b><div style="opacity:.8;font-size:8.5px">MVP in weeks</div></div>
+   <div style="background:#dcebdd;padding:10px 8px"><div class="mono" style="color:#166534">BUILD</div><b>Automation</b><div class="mut" style="font-size:8.5px">+ AI features</div></div>
+   <div style="background:#fbe9c2;padding:10px 8px"><div class="mono" style="color:#8a5a00">GROW</div><b>Measure</b><div class="mut" style="font-size:8.5px">analytics day 1</div></div>
+   <div style="background:#fcf1d8;padding:10px 8px"><div class="mono" style="color:#8a5a00">GROW</div><b>Get found</b><div class="mut" style="font-size:8.5px">SEO + AI search</div></div>
+   <div style="background:#fdf8ec;padding:10px 8px"><div class="mono" style="color:#8a5a00">GROW</div><b>Stay ahead</b><div class="mut" style="font-size:8.5px">competitor review</div></div>
+  </div>
+
+  <!-- dark band B -->
+  <div style="background:#17160f;color:#ece9e1;margin:28px 12px 0;border-radius:22px;padding:22px 18px">
+   <div class="h2">What we do</div><div style="color:#a19d92;margin-top:4px">Pick an area to see what you get.</div>
+   <div style="display:grid;grid-template-columns:1fr 1.3fr;gap:14px;margin-top:14px">
+    <div style="line-height:2.1;color:#a19d92">
+     <div style="background:#23221e;color:#ece9e1;border-radius:7px;padding:0 8px"><span class="tag-b" style="background:#1f3a29;color:#8fd3a6">BUILD</span> MVP in weeks</div>
+     <div style="padding:0 8px">End-to-end product</div><div style="padding:0 8px">Automation &amp; scripts</div><div style="padding:0 8px">AI integrations</div>
+     <div style="padding:0 8px"><span class="tag-g" style="background:#3a2f17;color:#f2c96b">GROW</span> Analytics, SEO &amp; AI search</div>
+     <div style="padding:0 8px">Advisory &amp; audits</div>
+    </div>
+    <div style="background:#23221e;border-radius:12px;padding:10px">
+     <div style="display:flex;justify-content:space-between"><b>MVP plan</b><span style="background:#6dbb8a;color:#0b2615;border-radius:99px;padding:1px 6px;font-size:7.5px">v1.0 live</span></div>
+     <div style="margin-top:10px;font-size:8px;color:#a19d92;line-height:1.9">
+      <div>List <span style="display:inline-block;width:18%;height:6px;background:#6dbb8a44;vertical-align:middle;margin-left:16px"></span></div>
+      <div>Design <span style="display:inline-block;width:28%;height:6px;background:#6dbb8a44;vertical-align:middle;margin-left:4px"></span></div>
+      <div>Build <span style="display:inline-block;width:40%;height:6px;background:#6dbb8a66;vertical-align:middle;margin-left:30px"></span></div>
+      <div>Launch <span style="display:inline-block;width:12%;height:6px;background:#6dbb8a;vertical-align:middle;margin-left:80px"></span></div>
+     </div>
+    </div>
+   </div>
+  </div>
+
+  <!-- work -->
+  <div style="padding:30px 28px 0">
+   <div class="h2">Products &amp; case studies</div>
+   <div style="margin-top:10px">
+    <div class="li"><span><b>JARVIS: AI Operations Assistant</b><br><span class="mut">Running daily at SpexSol since August 2026.</span></span><span class="mono" style="border:1px solid rgba(23,22,15,.15);padding:2px 5px;border-radius:3px;color:#166534">IN PRODUCTION</span></div>
+    <div class="li"><span><b>Service Report Digitization</b><br><span class="mut">Field reports into usable records.</span></span><span class="mono mut" style="border:1px solid rgba(23,22,15,.15);padding:2px 5px;border-radius:3px">PROPOSED</span></div>
+   </div>
+  </div>
+
+  <!-- offer -->
+  <div style="padding:28px 28px 0">
+   <div class="h2">Ways to work with us</div>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
+    <div class="card2"><span class="tag-b">ONE-OFF</span><div style="font-weight:600;margin-top:6px">Fixed-price project</div><div class="mut" style="font-size:9px;margin-top:3px">Scope and price agreed up front.</div></div>
+    <div class="card2" style="background:#fbe9c2;box-shadow:none"><span class="tag-g" style="background:#f2c96b">ONGOING</span><div style="font-weight:600;margin-top:6px">Monthly partnership</div><div style="font-size:9px;margin-top:3px;color:#6b5320">Build + grow: SEO, analytics, competitor checks every month.</div></div>
+   </div>
+  </div>
+
+  <!-- contact -->
+  <div style="background:#166534;color:#f2f7ef;margin:28px 12px 12px;border-radius:22px;padding:20px 18px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+   <div><div class="h2">Start a conversation</div><div style="color:#cfe3d4;margin-top:6px">We reply within one business day.</div></div>
+   <div style="background:#fdfcfa;border-radius:12px;padding:10px;color:#17160f;font-size:8.5px">Name ______<br>Email ______<br><span class="tag-b">App</span> <span class="tag-g">SEO</span> <span class="tag-b">Automation</span><div style="margin-top:6px"><span class="btn" style="background:#166534;color:#fff">Send</span></div></div>
+  </div>
+
+ </div></div>
+ <div class="card-body"><h3>Combo 1 · Green bookends</h3><p>Green hero (A) and green contact block at the end frame the page. Widget overlaps the green edge and gains a "Grow" step. Amber marks grow everywhere (E). Strip (C) under hero; services in dark band (B). Monthly partnership card turns amber = "build + grow". Boldest.</p></div>
+</div>
+
+<!-- COMBO 2 -->
+<div class="card" data-choice="combo-2-sage" onclick="toggleSelect(this)">
+ <div class="card-image"><div class="p">
+
+  <!-- hero F -->
+  <div style="padding-top:12px"><div class="nav"><b style="color:#17160f">spexsol.sk</b><span>Products · Case studies · Contact · en/sk</span></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;margin-top:16px">
+   <div style="padding:22px 16px 0 28px">
+    <div class="h1" style="font-size:32px">Still running your business on <span style="color:#166534;background:linear-gradient(transparent 68%,#f2c96b 68%)">spreadsheets?</span></div>
+    <div class="mut" style="margin-top:10px">We build the app, then make sure it's measured, found on Google and in AI answers, and ahead of your competitors.</div>
+    <div style="margin-top:12px"><span class="btn" style="background:#166534;color:#fff">Describe your project ↓</span> <span class="btn" style="background:#fdfcfa;box-shadow:0 0 0 1px rgba(23,22,15,.12)">See what we build</span></div>
+    <div class="mut" style="margin-top:12px;font-size:8.5px">● Andrej Skalicky · Founder · reply within 1 business day</div>
+   </div>
+   <div style="background:#e6efe4;border-radius:24px 0 0 24px;padding:16px 18px">
+    <div class="wid" style="position:relative">
+     <span style="position:absolute;top:-9px;left:12px;background:#f2c96b;border-radius:99px;padding:2px 8px;font-size:7.5px;font-weight:600">Replaces spreadsheets</span>
+     <div style="font-weight:600;margin:6px 0 4px">Example project <span class="mono mut" style="float:right">#014</span></div>
+     <div class="row"><span><i class="dot"></i>Discovery</span><span class="mut">Done</span></div>
+     <div class="row"><span><i class="dot"></i>Build</span><span class="mut">Week 3 of 6</span></div>
+     <div class="row"><span><i class="dot" style="background:none;box-shadow:inset 0 0 0 1px #999"></i>Launch</span><span class="mut">App Store</span></div>
+     <div class="row" style="border:0"><span><i class="dot" style="background:#e0a92e"></i>Grow</span><span style="color:#8a5a00">analytics · SEO</span></div>
+    </div>
+    <div class="mono" style="color:#166534;margin:12px 0 6px">AFTER LAUNCH WE KEEP GOING</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;font-size:8.5px">
+     <div style="background:#fdfcfa;border-radius:8px;padding:6px"><span class="tag-g">GROW</span><br><b>Measure</b></div>
+     <div style="background:#fdfcfa;border-radius:8px;padding:6px"><span class="tag-g">GROW</span><br><b>Google SEO</b></div>
+     <div style="background:#fdfcfa;border-radius:8px;padding:6px"><span class="tag-g">GROW</span><br><b>AI search</b></div>
+     <div style="background:#fdfcfa;border-radius:8px;padding:6px"><span class="tag-g">GROW</span><br><b>Competitors</b></div>
+    </div>
+   </div>
+  </div>
+
+  <!-- dark band B -->
+  <div style="background:#17160f;color:#ece9e1;margin:28px 12px 0;border-radius:22px;padding:22px 18px">
+   <div class="h2">What we do</div><div style="color:#a19d92;margin-top:4px">Build it, then grow it.</div>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">
+    <div><div class="mono" style="color:#8fd3a6;margin-bottom:6px">BUILD</div>
+     <div style="background:#23221e;border-radius:9px;padding:8px;margin-bottom:5px"><b>MVP in weeks</b><div style="color:#a19d92;font-size:8.5px">Web and iOS, 4–8 weeks</div></div>
+     <div style="background:#23221e;border-radius:9px;padding:8px;margin-bottom:5px"><b>Automation &amp; scripts</b></div>
+     <div style="background:#23221e;border-radius:9px;padding:8px"><b>AI integrations</b></div></div>
+    <div><div class="mono" style="color:#f2c96b;margin-bottom:6px">GROW</div>
+     <div style="background:#2b2516;border-radius:9px;padding:8px;margin-bottom:5px"><b>Analytics</b><div style="color:#bfae86;font-size:8.5px">tracking from day one</div></div>
+     <div style="background:#2b2516;border-radius:9px;padding:8px;margin-bottom:5px"><b>SEO + AI search</b></div>
+     <div style="background:#2b2516;border-radius:9px;padding:8px"><b>Competitor review</b></div></div>
+   </div>
+  </div>
+
+  <!-- work -->
+  <div style="padding:30px 28px 0">
+   <div class="h2">Products &amp; case studies</div>
+   <div style="margin-top:10px">
+    <div class="li"><span><b>JARVIS: AI Operations Assistant</b><br><span class="mut">Running daily at SpexSol since August 2026.</span></span><span class="mono" style="border:1px solid rgba(23,22,15,.15);padding:2px 5px;border-radius:3px;color:#166534">IN PRODUCTION</span></div>
+    <div class="li"><span><b>Service Report Digitization</b><br><span class="mut">Field reports into usable records.</span></span><span class="mono mut" style="border:1px solid rgba(23,22,15,.15);padding:2px 5px;border-radius:3px">PROPOSED</span></div>
+   </div>
+  </div>
+
+  <!-- offer -->
+  <div style="padding:28px 28px 0">
+   <div class="h2">Ways to work with us</div>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
+    <div class="card2"><span class="tag-b">ONE-OFF</span><div style="font-weight:600;margin-top:6px">Fixed-price project</div><div class="mut" style="font-size:9px;margin-top:3px">Scope and price agreed up front.</div></div>
+    <div class="card2"><span class="tag-g">ONGOING</span><div style="font-weight:600;margin-top:6px">Monthly partnership</div><div class="mut" style="font-size:9px;margin-top:3px">Build + grow every month.</div></div>
+   </div>
+  </div>
+
+  <!-- contact -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;margin:28px 0 12px">
+   <div style="padding:10px 16px 0 28px"><div class="h2">Start a conversation</div><div class="mut" style="margin-top:6px">We reply within one business day.</div></div>
+   <div style="background:#e6efe4;border-radius:24px 0 0 24px;padding:14px 18px"><div style="background:#fdfcfa;border-radius:12px;padding:10px;font-size:8.5px">Name ______<br>Email ______<br><span class="tag-b">App</span> <span class="tag-g">SEO</span> <span class="tag-b">Automation</span><div style="margin-top:6px"><span class="btn" style="background:#166534;color:#fff">Send</span></div></div></div>
+  </div>
+
+ </div></div>
+ <div class="card-body"><h3>Combo 2 · Sage panels</h3><p>Sage side panel (F) in hero holds widget + "after launch we keep going" grow tiles (C merged in). Services dark band (B) split into Build vs Grow columns (E). Contact repeats the sage panel. Calmer, more informative, closer to today.</p></div>
+</div>
+
+</div>
