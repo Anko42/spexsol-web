@@ -231,10 +231,10 @@ export function ContactForm({ defaultTopic = 'product' }: { defaultTopic?: Conta
         </div>
 
         <div className="flex flex-col gap-2">
-          <Label>{t('contact.topic')}</Label>
+          <Label id="contact-topic-label">{t('contact.topic')}</Label>
           <div
             role="radiogroup"
-            aria-label={t('contact.topic')}
+            aria-labelledby="contact-topic-label"
             className="well flex w-fit max-w-full flex-wrap gap-1 !rounded-[22px] p-1"
           >
             {CONTACT_TOPICS.map((value) => {
