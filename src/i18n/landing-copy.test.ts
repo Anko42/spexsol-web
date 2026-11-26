@@ -30,3 +30,12 @@ test('AC-004 contact form has no topic select', () => {
   assert.ok(!src.includes('<select'))
   assert.ok(src.includes('role="radiogroup"'))
 })
+
+test('AC-209 topic radiogroup is named by its visible label', () => {
+  const src = read('../components/site/ContactForm.tsx')
+  const tag = src.match(/<div[^>]*role="radiogroup"[^>]*>/s)?.[0] ?? ''
+  const id = tag.match(/aria-labelledby="([^"]+)"/)?.[1]
+  assert.ok(id, 'radiogroup has aria-labelledby')
+  assert.ok(!tag.includes('aria-label='), 'no separate aria-label')
+  assert.ok(src.includes(`<Label id="${id}"`), 'visible Label carries the id')
+})
