@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { cn } from '~/lib/utils'
 
 export function ThemeToggle({ className }: { className?: string }) {
+  const { t } = useTranslation('common')
   const [isDark, setIsDark] = useState(false)
 
   useEffect(() => {
@@ -25,7 +27,7 @@ export function ThemeToggle({ className }: { className?: string }) {
     <button
       type="button"
       onClick={toggle}
-      aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
+      aria-label={t(isDark ? 'theme.switchToLight' : 'theme.switchToDark')}
       className={cn(
         'label inline-flex h-9 min-w-9 cursor-pointer items-center justify-center gap-2 rounded-full px-2.5 transition-colors duration-150 hover:bg-fg/5 hover:!text-fg',
         className,
@@ -42,7 +44,7 @@ export function ThemeToggle({ className }: { className?: string }) {
           )}
         />
       </span>
-      <span className="hidden sm:inline">{isDark ? 'Dark' : 'Light'}</span>
+      <span className="hidden sm:inline">{t(isDark ? 'theme.dark' : 'theme.light')}</span>
     </button>
   )
 }
