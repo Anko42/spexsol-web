@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { useGoogleAnalytics } from 'tanstack-router-ga4'
 import { Button, ButtonArrow } from '~/components/ui/button'
 import { selectContactTopic, type ContactTopic } from '~/lib/contact-schema'
+import { cn } from '~/lib/utils'
 
 const PLANS: Array<{ key: string; topic: ContactTopic }> = [
   { key: 'fixed', topic: 'product' },
@@ -17,9 +18,19 @@ export function Offer() {
       {PLANS.map(({ key, topic }) => (
         <div
           key={key}
-          className="flex flex-col rounded-[16px] bg-surface p-6 shadow-[0_0_0_1px_var(--line-soft)] sm:p-8"
+          className={cn(
+            'flex flex-col rounded-[16px] p-6 shadow-[0_0_0_1px_var(--line-soft)] sm:p-8',
+            key === 'monthly' ? 'bg-grow-soft' : 'bg-surface',
+          )}
         >
-          <p className="eyebrow self-start">{t(`offer.${key}.tag`)}</p>
+          <p
+            className={cn(
+              'eyebrow self-start',
+              key === 'monthly' && '!bg-grow !text-grow-fg !shadow-none',
+            )}
+          >
+            {t(`offer.${key}.tag`)}
+          </p>
           <h3 className="mt-3 text-[24px] font-semibold leading-8 tracking-[-0.02em] text-fg">
             {t(`offer.${key}.title`)}
           </h3>
@@ -29,7 +40,10 @@ export function Offer() {
           <ul className="mt-6 flex flex-1 flex-col gap-2.5">
             {(t(`offer.${key}.points`, { returnObjects: true }) as string[]).map((p) => (
               <li key={p} className="flex gap-2.5 text-[15px] leading-6 text-fg">
-                <span aria-hidden="true" className="mt-px text-[12px] text-accent">
+                <span aria-hidden="true" className={cn(
+                    'mt-px text-[12px]',
+                    key === 'monthly' ? 'text-grow-text' : 'text-accent',
+                  )}>
                   ✓
                 </span>
                 {p}

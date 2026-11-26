@@ -17,12 +17,15 @@ export function ContactSection({
     <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-6">
       <div className="lg:col-span-5">
         <div className="flex flex-col gap-8 lg:sticky lg:top-28">
+          {/* Cream text for the landing page's green block; only the landing page shows the title. */}
           {showTitle && (
-            <SectionHead
-              id="contact-title"
-              title={t('contact.title')}
-              description={t('contact.subtitle')}
-            />
+            <div className="on-brand">
+              <SectionHead
+                id="contact-title"
+                title={t('contact.title')}
+                description={t('contact.subtitle')}
+              />
+            </div>
           )}
           <div className="shell">
             <div className="core p-6">

@@ -9,7 +9,7 @@
     ],
     "titleAfter": "?",
     "titleFull": "Still running your business on spreadsheets and paper forms?",
-    "subtitle": "We replace them with apps, automations and AI that fit how you work — designed, built and supported by one engineer you talk to directly.",
+    "subtitle": "We build the app, then make sure it's measured, found on Google and in AI answers, and ahead of your competitors.",
     "cta": "Describe your project",
     "ctaSecondary": "See what we build",
     "note": "Reply within 1 business day",
@@ -19,6 +19,8 @@
       "design": "Design",
       "build": "Build",
       "launch": "Launch",
+      "grow": "Grow",
+      "growMeta": "analytics · SEO",
       "done": "Done",
       "progress": "Week 3 of 6",
       "store": "App Store",
@@ -26,6 +28,35 @@
       "reply": "Reply within 1 business day"
     },
     "pauseAnimation": "Pause headline animation"
+  },
+  "tags": {
+    "build": "Build",
+    "grow": "Grow"
+  },
+  "strip": {
+    "label": "What we cover",
+    "items": [
+      {
+        "title": "App & web",
+        "note": "MVP in weeks"
+      },
+      {
+        "title": "Automation",
+        "note": "plus AI features"
+      },
+      {
+        "title": "Measure",
+        "note": "analytics from day one"
+      },
+      {
+        "title": "Get found",
+        "note": "SEO and AI search"
+      },
+      {
+        "title": "Stay ahead",
+        "note": "competitor review"
+      }
+    ]
   },
   "ceo": {
     "name": "Andrej Skalicky",
@@ -35,7 +66,7 @@
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
   "contact": {
-    "title": "Start a conversation",
+    "title": "Start a <i>conversation</i>",
     "subtitle": "Tell us what you're building. No obligation, we reply within one business day.",
     "fullName": "Full name",
     "fullNamePlaceholder": "Jana Kováčová",
@@ -123,6 +154,16 @@
         "Cost & quality monitoring"
       ]
     },
+    "grow": {
+      "title": "Analytics, SEO & AI search",
+      "description": "We wire up analytics, make your pages readable for Google and AI assistants, and review what your competitors are doing.",
+      "deliverables": [
+        "Analytics setup",
+        "Technical SEO",
+        "AI-search readiness",
+        "Competitor review"
+      ]
+    },
     "advisory": {
       "title": "Advisory & audits",
       "description": "A second pair of eyes on architecture, code or the decisions behind them.",
@@ -133,7 +174,7 @@
         "Follow-up call"
       ]
     },
-    "heading": "What we do",
+    "heading": "What we <i>do</i>",
     "lead": "Pick an area to see what you get.",
     "deliverablesLabel": "What you get"
   },
@@ -182,15 +223,36 @@
         "Weekly demos",
         "Your repo & accounts"
       ]
+    },
+    "grow": {
+      "title": "Monthly review",
+      "items": [
+        {
+          "label": "Analytics events",
+          "status": "tracked"
+        },
+        {
+          "label": "Google Search Console",
+          "status": "checked"
+        },
+        {
+          "label": "AI answers",
+          "status": "checked"
+        },
+        {
+          "label": "Competitors",
+          "status": "reviewed"
+        }
+      ]
     }
   },
   "offer": {
-    "heading": "Ways to work with us",
+    "heading": "Ways to <i>work</i> with us",
     "lead": "We don't bill by the hour. Scope and price are agreed up front, based on what you need.",
     "monthly": {
       "tag": "Ongoing",
       "title": "Monthly partnership",
-      "description": "We work through your priorities and show you finished changes regularly. You decide what comes first.",
+      "description": "Build and grow, month by month: new features plus analytics, SEO and a competitor check. You decide what comes first.",
       "points": [
         "Change priorities as you learn",
         "One engineer with AI tooling, no middlemen",

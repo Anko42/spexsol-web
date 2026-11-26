@@ -3,7 +3,8 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
+/* inline: utilities read the token where used, so nested .dark / .on-brand scopes apply */
+@theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-card: var(--card);
@@ -15,10 +16,13 @@
   --color-accent: var(--accent);
   --color-accent-fg: var(--accent-fg);
   --color-danger: var(--danger);
-
-  --font-display: 'Newsreader', ui-serif, Georgia, serif;
-  --font-body: 'Geist', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-brand: var(--brand);
+  --color-brand-fg: var(--brand-fg);
+  --color-brand-muted: var(--brand-muted);
+  --color-grow: var(--grow);
+  --color-grow-fg: var(--grow-fg);
+  --color-grow-soft: var(--grow-soft);
+  --color-grow-text: var(--grow-text);
 
   /* shadcn-compatible aliases mapped onto the project palette */
   --color-background: var(--bg);
@@ -33,6 +37,12 @@
   --color-border: var(--line);
   --color-input-border: var(--line);
   --color-ring: var(--accent);
+}
+
+@theme {
+  --font-display: 'Newsreader', ui-serif, Georgia, serif;
+  --font-body: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* radius scale: field = inputs/buttons/controls, card = frames/panels */
   --radius-field: 12px;
@@ -55,6 +65,14 @@
   --accent: #166534;
   --accent-fg: #f2f7ef;
   --danger: #b42318;
+  /* green = build (hero/contact blocks), amber = grow */
+  --brand: #166534;
+  --brand-fg: #f2f7ef;
+  --brand-muted: #cfe3d4;
+  --grow: #f2c96b;
+  --grow-fg: #1d1b17;
+  --grow-soft: #fbe9c2;
+  --grow-text: #8a5a00;
   --grain-opacity: 0.04;
   /* surfaces: top-lit, soft ambient shadow tinted with ink */
   --shell-bg: rgba(23, 22, 15, 0.035);
@@ -78,6 +96,13 @@
   --accent: #6dbb8a;
   --accent-fg: #0b2615;
   --danger: #f08a7e;
+  --brand: #17492e;
+  --brand-fg: #eef6ef;
+  --brand-muted: #b9d6c2;
+  --grow: #f2c96b;
+  --grow-fg: #1d1b17;
+  --grow-soft: #3a2f17;
+  --grow-text: #f2c96b;
   --grain-opacity: 0.03;
   --shell-bg: rgba(236, 233, 225, 0.03);
   --core-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
@@ -146,6 +171,20 @@
 }
 
 @layer utilities {
+  /* Text on the green block: cream ink, cream focus ring and selection. */
+  .on-brand {
+    color: var(--brand-fg);
+    --fg: var(--brand-fg);
+    --fg-muted: var(--brand-muted);
+  }
+  .on-brand :focus-visible {
+    outline-color: var(--brand-fg);
+  }
+  .on-brand ::selection {
+    background: var(--brand-fg);
+    color: var(--brand);
+  }
+
   .label {
     font-size: 13px;
     line-height: 20px;

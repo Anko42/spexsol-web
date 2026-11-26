@@ -9,7 +9,7 @@
     ],
     "titleAfter": "?",
     "titleFull": "Stále sa pri riadení firmy spoliehate na Excel a papiere?",
-    "subtitle": "Nahradíme to aplikáciami, automatizáciou a AI podľa toho, ako pracujete. Všetko navrhne, vyvinie a bude podporovať jeden vývojár, s ktorým komunikujete priamo.",
+    "subtitle": "Aplikáciu vyvinieme a potom sa postaráme, aby ste ju vedeli merať, aby ju ľudia našli na Googli aj v odpovediach AI a aby ste v porovnaní s konkurenciou boli o krok vpredu.",
     "cta": "Opíšte svoj projekt",
     "ctaSecondary": "Pozrite si, čo vyvíjame",
     "note": "Odpoveď do 1 pracovného dňa",
@@ -19,6 +19,8 @@
       "design": "Dizajn",
       "build": "Vývoj",
       "launch": "Spustenie",
+      "grow": "Rast",
+      "growMeta": "analytika · SEO",
       "done": "Hotovo",
       "progress": "Týždeň 3 zo 6",
       "store": "App Store",
@@ -26,6 +28,35 @@
       "reply": "Odpoveď do 1 pracovného dňa"
     },
     "pauseAnimation": "Pozastaviť animáciu nadpisu"
+  },
+  "tags": {
+    "build": "Vývoj",
+    "grow": "Rast"
+  },
+  "strip": {
+    "label": "Čo pokrývame",
+    "items": [
+      {
+        "title": "Aplikácie a web",
+        "note": "MVP za pár týždňov"
+      },
+      {
+        "title": "Automatizácia",
+        "note": "aj s funkciami AI"
+      },
+      {
+        "title": "Meranie",
+        "note": "analytika od prvého dňa"
+      },
+      {
+        "title": "Viditeľnosť",
+        "note": "SEO a vyhľadávanie cez AI"
+      },
+      {
+        "title": "Náskok",
+        "note": "prehľad konkurencie"
+      }
+    ]
   },
   "ceo": {
     "name": "Andrej Skalický",
@@ -35,7 +66,7 @@
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
   "contact": {
-    "title": "Ozvite sa",
+    "title": "<i>Ozvite</i> sa",
     "subtitle": "Napíšte nám, čo potrebujete vyriešiť. Odpovieme do jedného pracovného dňa. Nezáväzne.",
     "fullName": "Celé meno",
     "fullNamePlaceholder": "Jana Kováčová",
@@ -123,6 +154,16 @@
         "Sledovanie nákladov a kvality"
       ]
     },
+    "grow": {
+      "title": "Analytika, SEO a vyhľadávanie cez AI",
+      "description": "Nastavíme analytiku, upravíme stránky tak, aby ich vedeli čítať Google aj AI asistenti, a pravidelne prejdeme, čo robí konkurencia.",
+      "deliverables": [
+        "Nastavenie analytiky",
+        "Technické SEO",
+        "Pripravenosť na vyhľadávanie cez AI",
+        "Prehľad konkurencie"
+      ]
+    },
     "advisory": {
       "title": "Konzultácie a audity",
       "description": "Druhý pohľad na architektúru, kód a rozhodnutia, ktoré za nimi stoja.",
@@ -133,7 +174,7 @@
         "Následný hovor"
       ]
     },
-    "heading": "Čo robíme",
+    "heading": "Čo <i>robíme</i>",
     "lead": "Vyberte oblasť a pozrite si, čo dostanete.",
     "deliverablesLabel": "Čo dostanete"
   },
@@ -182,15 +223,36 @@
         "Ukážky každý týždeň",
         "Váš repozitár a účty"
       ]
+    },
+    "grow": {
+      "title": "Mesačný prehľad",
+      "items": [
+        {
+          "label": "Udalosti v analytike",
+          "status": "merané"
+        },
+        {
+          "label": "Google Search Console",
+          "status": "skontrolované"
+        },
+        {
+          "label": "Odpovede AI",
+          "status": "skontrolované"
+        },
+        {
+          "label": "Konkurencia",
+          "status": "prejdená"
+        }
+      ]
     }
   },
   "offer": {
-    "heading": "Ako môžeme spolupracovať",
+    "heading": "Ako môžeme <i>spolupracovať</i>",
     "lead": "Neúčtujeme hodiny. Dohodneme sa na rozsahu a cene vopred, podľa toho, čo potrebujete.",
     "monthly": {
       "tag": "Dlhodobo",
       "title": "Mesačná spolupráca",
-      "description": "Pracujeme podľa vašich priorít a pravidelne vám ukazujeme hotové zmeny. O poradí úloh rozhodujete vy.",
+      "description": "Vývoj aj rast, mesiac po mesiaci: nové funkcie, analytika, SEO a prehľad konkurencie. O poradí úloh rozhodujete vy.",
       "points": [
         "Priority upravujete podľa nových zistení",
         "Jeden vývojár s nástrojmi AI, bez sprostredkovateľov",
