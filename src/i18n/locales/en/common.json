@@ -26,6 +26,12 @@
     "studio": "Studio",
     "legal": "Legal"
   },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
   "skip": "Skip to content",
   "meta": {
     "home": {

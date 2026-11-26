@@ -26,7 +26,7 @@ export function CaseStudyCard({ caseStudy }: { caseStudy: CaseStudy }) {
         <ConceptMark slug={caseStudy.slug} className="size-7 text-fg sm:size-8" />
       </span>
       <div className="min-w-0">
-        <h3 className="truncate text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
+        <h3 className="text-balance text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
           {t(`${k}.name`)}
         </h3>
         <p className="mt-1 line-clamp-2 text-[14px] leading-6 text-fg-muted">{t(`${k}.tagline`)}</p>

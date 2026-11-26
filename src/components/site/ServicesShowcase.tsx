@@ -133,11 +133,11 @@ export function ServicesShowcase() {
           className="lg:col-span-7"
         >
           <div className="shell">
-            <div className="core relative h-[260px] overflow-hidden sm:h-[340px] lg:h-[380px]">
+            <div className="core relative h-[260px] overflow-hidden sm:h-[340px] lg:h-auto">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={topic}
-                  className="absolute inset-0"
+                  className="absolute inset-0 lg:static"
                   initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}

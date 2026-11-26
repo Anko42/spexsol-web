@@ -26,6 +26,12 @@
     "studio": "Štúdio",
     "legal": "Právne informácie"
   },
+  "theme": {
+    "light": "Svetlý",
+    "dark": "Tmavý",
+    "switchToLight": "Prepnúť na svetlý režim",
+    "switchToDark": "Prepnúť na tmavý režim"
+  },
   "skip": "Preskočiť na obsah",
   "meta": {
     "home": {
