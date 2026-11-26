@@ -2,6 +2,7 @@ import { pageHead } from '~/utils/seo'
 import { Link, createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 import { Hero } from '~/components/site/Hero'
+import { FullPicture } from '~/components/site/FullPicture'
 import { ContactSection } from '~/components/site/ContactSection'
 import { SectionHead } from '~/components/site/SectionHead'
 import { ServicesShowcase } from '~/components/site/ServicesShowcase'
@@ -35,6 +36,8 @@ function Home() {
       </div>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <FullPicture />
+
         <section
           id="services"
           aria-labelledby="services-title"
