@@ -1,17 +1,18 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type RefObject } from 'react'
 import { cn } from '~/lib/utils'
 
-function useIsDark() {
+// Nearest .dark scope, so a block inside the dark services band stays dark in light mode.
+function useIsDark(ref: RefObject<HTMLElement | null>) {
   const [isDark, setIsDark] = useState(false)
 
   useEffect(() => {
     const root = document.documentElement
-    const read = () => setIsDark(root.classList.contains('dark'))
+    const read = () => setIsDark(ref.current?.closest('.dark') != null)
     read()
     const observer = new MutationObserver(read)
     observer.observe(root, { attributes: true, attributeFilter: ['class'] })
     return () => observer.disconnect()
-  }, [])
+  }, [ref])
 
   return isDark
 }
@@ -35,7 +36,8 @@ export function CodeBlock({
   lightTheme = 'github-light',
   darkTheme = 'github-dark',
 }: CodeBlockProps) {
-  const isDark = useIsDark()
+  const ref = useRef<HTMLDivElement>(null)
+  const isDark = useIsDark(ref)
   const [html, setHtml] = useState<string | null>(null)
 
   useEffect(() => {
@@ -68,6 +70,7 @@ export function CodeBlock({
 
   return (
     <div
+      ref={ref}
       className={cn(
         'overflow-hidden rounded-field border border-line bg-surface',
         className,

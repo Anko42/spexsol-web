@@ -12,6 +12,7 @@ import {
   AdvisoryFigure,
   AiFigure,
   AutomationFigure,
+  GrowFigure,
   MvpFigure,
   ProductFigure,
 } from "~/components/site/figures";
@@ -27,13 +28,14 @@ export function selectService(topic: ServiceTopic) {
 }
 import { cn } from "~/lib/utils";
 
-export type ServiceTopic = "mvp" | "product" | "automation" | "ai" | "advisory";
+export type ServiceTopic = "mvp" | "product" | "automation" | "ai" | "grow" | "advisory";
 
-const SERVICES: Array<{ topic: ServiceTopic; Figure: ComponentType }> = [
-  { topic: "mvp", Figure: MvpFigure },
-  { topic: "product", Figure: ProductFigure },
-  { topic: "automation", Figure: AutomationFigure },
-  { topic: "ai", Figure: AiFigure },
+const SERVICES: Array<{ topic: ServiceTopic; Figure: ComponentType; kind?: "build" | "grow" }> = [
+  { topic: "mvp", Figure: MvpFigure, kind: "build" },
+  { topic: "product", Figure: ProductFigure, kind: "build" },
+  { topic: "automation", Figure: AutomationFigure, kind: "build" },
+  { topic: "ai", Figure: AiFigure, kind: "build" },
+  { topic: "grow", Figure: GrowFigure, kind: "grow" },
   { topic: "advisory", Figure: AdvisoryFigure },
 ];
 
@@ -105,7 +107,7 @@ export function ServicesShowcase() {
                   "shrink-0 cursor-pointer text-left transition-[background-color,box-shadow] duration-150",
                   "rounded-full px-4 py-2.5 lg:rounded-[18px] lg:px-5 lg:py-4",
                   isSelected
-                    ? "bg-surface shadow-[var(--core-highlight),0_0_0_1px_var(--line-soft),var(--shadow-soft)]"
+                    ? "bg-card shadow-[var(--core-highlight),0_0_0_1px_var(--line-soft),var(--shadow-soft)]"
                     : "shadow-[inset_0_0_0_1px_var(--line-soft)] hover:bg-fg/[0.03] lg:shadow-none",
                 )}
               >
@@ -116,6 +118,18 @@ export function ServicesShowcase() {
                     isSelected ? "text-fg" : "text-fg-muted",
                   )}
                 >
+                  {/* inside the title span, so the tag is part of the tab name */}
+                  {s.kind && (
+                    <span
+                      className={cn(
+                        "mr-1 inline-block rounded-md px-1.5 py-0.5 align-middle font-mono text-[11px] font-medium uppercase tracking-wider",
+                        s.kind === "grow" ? "bg-grow-soft text-grow-text" : "bg-accent/15 text-accent",
+                      )}
+                    >
+                      {t(`tags.${s.kind}`)}
+                    </span>
+                  )}
+                  {s.kind && " "}
                   {t(`services.${s.topic}.title`)}
                 </span>
                 <span className="mt-1.5 hidden max-w-[44ch] text-[15px] leading-6 text-fg-muted lg:block">
@@ -185,7 +199,7 @@ export function ServicesShowcase() {
                       content_type: "service_card",
                       item_id: topic,
                     });
-                    selectContactTopic(topic);
+                    selectContactTopic(topic === "grow" ? "retainer" : topic);
                   }}
                   className="link-underline shrink-0 self-start text-[15px] font-medium text-fg sm:self-center"
                 >

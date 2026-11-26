@@ -22,7 +22,7 @@ export function MvpFigure() {
           <span className="text-[13px] font-semibold text-fg sm:text-[15px]">
             {t('figures.mvp.title')}
           </span>
-          <span className="rounded-full bg-accent px-2 py-0.5 text-[9px] font-semibold text-bg sm:text-[10px]">
+          <span className="rounded-full bg-accent px-2 py-0.5 text-[10px] font-semibold text-bg">
             {t('figures.mvp.live')}
           </span>
         </div>
@@ -34,16 +34,17 @@ export function MvpFigure() {
             <span
               key={i}
               style={{ gridColumn: i + 2 }}
-              className="text-center font-mono text-[8px] tabular-nums text-fg-muted sm:text-[9px]"
+              className="text-center font-mono text-[10px] tabular-nums text-fg-muted"
             >
-              {t('figures.mvp.week')} {i + 1}
+              {t('figures.mvp.week')}
+              {i + 1}
             </span>
           ))}
           {PHASES.map(([start, span, key], i) => (
             <Fragment key={key}>
               <span
                 style={{ gridColumn: 1 }}
-                className="whitespace-nowrap pr-1 text-[8px] font-medium leading-4 text-fg sm:text-[10px] sm:leading-6"
+                className="whitespace-nowrap pr-1 text-[10px] font-medium leading-4 text-fg sm:text-[10px] sm:leading-6"
               >
                 {t(`figures.mvp.${key}`)}
               </span>
@@ -57,7 +58,7 @@ export function MvpFigure() {
             </Fragment>
           ))}
         </div>
-        <ul className="mt-3 sm:mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[9px] text-fg-muted sm:text-[10px]">
+        <ul className="mt-3 sm:mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[10px] text-fg-muted">
           {(t('figures.mvp.facts', { returnObjects: true }) as string[]).map((f) => (
             <li key={f} className="flex items-center gap-1">
               <span className="text-accent">✓</span>
