@@ -19,7 +19,7 @@ export function Offer() {
           key={key}
           className="flex flex-col rounded-[16px] bg-surface p-6 shadow-[0_0_0_1px_var(--line-soft)] sm:p-8"
         >
-          <p className="eyebrow">{t(`offer.${key}.tag`)}</p>
+          <p className="eyebrow self-start">{t(`offer.${key}.tag`)}</p>
           <h3 className="mt-3 text-[24px] font-semibold leading-8 tracking-[-0.02em] text-fg">
             {t(`offer.${key}.title`)}
           </h3>

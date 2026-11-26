@@ -24,7 +24,7 @@ export function ProductCard({ product }: ProductCardProps) {
         loading="lazy"
       />
       <div className="min-w-0">
-        <h3 className="truncate text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
+        <h3 className="text-balance text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
           {product.name}
         </h3>
         <p className="mt-1 line-clamp-2 text-[14px] leading-6 text-fg-muted">
