@@ -17,7 +17,7 @@ export function SiteHeader() {
 
   const navClass = (active: boolean) =>
     cn(
-      'label inline-flex h-9 items-center rounded-full px-3 transition-colors duration-150 hover:bg-fg/5 hover:!text-fg',
+      'label inline-flex h-9 items-center rounded-full px-2 sm:px-3 transition-colors duration-150 hover:bg-fg/5 hover:!text-fg',
       active && 'bg-fg/[0.06] !text-fg',
     )
 
@@ -37,7 +37,7 @@ export function SiteHeader() {
             transition={{ duration: HEADER_BRAND_S, ease: EASE }}
           >
             <Logo className="h-[0.8em] w-auto shrink-0" />
-            <span className="hidden min-[380px]:inline">{t('brand')}</span>
+            <span className="hidden sm:inline">{t('brand')}</span>
           </motion.span>
         </Link>
 
