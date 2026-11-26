@@ -33,7 +33,7 @@ function Home() {
       <section
         id="services"
         aria-labelledby="services-title"
-        className="scroll-mt-24 pb-16 pt-8 lg:pb-24"
+        className="scroll-mt-24 py-16 lg:py-24"
       >
         <div className="mb-8 lg:mb-10">
           <SectionHead
@@ -75,7 +75,7 @@ function Home() {
         </section>
       )}
 
-      <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 pt-16 pb-10 lg:pt-24 lg:pb-14">
+      <section id="offer" aria-labelledby="offer-title" className="scroll-mt-24 pt-16 pb-8 lg:pt-24 lg:pb-12">
         <div className="mb-8 lg:mb-10">
           <SectionHead
             id="offer-title"
@@ -86,7 +86,7 @@ function Home() {
         <Offer />
       </section>
 
-      <section aria-labelledby="faq-title" className="pb-6 lg:pb-10">
+      <section aria-labelledby="faq-title" className="py-8 lg:py-12">
         <div className="mb-6 lg:mb-8">
           <SectionHead id="faq-title" title={t('faq.heading')} />
         </div>
@@ -96,7 +96,7 @@ function Home() {
       <section
         id="contact"
         aria-labelledby="contact-title"
-        className="scroll-mt-24 pb-8 pt-12 lg:pt-16"
+        className="scroll-mt-24 pb-8 pt-8 lg:pt-12"
       >
         <ContactSection />
       </section>

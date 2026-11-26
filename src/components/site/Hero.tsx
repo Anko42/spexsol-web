@@ -45,7 +45,7 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid grid-cols-1 items-center gap-14 pb-20 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-28"
+      className="grid grid-cols-1 items-center gap-14 pb-16 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-24"
     >
       <motion.div
         initial="hidden"
