@@ -43,7 +43,7 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid grid-cols-1 items-center gap-14 pb-20 pt-28 sm:pt-36 lg:grid-cols-12 lg:gap-8 lg:pb-28"
+      className="grid grid-cols-1 items-center gap-14 pb-20 pt-28 sm:pt-36 lg:grid-cols-12 lg:items-start lg:gap-8 lg:pb-28"
     >
       <motion.div
         initial="hidden"
@@ -116,13 +116,14 @@ export function Hero() {
             <a href="#services">{t('hero.ctaSecondary')}</a>
           </Button>
           {animating && (
-            <button
+            <Button
               type="button"
+              variant="outline"
+              size="icon"
               onClick={() => setPaused((p) => !p)}
               aria-pressed={paused}
               aria-label={t('hero.pauseAnimation')}
               title={t('hero.pauseAnimation')}
-              className="inline-flex size-7 cursor-pointer items-center justify-center rounded-full text-fg-muted transition-colors duration-150 hover:bg-fg/5 hover:text-fg"
             >
               <svg viewBox="0 0 16 16" className="size-3.5" fill="currentColor" aria-hidden="true">
                 {paused ? (
@@ -131,7 +132,7 @@ export function Hero() {
                   <path d="M5 3.5h2v9H5zM9 3.5h2v9H9z" />
                 )}
               </svg>
-            </button>
+            </Button>
           )}
         </motion.div>
         <motion.div variants={staggerItem} className="mt-6 flex items-center gap-3">
