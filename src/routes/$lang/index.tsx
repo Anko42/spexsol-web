@@ -105,7 +105,7 @@ function Home() {
         <section
           id="contact"
           aria-labelledby="contact-title"
-          className="scroll-mt-24 pb-8 pt-8 lg:pt-12"
+          className="mb-8 mt-8 scroll-mt-24 rounded-shell bg-brand px-4 py-10 sm:px-8 lg:mt-12 lg:p-12"
         >
           <ContactSection />
         </section>
