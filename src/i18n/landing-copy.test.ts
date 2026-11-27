@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import * as cs from '../data/case-studies.ts'
+import { collaborations } from '../data/collaborations.ts'
 
 const read = (p: string) => readFileSync(new URL(p, import.meta.url), 'utf8')
 const json = (p: string) => JSON.parse(read(p))
@@ -329,4 +330,136 @@ test('AC-609 mobile header has one settings button reusing the switchers', () =>
     if (c.includes('language_switch')) assert.ok(f.endsWith('LangSwitcher.tsx'), `${f}: language_switch`)
     if (c.includes("setItem('theme'")) assert.ok(f.endsWith('ThemeToggle.tsx'), `${f}: setItem theme`)
   }
+})
+
+const NS = ['common', 'contact', 'home', 'products', 'caseStudies']
+const sp = (s: string) => s.replaceAll(' ', ' ')
+const loc = (l: string, n: string) => json(`./locales/${l}/${n}.json`)
+const strings = (o: unknown) =>
+  Object.entries(flat(o)).filter((e): e is [string, string] => typeof e[1] === 'string')
+
+test('AC-701 four blocking errors are fixed', () => {
+  assert.ok(sp(loc('en', 'common').footer?.company?.legal ?? '').includes('Company ID: 57004196 · Tax ID: 2122528089'))
+  const en = loc('en', 'caseStudies')
+  const sk = loc('sk', 'caseStudies')
+  assert.equal(sp(en.pageTitle ?? ''), 'Solution examples for everyday business tasks')
+  assert.equal(sp(sk.pageTitle ?? ''), 'Príklady riešení pre každodenné firemné úlohy')
+  assert.equal(sp(en['sales-assistant']?.principles?.items?.[0] ?? ''), 'AI does not set prices or make contractual commitments on its own.')
+  assert.equal(sp(sk['sales-assistant']?.principles?.items?.[0] ?? ''), 'AI samostatne neurčuje ceny ani neprijíma zmluvné záväzky.')
+  assert.ok(sp(sk.stockflow?.intro ?? '').includes('zapisujú'))
+})
+
+test('AC-702 retired wording is gone', () => {
+  const retired = [
+    'Less admin. More time for work that matters.', 'Menej ručnej práce. Viac času na to podstatné.',
+    'VAT ID: 2122528089', 'Jarvis', 'typed registry', 'executor', 'Vykonávač', 'Podnet',
+  ]
+  for (const l of ['en', 'sk'])
+    for (const n of NS) {
+      const s = sp(read(`./locales/${l}/${n}.json`))
+      for (const r of retired) assert.ok(!s.includes(r), `${l}/${n}: ${r}`)
+    }
+})
+
+test('AC-703 every namespace has the same keys in en and sk', () => {
+  for (const f of readdirSync(new URL('./locales/en/', import.meta.url)).filter((n) => n.endsWith('.json'))) {
+    const n = f.replace('.json', '')
+    assert.deepEqual(Object.keys(flat(loc('sk', n))).sort(), Object.keys(flat(loc('en', n))).sort(), f)
+  }
+})
+
+test('AC-704 sk binds single-letter prepositions', () => {
+  const re = /(?<!\p{L})[kosuvz] /iu
+  for (const n of NS)
+    for (const [k, v] of strings(loc('sk', n))) assert.doesNotMatch(v, re, `${n}:${k}`)
+  for (const c of collaborations) assert.doesNotMatch(c.role.sk, re, `collaborations ${c.role.sk}`)
+})
+
+test('AC-705 no hardcoded accessible names in site and product components', () => {
+  for (const f of [...tsx('../components/site/'), ...tsx('../components/products/')]) {
+    const s = readFileSync(f, 'utf8')
+    assert.doesNotMatch(s, /(?:aria-label|alt)="[^"]+"/, f)
+    assert.doesNotMatch(s, /(?:aria-label|alt)=\{`/, f)
+  }
+  const [ce, cs2, pe, ps] = [loc('en', 'common'), loc('sk', 'common'), loc('en', 'products'), loc('sk', 'products')]
+  const pairs: [string, string, string][] = [
+    ['nav.home', ce.nav?.home, cs2.nav?.home], ['nav.main', ce.nav?.main, cs2.nav?.main],
+    ['alt.icon', pe.alt?.icon, ps.alt?.icon], ['alt.screenshot', pe.alt?.screenshot, ps.alt?.screenshot],
+  ]
+  for (const [k, e, s] of pairs) {
+    assert.ok(e?.trim() && s?.trim(), k)
+    assert.notEqual(s, e, k)
+  }
+  for (const a of [pe.alt, ps.alt]) {
+    assert.ok(a?.icon?.includes('{{name}}'), 'alt.icon {{name}}')
+    for (const x of ['{{name}}', '{{n}}']) assert.ok(a?.screenshot?.includes(x), `alt.screenshot ${x}`)
+  }
+})
+
+test('AC-706 JARVIS steps confirm before acting', () => {
+  const want = {
+    en: ['Request', 'Choose', 'Check', 'Confirm', 'Do', 'Record'],
+    sk: ['Zadanie', 'Výber', 'Kontrola', 'Potvrdenie', 'Vykonanie', 'Záznam'],
+  }
+  for (const [l, w] of Object.entries(want)) {
+    const steps: { title: string }[] = loc(l, 'caseStudies').jarvis?.workflow?.steps ?? []
+    assert.deepEqual(steps.map((s) => sp(s.title)), w, l)
+  }
+})
+
+test('AC-707 section label differs from its heading', () => {
+  const norm = (s: unknown) => sp(String(s ?? '')).trim().toLowerCase()
+  for (const l of ['en', 'sk']) {
+    const c = loc(l, 'caseStudies')
+    for (const { slug } of cs.caseStudies)
+      for (const s of ['challenge', 'solution', 'value', 'principles', 'nextSteps'])
+        assert.notEqual(norm(c[slug]?.sections?.[s] ?? c.sections?.[s]), norm(c[slug]?.[s]?.heading), `${l} ${slug}.${s}`)
+  }
+})
+
+test('AC-708 one term per status and one founder name', () => {
+  for (const l of ['en', 'sk']) {
+    const c = loc(l, 'caseStudies')
+    for (const { slug, status } of cs.caseStudies)
+      if (status === 'concept') assert.equal(c[slug]?.eyebrow, c.status?.concept, `${l} ${slug}.eyebrow`)
+    assert.ok(c.status?.production && c.jarvis?.eyebrow?.startsWith(c.status.production), `${l} jarvis.eyebrow`)
+    for (const [k, v] of strings(c))
+      assert.doesNotMatch(sp(v), /\bconcept\b|koncept|Example solution|Príklad riešenia/i, `${l} ${k}`)
+    assert.equal(loc(l, 'home').ceo?.name, 'Andrej Skalický', `${l} ceo.name`)
+    for (const n of NS) assert.ok(!read(`./locales/${l}/${n}.json`).includes('Skalicky'), `${l}/${n} Skalicky`)
+  }
+})
+
+test('AC-709 JARVIS has no jargon and one name', () => {
+  const rules = {
+    en: { principle: 'The system runs on a single server of our own; admin access only over a private network.', label: 'approval', status: 'awaiting approval' },
+    sk: { principle: 'Systém beží na jednom našom serveri; administrátorský prístup len cez súkromnú sieť.', label: 'schválenie', status: 'čaká na schválenie' },
+  }
+  for (const [l, r] of Object.entries(rules)) {
+    const c = loc(l, 'caseStudies')
+    const all = [...strings(c.jarvis ?? {}), ...strings(c.figures?.jarvis ?? {})].map(([k, v]) => [k, sp(v)])
+    for (const [k, v] of all)
+      if (l === 'en') {
+        assert.doesNotMatch(v, /\b(gate|executor|registry|deterministic|adapters?|tokens?)\b/i, k)
+        assert.doesNotMatch(v, /\bUI\b/, k)
+      } else {
+        assert.doesNotMatch(v, /brán|vykonávač|registr|deterministick|adaptér|token|podnet/i, k)
+        assert.doesNotMatch(v, /JARVIS\p{Ll}/u, k)
+      }
+    const intro = sp(c.jarvis?.intro ?? '')
+    assert.ok(intro && !intro.includes(l === 'en' ? 'on its own' : 'samostatne'), `${l} intro`)
+    assert.equal(sp(c.jarvis?.principles?.items?.[3] ?? ''), r.principle)
+    assert.equal(sp(c.figures?.jarvis?.fields?.[3]?.label ?? ''), r.label)
+    assert.equal(sp(c.figures?.jarvis?.outputStatus ?? ''), r.status)
+  }
+})
+
+test('AC-710 organization description is localized', () => {
+  const root = read('../routes/__root.tsx')
+  assert.ok(!root.includes('Small Slovak software studio'))
+  assert.ok(root.includes('meta.organization'))
+  assert.ok(root.includes("vatID: 'SK2122528089'"))
+  const [e, s] = ['en', 'sk'].map((l) => loc(l, 'common').meta?.organization)
+  assert.ok(e?.trim() && s?.trim())
+  assert.notEqual(s, e)
 })

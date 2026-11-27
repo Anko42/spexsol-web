@@ -7,7 +7,9 @@
     "contact": "Contact",
     "productsShort": "Work",
     "caseStudies": "Case studies",
-    "caseStudiesShort": "Cases"
+    "caseStudiesShort": "Studies",
+    "home": "SpexSol — home",
+    "main": "Main navigation"
   },
   "notFound": {
     "title": "Page not found.",
@@ -21,9 +23,9 @@
     "cookieSettings": "Cookie Settings",
     "copyright": "© {{year}} SpexSol s. r. o.",
     "company": {
-      "legal": "SpexSol s. r. o. · Bojničky 2, 920 55 Bojničky, Slovakia · Company ID: 57004196 · VAT ID: 2122528089"
+      "legal": "SpexSol s. r. o. · Bojničky 2, 920 55 Bojničky, Slovakia · Company ID: 57004196 · Tax ID: 2122528089"
     },
-    "tagline": "Software, built with intent. A small engineering studio from Slovakia.",
+    "tagline": "A small software studio from Slovakia.",
     "studio": "Studio",
     "legal": "Legal"
   },
@@ -36,8 +38,9 @@
   "skip": "Skip to content",
   "meta": {
     "home": {
-      "title": "SpexSol — Software, built with intent",
+      "title": "SpexSol: software development for businesses",
       "description": "Small Slovak software studio. Web and mobile apps, automation, AI integrations and code audits. Monthly or fixed-price engagements."
-    }
+    },
+    "organization": "Small Slovak software studio. Web and mobile apps, automation, AI integrations and code audits."
   }
 }

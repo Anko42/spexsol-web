@@ -14,7 +14,7 @@
     "items": [
       {
         "title": "App & web",
-        "note": "MVP in weeks"
+        "note": "agreed scope"
       },
       {
         "title": "Automation",
@@ -29,15 +29,15 @@
         "note": "SEO and AI search"
       },
       {
-        "title": "Stay ahead",
+        "title": "Compare",
         "note": "competitor review"
       }
     ]
   },
   "ceo": {
-    "name": "Andrej Skalicky",
+    "name": "Andrej Skalický",
     "role": "Founder",
-    "tagline": "Building reliable systems and tooling for product teams.",
+    "tagline": "I build software for businesses.",
     "email": "skalicky@spexsol.sk",
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
@@ -90,14 +90,14 @@
   },
   "services": {
     "mvp": {
-      "title": "MVP in weeks",
-      "description": "The first version a real customer pays for. Web and iOS, 4–8 weeks, scope agreed up front.",
+      "title": "First version (MVP)",
+      "description": "The first version of your app, for web and iOS. We agree on scope and schedule before development starts.",
       "deliverables": [
         "Written plan for the first month",
         "Web or iOS first version",
         "TestFlight & App Store",
         "Analytics from day one",
-        "Handover, no lock-in"
+        "Handover of code and docs"
       ]
     },
     "product": {
@@ -112,7 +112,7 @@
     },
     "automation": {
       "title": "Automation & scripts",
-      "description": "Ditch the spreadsheet. Internal tools, workflows and integrations shaped around how you actually work.",
+      "description": "We automate repetitive work in spreadsheets and connect the tools you use. We also build internal tools around your processes.",
       "deliverables": [
         "Process audit",
         "Scripts & integrations",
@@ -122,21 +122,21 @@
     },
     "ai": {
       "title": "AI integrations",
-      "description": "LLM features that pull their weight — agents, RAG and structured outputs, not demos.",
+      "description": "Language-model features for specific tasks: searching your documents, preparing structured data and carrying out agreed steps.",
       "deliverables": [
         "Use-case review",
-        "RAG / agents",
+        "Document search and AI agents",
         "Structured outputs",
         "Cost & quality monitoring"
       ]
     },
     "grow": {
       "title": "Analytics, SEO & AI search",
-      "description": "We wire up analytics, make your pages readable for Google and AI assistants, and review what your competitors are doing.",
+      "description": "We set up analytics, make your pages readable for Google and AI assistants, and review what your competitors are doing.",
       "deliverables": [
         "Analytics setup",
         "Technical SEO",
-        "AI-search readiness",
+        "Content access for AI assistants",
         "Competitor review"
       ]
     },
@@ -162,7 +162,7 @@
   },
   "work": {
     "title": "Products & case studies",
-    "subtitle": "Products are live apps we ship and maintain. Case studies are solution concepts that show how we approach a problem, plus one internal system we run in production — not delivered client work.",
+    "subtitle": "Case studies include proposed solutions and one internal system in production. Each states its status. These are not projects delivered to clients.",
     "all": "All case studies"
   },
   "studio": {
@@ -232,7 +232,7 @@
       "points": [
         "Change priorities as you learn",
         "One engineer with AI tooling, no middlemen",
-        "Pause or end the subscription any month"
+        "Pause or end the partnership any month"
       ],
       "cta": "Start a partnership"
     },
@@ -253,7 +253,7 @@
     "items": [
       {
         "q": "Who owns the result?",
-        "a": "You do. Repository, database and hosting are created under your name. Nothing stays with us as leverage."
+        "a": "You do. We set up the repository, database and hosting in your name. You have access and can continue with another developer."
       },
       {
         "q": "Who do I talk to about details?",
@@ -261,15 +261,15 @@
       },
       {
         "q": "What if you get sick or stop?",
-        "a": "Everything is in your repository: code, docs and the reasoning behind decisions. The brief is written down and changes have tests, so any experienced developer can continue."
+        "a": "Everything is in your repository: code, docs, the written brief and the reasoning behind decisions. Changes have tests, so another developer has what they need to take over."
       },
       {
         "q": "How do you use AI in development?",
-        "a": "AI agents write the routine code under my supervision. I own architecture, security and review every change before it ships. That's how one person covers what used to take a team."
+        "a": "AI agents write routine code under my supervision. I own architecture and security, and I review every change before it ships."
       },
       {
         "q": "What if I end the partnership?",
-        "a": "The software keeps running, because it's yours. You only pay hosting and any AI services directly to their providers. When you want to add something, get in touch."
+        "a": "The software and your accounts stay with you. From then on you look after operation and maintenance and pay providers such as hosting and AI services directly. When you want to add something, get in touch."
       },
       {
         "q": "How does first contact work?",
@@ -277,7 +277,7 @@
       },
       {
         "q": "How long does it take?",
-        "a": "An audit takes one to two weeks. An MVP 4 to 8 weeks. Bigger projects follow a written plan you get before we start."
+        "a": "It depends on scope. An audit usually takes one to two weeks and a first version four to eight. You get a written plan with dates before we start."
       },
       {
         "q": "How much does it cost?",

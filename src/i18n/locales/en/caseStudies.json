@@ -1,129 +1,129 @@
 {
-  "eyebrow": "SpexSol / Solution Examples",
-  "pageTitle": "Less admin. More time for work that matters.",
-  "pageSubtitle": "Invoices buried in inboxes, timesheets scattered across spreadsheets, or requests lost in chat? Explore practical ways custom software could make everyday work easier.",
+  "eyebrow": "SpexSol / Case studies",
+  "pageTitle": "Solution examples for everyday business tasks",
+  "pageSubtitle": "Invoices buried in inboxes, timesheets scattered across spreadsheets, or requests lost in chat? Each case study shows the steps, who checks what, and whether it runs today.",
   "disclosure": "Except where marked as in production, these are proposed solutions, not launched products or completed client projects.",
   "indexCta": "Let's talk about your workflow",
-  "backToList": "Back to solution examples",
-  "conceptIllustration": "Concept illustration",
+  "backToList": "Back to case studies",
+  "conceptIllustration": "Illustration of the proposed solution",
   "status": {
     "concept": "Proposed solution",
     "production": "In production"
   },
   "sections": {
-    "challenge": "The challenge",
+    "challenge": "The problem",
     "solution": "Our approach",
     "workflow": "How it could work",
     "value": "Potential benefits",
-    "principles": "Design priorities",
-    "nextSteps": "Where we would start"
+    "principles": "Design principles",
+    "nextSteps": "Next steps"
   },
   "ai": {
-    "title": "AI Assistants & Intelligent Automation",
+    "title": "AI assistants",
     "intro": "Examples of AI applied to tasks involving unstructured information. Predictable steps are handled with reliable conventional automation."
   },
   "meta": {
-    "title": "Business Solution Examples | SpexSol",
-    "description": "Explore practical custom software ideas for service reports, invoices, quotes, timesheets, inventory and maintenance requests."
+    "title": "Case studies | SpexSol",
+    "description": "Proposed custom software solutions for service reports, invoices, quotes, timesheets, inventory and maintenance requests, plus one internal system in production."
   },
   "jarvis": {
     "name": "JARVIS: AI Operations Assistant",
     "eyebrow": "In production / internal project",
     "category": "AI assistants · Workflow automation · Invoicing",
-    "tagline": "One Slack assistant that reads the inbox, issues invoices and books courts. Running daily at SpexSol since August 2026.",
-    "title": "An AI assistant we run ourselves",
-    "intro": "Jarvis is our in-house assistant: a Slack bot built on Claude that triages email, drafts and issues invoices and books sports courts on its own. It has been in production since August 2026. We built it to run SpexSol, and to learn what AI automation really needs before we propose it to clients.",
-    "cta": "Talk about your version",
-    "illustrationCaption": "System schema",
+    "tagline": "A Slack assistant that sorts our email, issues invoices and books sports courts. In daily use at SpexSol since August 2026.",
+    "title": "An assistant we built for our own work",
+    "intro": "JARVIS is a Slack bot built on Claude. It sorts our email, prepares and issues invoices, and books sports courts. It has been in production at SpexSol since August 2026. We built it for our own operations, and to learn what AI automation really needs before we propose it to clients.",
+    "cta": "Talk about a similar assistant",
+    "illustrationCaption": "System diagram",
     "sections": {
-      "challenge": "The challenge",
+      "challenge": "The problem",
       "solution": "What we built",
       "workflow": "How it works",
       "value": "What it does",
-      "principles": "Design rules",
+      "principles": "Rules",
       "nextSteps": "What we learned"
     },
     "spec": {
       "status": "Status",
       "category": "Category",
       "audience": "Who it's for",
-      "audienceValue": "SpexSol internal operations; the same pattern fits any small team buried in routine admin",
-      "live": "Live"
+      "audienceValue": "SpexSol's internal operations. A similar setup could suit small teams with a lot of routine admin.",
+      "live": "Website"
     },
     "challenge": {
-      "heading": "Where our own time was going",
-      "body": "Reading mail for things that need a reply. Writing invoices and the email that goes with them. Chasing court bookings that open at odd hours. Small tasks, every day, each demanding attention at the wrong moment."
+      "heading": "Routine tasks that kept interrupting us",
+      "body": "Checking email for messages that need a reply. Writing invoices and the emails that go with them. Catching court bookings that open at odd hours. Each task is small, but they come up every day, always at an inconvenient moment."
     },
     "solution": {
-      "heading": "What we built",
-      "body": "A Slack-first assistant. Claude decides which tool to call; code decides what is allowed. Anything that spends money or sends a message outside waits for explicit confirmation. Integrations run through self-hosted n8n, so credentials never reach the model. Booking is deterministic browser automation, with the model used only to repair a broken step."
+      "heading": "A Slack assistant that asks before it acts",
+      "body": "JARVIS works through Slack. Claude chooses which tool to use; our code decides what is allowed. Anything that spends money or sends a message outside the company waits for explicit confirmation. Connections to our other services run through n8n on our own server, so passwords and access keys never reach the model. Court booking follows fixed steps in a browser; the model steps in only to fix a step that breaks."
     },
     "workflow": {
       "steps": [
         {
-          "title": "Ask",
-          "body": "A message in Slack, or a scheduled job at 10:00 each morning."
+          "title": "Request",
+          "body": "A message in Slack, or a scheduled task every morning at 10:00."
         },
         {
-          "title": "Decide",
-          "body": "Claude picks a tool from a typed registry and fills in its arguments."
+          "title": "Choose",
+          "body": "Claude picks the right tool from a fixed list and fills in its details."
         },
         {
-          "title": "Gate",
-          "body": "The executor checks permissions, budget and retries before anything runs."
-        },
-        {
-          "title": "Act",
-          "body": "Search mail, draft an email, generate an EN 16931 invoice PDF, check or book a court."
+          "title": "Check",
+          "body": "Our code checks permissions, budget and the number of retries before anything runs."
         },
         {
           "title": "Confirm",
-          "body": "Bookings and outgoing email need a button press or a spoken yes."
+          "body": "Bookings and outgoing email wait for a button press or a spoken \"yes\"."
         },
         {
-          "title": "Log",
-          "body": "Every call, token and decision lands in Postgres with an audit trail."
+          "title": "Do",
+          "body": "Search email, draft a message, create an EN 16931 invoice PDF, check or book a court."
+        },
+        {
+          "title": "Record",
+          "body": "Every call, its AI usage and the decision taken are saved in Postgres as an audit trail."
         }
       ]
     },
     "value": {
-      "heading": "What it does today",
+      "heading": "What it handles today",
       "items": [
-        "Daily mail digest: what from the last 24 hours actually needs a reply.",
-        "Invoices issued from a Slack message, with the PDF and covering email drafted.",
-        "Court availability across three venues cached and bookable, with a public read-only view.",
-        "An admin UI that shows exactly what the system sends to the model."
+        "A daily email digest: which messages from the last 24 hours actually need a reply.",
+        "Invoices issued from a Slack message, with the PDF and a draft covering email prepared.",
+        "Court availability at three venues, stored for quick lookup and bookable through the assistant. A public page shows it read-only.",
+        "An admin screen that shows exactly what the system sends to the model."
       ],
-      "disclaimer": "Internal deployment, one team. The points above describe scope, not measured client savings."
+      "disclaimer": "Internal use by one team. The list above describes what the system does, not measured savings for clients."
     },
     "principles": {
-      "heading": "Rules we did not bend",
+      "heading": "Four rules we held to",
       "items": [
-        "The model proposes; code enforces. Approval is a gate in the executor, not a line in a prompt.",
-        "Only sender, subject and a short snippet leave the mailbox. Never the body.",
-        "Deterministic automation for predictable steps; AI only where the input is unstructured.",
-        "Everything self-hosted on one server, admin access over a private network only."
+        "The model proposes; our code enforces. Approval is built into the software, not left to an instruction in a prompt.",
+        "Only the sender, subject and a short snippet leave the mailbox. Never the message body.",
+        "Fixed automation for predictable steps; AI only where the input is free text.",
+        "The system runs on a single server of our own; admin access only over a private network."
       ]
     },
     "nextSteps": {
-      "heading": "What it taught us",
-      "body": "A second venue broke assumptions the first one hid, so adapters now read their configuration off the page instead of from constants. Token spend had to be measured per turn before it could be managed. These are the lessons we bring to a client project on day one."
+      "heading": "Two lessons from running it",
+      "body": "The second venue exposed assumptions we had not noticed with the first, so the booking modules now read each venue's settings from its web page instead of fixed values. We also had to measure AI usage per request before we could control it. We bring these lessons to client projects from day one."
     },
     "closing": {
-      "heading": "Want this for your team?",
-      "body": "Most of Jarvis is reusable: the tool gate, the integration layer, the audit trail. Let's talk about which of your routine tasks it could absorb first.",
+      "heading": "Want something similar for your team?",
+      "body": "Much of JARVIS can be reused: the approval checks, the integration layer and the audit trail. Let's talk about which of your routine tasks it could take over first.",
       "cta": "Get in touch"
     },
     "meta": {
-      "title": "JARVIS, AI assistant in production | SpexSol",
-      "description": "Slack assistant built on Claude that triages mail, issues invoices and books courts. Running at SpexSol since August 2026."
+      "title": "JARVIS: AI assistant in production | SpexSol",
+      "description": "Slack assistant built on Claude that sorts email, issues invoices and books sports courts. In production at SpexSol since August 2026."
     }
   },
   "fieldflow": {
     "name": "Service Report Digitization",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Document Processing",
-    "tagline": "Turn field reports into usable records, without hours of retyping.",
+    "tagline": "A proposed workflow for turning service reports into structured records.",
     "title": "Service Report Digitization",
     "intro": "A technician photographs a completed service form and sends it over chat. Back at the office, someone has to read it, re-enter the details and forward it. Here is how that work could be simplified.",
     "cta": "Discuss your workflow",
@@ -138,8 +138,8 @@
       "body": "After every visit, a photo of a paper report arrives. Someone has to match it to the right job, read the details and enter them into a consistent format. As the workload grows, keeping track becomes harder."
     },
     "solution": {
-      "heading": "Upload the report. Review the details. Move on.",
-      "body": "A technician would upload the report from their phone. Data could be extracted directly from digital documents or with OCR for scans and photos. AI could help with ambiguous cases where simpler methods fall short. A coordinator would review and approve the result before anything is sent."
+      "heading": "Upload the report, then review and approve the details.",
+      "body": "A technician would upload the report from their phone. Data could be extracted directly from digital documents or with OCR for scans and photos. AI could help where simpler methods fall short. A coordinator would review and approve the result before anything is sent."
     },
     "workflow": {
       "steps": [
@@ -183,11 +183,11 @@
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
@@ -197,11 +197,11 @@
   },
   "invoiceflow": {
     "name": "Invoice Processing Automation",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Document Processing",
     "tagline": "One place for invoices, from receipt to approval.",
     "title": "Invoice Processing Automation",
-    "intro": "Invoices arrive by email, as attachments and on paper. Someone has to register each one, check the details and chase approvals. This example shows how a more consistent process could reduce repetitive work.",
+    "intro": "Invoices arrive by email or on paper. Someone has to register each one, check the details and follow up on approvals. This proposed solution shows how a more consistent process could reduce repetitive work.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -211,11 +211,11 @@
     },
     "challenge": {
       "heading": "Where is that invoice now?",
-      "body": "Invoices sit across personal inboxes, shared mailboxes and paper folders. Details get copied manually and approvals happen in email threads. It becomes difficult to see what is pending, approved or potentially duplicated."
+      "body": "Invoices are scattered across personal inboxes, shared mailboxes and paper folders. Details are copied manually and approvals happen in email threads. It is difficult to see which invoices are awaiting approval, approved or potentially duplicated."
     },
     "solution": {
       "heading": "Keep invoices and approvals in one place",
-      "body": "Invoices would arrive in a shared queue. Data could be read from electronic invoices and PDFs, or extracted from scans using OCR. Rule-based checks would flag missing fields and possible duplicates. AI would be optional for cases that cannot be handled reliably with simpler methods. A person would review and approve each invoice before export."
+      "body": "Invoices would be collected in one place. Data could be extracted directly from electronic documents or from scans using OCR. Rule-based checks would flag missing fields and possible duplicates. AI could assist where simpler methods are insufficient. A person would review and approve each invoice before export."
     },
     "workflow": {
       "steps": [
@@ -229,7 +229,7 @@
         },
         {
           "title": "Validate",
-          "body": "Apply checks for missing fields, mismatches and possible duplicates."
+          "body": "Check for missing fields, mismatches and possible duplicates."
         },
         {
           "title": "Assign",
@@ -246,7 +246,7 @@
       ]
     },
     "value": {
-      "heading": "Less admin. Clearer invoice status.",
+      "heading": "What this approach could improve in invoice processing",
       "items": [
         "One place to collect incoming invoices.",
         "Less copying between documents and spreadsheets.",
@@ -257,7 +257,7 @@
       "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
-      "heading": "Finance stays in control",
+      "heading": "Invoice approval stays with your team",
       "items": [
         "Human approval before export to accounting.",
         "Original documents available alongside extracted data.",
@@ -268,21 +268,21 @@
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
       "title": "Invoice Processing Automation | SpexSol",
-      "description": "Invoices arrive by email, as attachments and on paper. Someone has to register each one, check the details and chase approvals. This example shows how a more consistent process could reduce repetitive work."
+      "description": "Invoices arrive by email or on paper. Someone has to register each one, check the details and follow up on approvals. This proposed solution shows how a more consistent process could reduce repetitive work."
     }
   },
   "quoteflow": {
     "name": "Quote Management & Approvals",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Sales Operations",
     "tagline": "Build consistent quotes without copying endless spreadsheets.",
     "title": "Quote Management & Approvals",
@@ -300,7 +300,7 @@
     },
     "solution": {
       "heading": "Templates, pricing rules and approvals in one workflow",
-      "body": "A salesperson would choose a template and items from a shared catalog. Agreed pricing rules would be applied consistently, while exceptional discounts would go to a manager for approval. Each quote would have a clear version history."
+      "body": "A salesperson would choose a template and items from a shared catalog. Agreed pricing rules would apply, while exceptional discounts would go to a manager for approval. Each quote would have a clear version history."
     },
     "workflow": {
       "steps": [
@@ -342,7 +342,7 @@
       "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
-      "heading": "Consistency without unnecessary rigidity",
+      "heading": "Shared rules with approval for exceptions",
       "items": [
         "Templates and a shared product catalog.",
         "Pricing rules agreed with management, not hidden in formulas.",
@@ -353,11 +353,11 @@
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
@@ -367,11 +367,11 @@
   },
   "shiftflow": {
     "name": "Time Tracking & Timesheets",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Mobile Timesheets",
-    "tagline": "No more chasing work hours at month-end.",
+    "tagline": "Record working hours throughout the month.",
     "title": "Time Tracking & Timesheets",
-    "intro": "Employees report hours through text messages or chat, and supervisors later copy them into spreadsheets. This example shows how teams could record hours as they go and prepare payroll inputs with less chasing.",
+    "intro": "Employees report hours through text messages or chat, and supervisors later copy them into spreadsheets. This proposed solution shows how teams could record hours as they go and prepare payroll inputs with less chasing.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -423,7 +423,7 @@
     "principles": {
       "heading": "Easy for staff, clear for managers",
       "items": [
-        "Fast mobile entry that fits the workday.",
+        "Mobile entry designed for use during the workday.",
         "Supervisor review before payroll processing.",
         "Payroll-ready exports, with integrations considered later.",
         "Appropriate access controls and data protection."
@@ -431,23 +431,23 @@
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
       "title": "Time Tracking & Timesheets | SpexSol",
-      "description": "Employees report hours through text messages or chat, and supervisors later copy them into spreadsheets. This example shows how teams could record hours as they go and prepare payroll inputs with less chasing."
+      "description": "Employees report hours through text messages or chat, and supervisors later copy them into spreadsheets. This proposed solution shows how teams could record hours as they go and prepare payroll inputs with less chasing."
     }
   },
   "stockflow": {
     "name": "Inventory Management",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Inventory Visibility",
-    "tagline": "Know what is in stock without reconciling spreadsheets.",
+    "tagline": "Record stock movements in a shared inventory view.",
     "title": "Inventory Management",
     "intro": "When goods received and dispatched are recorded in different files, it is hard to know what is actually available. Here is how warehouse teams could record stock movements from a phone.",
     "cta": "Discuss your workflow",
@@ -490,7 +490,7 @@
       ]
     },
     "value": {
-      "heading": "A clearer picture of available stock",
+      "heading": "What this approach could improve in stock tracking",
       "items": [
         "Up-to-date stock levels without reconciling multiple files.",
         "Traceable adjustments with author and timestamp.",
@@ -509,11 +509,11 @@
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
@@ -523,9 +523,9 @@
   },
   "fixflow": {
     "name": "Maintenance Request Management",
-    "eyebrow": "Example solution",
+    "eyebrow": "Proposed solution",
     "category": "Workflow Automation · Request Management",
-    "tagline": "Every reported issue has an owner and a clear status.",
+    "tagline": "Assign each reported issue to a responsible person and track its status.",
     "title": "Maintenance Request Management",
     "intro": "A broken air conditioner, faulty lighting or an issue at a site. Requests arrive by phone and email, but it is not always clear who is dealing with them. Here is how they could be managed in one place.",
     "cta": "Discuss your workflow",
@@ -580,18 +580,18 @@
       "heading": "Easy to report, easy to manage",
       "items": [
         "Quick reporting with optional photos.",
-        "One clearly assigned owner at a time.",
+        "One clearly assigned person responsible for each request at a time.",
         "Coordinator verification before closure.",
         "Appropriate access controls and data protection."
       ]
     },
     "nextSteps": {
       "heading": "Where we would start",
-      "body": "This is an example of a possible solution, not a finished product or a completed client project. We would first review your current workflow and test a small, focused prototype before agreeing on scope or technology."
+      "body": "This is a proposed solution, not a finished product or a completed client project. We would first review your current workflow and test a small prototype before agreeing on scope or technology."
     },
     "closing": {
       "heading": "Dealing with something similar?",
-      "body": "We can review your current process, identify where time is being lost and suggest a practical first step tailored to your business.",
+      "body": "We can review your current process and suggest a practical first step tailored to your business.",
       "cta": "Let's talk"
     },
     "meta": {
@@ -601,11 +601,11 @@
   },
   "sales-assistant": {
     "name": "AI Sales Inquiry Assistant",
-    "eyebrow": "Solution example / concept",
+    "eyebrow": "Proposed solution",
     "category": "AI assistants · Workflow automation",
     "tagline": "Turn incoming inquiries into clear next steps, without the CRM busywork.",
     "title": "AI sales assistant",
-    "intro": "Leads arrive through email and web forms. Sales teams spend time understanding each request, finding context and copying details into the CRM. This is a proposed approach, not a launched product.",
+    "intro": "Leads arrive through email and web forms. Sales teams spend time understanding each request, finding context and copying details into the CRM. This is a proposed solution, not a launched product.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -619,7 +619,7 @@
     },
     "solution": {
       "heading": "How we would approach it",
-      "body": "An assistant could summarize the request, identify missing details and draft a response. After a salesperson reviews it, approved information could be saved to the CRM."
+      "body": "An assistant could summarize the inquiry, identify missing details and draft a response. After a salesperson reviews and approves the information, it could be saved to the CRM."
     },
     "workflow": {
       "steps": [
@@ -652,13 +652,13 @@
         "More consistent CRM records.",
         "Faster response preparation with human oversight."
       ],
-      "disclaimer": "Potential benefits only; no measured client results."
+      "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
       "heading": "Design safeguards",
       "items": [
-        "No autonomous pricing or contractual commitments.",
-        "Human approval before external communication.",
+        "AI does not set prices or make contractual commitments on its own.",
+        "A person must approve messages before they are sent outside the company.",
         "Role-based access to customer data and CRM."
       ]
     },
@@ -678,11 +678,11 @@
   },
   "support-assistant": {
     "name": "AI Customer Support Assistant",
-    "eyebrow": "Solution example / concept",
+    "eyebrow": "Proposed solution",
     "category": "AI assistants · Workflow automation",
     "tagline": "Answers grounded in your documentation, not invented promises.",
     "title": "AI customer support",
-    "intro": "Support teams answer the same questions repeatedly, while useful information is scattered across guides, emails and internal documents. This is a proposed approach, not a launched product.",
+    "intro": "Support teams answer the same questions repeatedly, while useful information is scattered across guides, emails and internal documents. This is a proposed solution, not a launched product.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -729,7 +729,7 @@
         "More consistent customer information.",
         "Clear escalation for complex cases."
       ],
-      "disclaimer": "Potential benefits only; no measured client results."
+      "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
       "heading": "Design safeguards",
@@ -755,11 +755,11 @@
   },
   "knowledge-assistant": {
     "name": "Internal AI Knowledge Assistant",
-    "eyebrow": "Solution example / concept",
+    "eyebrow": "Proposed solution",
     "category": "AI assistants · Workflow automation",
     "tagline": "Find the right internal answer without digging through folders.",
     "title": "Internal knowledge assistant",
-    "intro": "Employees search across shared drives, wikis and outdated files, often asking colleagues the same questions again and again. This is a proposed approach, not a launched product.",
+    "intro": "Employees search across shared drives, wikis and outdated files, often asking colleagues the same questions again and again. This is a proposed solution, not a launched product.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -806,7 +806,7 @@
         "Easier onboarding for new team members.",
         "Better use of existing documentation."
       ],
-      "disclaimer": "Potential benefits only; no measured client results."
+      "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
       "heading": "Design safeguards",
@@ -832,11 +832,11 @@
   },
   "workflow-coordinator": {
     "name": "AI Workflow Coordinator",
-    "eyebrow": "Solution example / concept",
+    "eyebrow": "Proposed solution",
     "category": "AI assistants · Workflow automation",
     "tagline": "Fewer missed handoffs. Clearer next steps.",
     "title": "AI workflow coordination",
-    "intro": "Tasks move between email, chat and internal tools. Missing information and unclear ownership often become visible only when deadlines slip. This is a proposed approach, not a launched product.",
+    "intro": "Tasks move between email, chat and internal tools. Missing information and unclear ownership often become visible only when deadlines slip. This is a proposed solution, not a launched product.",
     "cta": "Discuss your workflow",
     "spec": {
       "status": "Status",
@@ -883,7 +883,7 @@
         "Less manual status chasing.",
         "Clearer ownership and next actions."
       ],
-      "disclaimer": "Potential benefits only; no measured client results."
+      "disclaimer": "These are potential benefits, not measured results from a client deployment."
     },
     "principles": {
       "heading": "Design safeguards",
@@ -910,12 +910,12 @@
   "calculator": {
     "title": "How much time could you save?",
     "disclaimer": "An illustrative estimate, not a measured client result.",
-    "assumptions": "This estimate excludes development, operating costs, human review and exception handling. Time saved does not automatically equal cash savings.",
+    "assumptions": "Estimated hours saved exclude human review and exception handling. The estimated value excludes development and operating costs. Time saved does not automatically mean cash savings.",
     "inputs": {
       "volume": "How many items do you process each month?",
       "minutesPerItem": "Minutes spent on each item today",
       "hourlyCost": "Hourly labor cost (€)",
-      "reduction": "Share of manual work that could be removed (%)"
+      "reduction": "Estimated reduction in manual processing time (%)"
     },
     "outputs": {
       "hours": "Estimated hours saved per month",
@@ -926,7 +926,7 @@
     "jarvis": {
       "inputTag": "slack",
       "outputTag": "action",
-      "outputStatus": "confirmed",
+      "outputStatus": "awaiting approval",
       "fields": [
         {
           "label": "tool",
@@ -941,8 +941,8 @@
           "value": "1 250,00 €"
         },
         {
-          "label": "gate",
-          "value": "approval required"
+          "label": "approval",
+          "value": "required"
         },
         {
           "label": "email",
@@ -973,7 +973,7 @@
         },
         {
           "label": "notes",
-          "value": "— low confidence",
+          "value": "— needs review",
           "ok": false
         }
       ]
@@ -1031,7 +1031,7 @@
           "ok": false
         }
       ],
-      "outputStatus": "sent"
+      "outputStatus": "awaiting approval"
     },
     "shiftflow": {
       "inputTag": "mobile",
@@ -1147,7 +1147,7 @@
       "outputTag": "sourced reply",
       "fields": [
         {
-          "label": "intent",
+          "label": "topic",
           "value": "Return policy"
         },
         {
@@ -1159,16 +1159,16 @@
           "value": "high"
         },
         {
-          "label": "tone",
+          "label": "audience",
           "value": "customer"
         },
         {
-          "label": "escalate",
-          "value": "— no, auto-draft",
+          "label": "handoff",
+          "value": "— not needed, draft only",
           "ok": false
         }
       ],
-      "outputStatus": "sent"
+      "outputStatus": "awaiting approval"
     },
     "knowledge-assistant": {
       "inputTag": "ask",
@@ -1191,7 +1191,7 @@
           "value": "allowed"
         },
         {
-          "label": "gap",
+          "label": "missing",
           "value": "— per diem not found",
           "ok": false
         }
@@ -1238,11 +1238,11 @@
     ]
   },
   "live": {
-    "title": "Built and running",
-    "intro": "What we run ourselves, in production, today. Internal projects, labelled as such."
+    "title": "In production",
+    "intro": "Internal projects we run ourselves."
   },
   "workflow": {
     "title": "Workflow automation",
-    "intro": "Proposed solutions for everyday admin: documents in, structured data out."
+    "intro": "Proposed solutions for everyday administration: documents converted into structured data."
   }
 }

@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next'
+
 interface ProductGalleryProps {
   screenshots: string[]
   productName: string
@@ -7,6 +9,7 @@ export function ProductGallery({
   screenshots,
   productName,
 }: ProductGalleryProps) {
+  const { t } = useTranslation('products')
   if (screenshots.length === 0) return null
 
   return (
@@ -15,7 +18,7 @@ export function ProductGallery({
         <img
           key={src}
           src={src}
-          alt={`${productName} screenshot ${i + 1}`}
+          alt={t('alt.screenshot', { name: productName, n: i + 1 })}
           loading="lazy"
           className="h-auto w-[75vw] max-w-sm shrink-0 snap-center rounded-card border border-line bg-card object-cover sm:w-full sm:max-w-none"
         />

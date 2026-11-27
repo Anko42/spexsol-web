@@ -28,7 +28,7 @@ export function SiteHeader() {
         <Link
           to="/$lang"
           params={{ lang }}
-          aria-label="SpexSol — home"
+          aria-label={t('nav.home')}
           className="inline-flex h-9 items-center"
         >
           <motion.span
@@ -42,7 +42,7 @@ export function SiteHeader() {
           </motion.span>
         </Link>
 
-        <nav aria-label="Main" className="flex items-center gap-0.5 sm:gap-1">
+        <nav aria-label={t('nav.main')} className="flex items-center gap-0.5 sm:gap-1">
           <Link
             to="/$lang/products"
             params={{ lang }}

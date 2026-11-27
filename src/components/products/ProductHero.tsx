@@ -1,14 +1,16 @@
+import { useTranslation } from 'react-i18next'
 import { useLang } from '~/hooks/useLang'
 import type { Product } from '~/lib/product-schema'
 
 export function ProductHero({ product }: { product: Product }) {
   const lang = useLang()
+  const { t } = useTranslation('products')
 
   return (
     <div className="flex flex-col gap-8">
       <img
         src={product.icon}
-        alt={`${product.name} icon`}
+        alt={t('alt.icon', { name: product.name })}
         className="size-24 rounded-[22px] border border-line object-cover sm:size-28 sm:rounded-[26px]"
       />
       <div>

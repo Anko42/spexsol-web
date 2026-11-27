@@ -14,11 +14,11 @@
     "items": [
       {
         "title": "Aplikácie a web",
-        "note": "MVP za pár týždňov"
+        "note": "dohodnutý rozsah"
       },
       {
         "title": "Automatizácia",
-        "note": "aj s funkciami AI"
+        "note": "aj s\u00a0funkciami AI"
       },
       {
         "title": "Meranie",
@@ -29,7 +29,7 @@
         "note": "SEO a vyhľadávanie cez AI"
       },
       {
-        "title": "Náskok",
+        "title": "Porovnanie",
         "note": "prehľad konkurencie"
       }
     ]
@@ -37,7 +37,7 @@
   "ceo": {
     "name": "Andrej Skalický",
     "role": "Zakladateľ",
-    "tagline": "Vyvíjam spoľahlivé systémy a nástroje pre produktové tímy.",
+    "tagline": "Vyvíjam softvér pre firmy.",
     "email": "skalicky@spexsol.sk",
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
@@ -63,18 +63,18 @@
       "retainer": "Mesačná spolupráca"
     },
     "brief": "Čo potrebujete",
-    "briefPlaceholder": "Pár riadkov o vašom projekte…",
+    "briefPlaceholder": "Pár riadkov o\u00a0vašom projekte…",
     "privacy": {
       "labelBefore": "Potvrdzujem prečítanie ",
       "linkText": "zásad ochrany osobných údajov",
-      "labelAfter": " a súhlasím s nimi.",
+      "labelAfter": " a súhlasím s\u00a0nimi.",
       "error": "Potvrďte súhlas so zásadami ochrany osobných údajov"
     },
     "errors": {
       "nameRequired": "Zadajte svoje meno",
       "emailInvalid": "Zadajte platnú e-mailovú adresu",
       "phoneInvalid": "Zadajte platné telefónne číslo",
-      "messageTooShort": "Napíšte správu s aspoň 10 znakmi",
+      "messageTooShort": "Napíšte aspoň 10 znakov",
       "messageRequired": "Napíšte krátku správu"
     },
     "submit": "Odoslať správu",
@@ -85,19 +85,19 @@
   },
   "products": {
     "title": "Naša práca",
-    "description": "Aplikácie a weby, ktoré sme vytvorili. Pozrite si naše projekty.",
+    "description": "Aplikácie a weby, ktoré sme vytvorili.",
     "cta": "Pozrieť produkty"
   },
   "services": {
     "mvp": {
-      "title": "MVP za pár týždňov",
-      "description": "Prvá verzia, za ktorú reálny zákazník zaplatí. Web a iOS, 4 až 8 týždňov, rozsah dohodnutý vopred.",
+      "title": "Prvá verzia (MVP)",
+      "description": "Prvá verzia vašej aplikácie pre web a iOS. Rozsah a termín dohodneme pred začiatkom vývoja.",
       "deliverables": [
         "Písomný plán na prvý mesiac",
         "Prvá verzia na webe alebo iOS",
         "TestFlight a App Store",
         "Analytika od prvého dňa",
-        "Odovzdanie bez viazanosti"
+        "Odovzdanie kódu a dokumentácie"
       ]
     },
     "product": {
@@ -106,13 +106,13 @@
       "deliverables": [
         "UX/UI dizajn",
         "iOS a webová aplikácia",
-        "Vydanie v App Store",
+        "Vydanie v\u00a0App Store",
         "Údržba"
       ]
     },
     "automation": {
       "title": "Automatizácie a skripty",
-      "description": "Menej ručnej práce v tabuľkách. Interné nástroje, automatizácia procesov a integrácie prispôsobené tomu, ako pracujete.",
+      "description": "Automatizujeme opakovanú prácu v\u00a0tabuľkách a prepájame nástroje, ktoré používate. Vyvíjame aj interné nástroje podľa vašich procesov.",
       "deliverables": [
         "Analýza procesov",
         "Skripty a integrácie",
@@ -122,21 +122,21 @@
     },
     "ai": {
       "title": "Integrácie AI",
-      "description": "Praktické funkcie s jazykovými modelmi: AI agenti, vyhľadávanie vo vašich dokumentoch (RAG) a štruktúrované výstupy.",
+      "description": "Funkcie jazykových modelov na konkrétne úlohy: vyhľadávanie vo vašich dokumentoch, príprava štruktúrovaných údajov a vykonávanie dohodnutých krokov.",
       "deliverables": [
         "Posúdenie využitia",
-        "RAG / agenti",
+        "Vyhľadávanie v\u00a0dokumentoch a AI agenti",
         "Štruktúrované výstupy",
         "Sledovanie nákladov a kvality"
       ]
     },
     "grow": {
       "title": "Analytika, SEO a vyhľadávanie cez AI",
-      "description": "Nastavíme analytiku, upravíme stránky tak, aby ich vedeli čítať Google aj AI asistenti, a pravidelne prejdeme, čo robí konkurencia.",
+      "description": "Nastavíme analytiku, upravíme stránky tak, aby ich vedeli čítať Google aj AI asistenti, a prejdeme, čo robí konkurencia.",
       "deliverables": [
         "Nastavenie analytiky",
         "Technické SEO",
-        "Pripravenosť na vyhľadávanie cez AI",
+        "Prístup AI asistentov k\u00a0obsahu",
         "Prehľad konkurencie"
       ]
     },
@@ -162,12 +162,12 @@
   },
   "work": {
     "title": "Produkty a prípadové štúdie",
-    "subtitle": "Vyvíjame a prevádzkujeme vlastné aplikácie. V prípadových štúdiách ukazujeme návrhy riešení a jeden interný systém v prevádzke. Pri každom uvádzame jeho stav; nejde o projekty dodané klientom.",
+    "subtitle": "Prípadové štúdie zahŕňajú návrhy riešení a jeden interný systém v\u00a0prevádzke. Pri každom uvádzame stav. Nejde o\u00a0projekty dodané klientom.",
     "all": "Všetky prípadové štúdie"
   },
   "studio": {
-    "title": "S kým budete pracovať",
-    "body": "SpexSol je zámerne malé štúdio. Komunikujete priamo s človekom, ktorý píše kód, bez sprostredkovateľov a odovzdávania zadania medzi ľuďmi."
+    "title": "S\u00a0kým budete pracovať",
+    "body": "SpexSol je zámerne malé štúdio. Komunikujete priamo s\u00a0človekom, ktorý píše kód, bez sprostredkovateľov a odovzdávania zadania medzi ľuďmi."
   },
   "figures": {
     "product": {
@@ -204,7 +204,7 @@
       "title": "Mesačný prehľad",
       "items": [
         {
-          "label": "Udalosti v analytike",
+          "label": "Udalosti v\u00a0analytike",
           "status": "merané"
         },
         {
@@ -217,7 +217,7 @@
         },
         {
           "label": "Konkurencia",
-          "status": "prejdená"
+          "status": "preskúmaná"
         }
       ]
     }
@@ -228,10 +228,10 @@
     "monthly": {
       "tag": "Dlhodobo",
       "title": "Mesačná spolupráca",
-      "description": "Vývoj aj rast, mesiac po mesiaci: nové funkcie, analytika, SEO a prehľad konkurencie. O poradí úloh rozhodujete vy.",
+      "description": "Vývoj aj rast, mesiac po mesiaci: nové funkcie, analytika, SEO a prehľad konkurencie. O\u00a0poradí úloh rozhodujete vy.",
       "points": [
         "Priority upravujete podľa nových zistení",
-        "Jeden vývojár s nástrojmi AI, bez sprostredkovateľov",
+        "Jeden vývojár s\u00a0nástrojmi AI, bez sprostredkovateľov",
         "Spoluprácu môžete pozastaviť alebo ukončiť každý mesiac"
       ],
       "cta": "Začať spoluprácu"
@@ -253,23 +253,23 @@
     "items": [
       {
         "q": "Kto vlastní výsledok?",
-        "a": "Vy. Repozitár, databázu aj hosting zakladáme na vaše meno. Máte k nim prístup a môžete pokračovať aj s iným vývojárom."
+        "a": "Vy. Repozitár, databázu aj hosting zakladáme na vaše meno. Máte k\u00a0nim prístup a môžete pokračovať aj s\u00a0iným vývojárom."
       },
       {
-        "q": "S kým budem riešiť detaily?",
-        "a": "Priamo s Andrejom, ktorý váš softvér píše. Žiadne medzičlánky."
+        "q": "S\u00a0kým budem riešiť detaily?",
+        "a": "Priamo s\u00a0Andrejom, ktorý váš softvér píše. Žiadne medzičlánky."
       },
       {
         "q": "Čo ak ochoriete alebo prestanete pracovať?",
-        "a": "Vo vašom repozitári je kód, dokumentácia aj zdôvodnenie rozhodnutí. Zadanie je spísané a zmeny pokrývajú testy, takže ďalší skúsený vývojár môže nadviazať na hotovú prácu."
+        "a": "Vo vašom repozitári je kód, dokumentácia, spísané zadanie aj zdôvodnenie rozhodnutí. Zmeny pokrývajú testy, takže ďalší vývojár má podklady na prevzatie projektu."
       },
       {
         "q": "Ako využívate AI pri vývoji?",
-        "a": "Rutinný kód píšu AI agenti pod mojím dohľadom. Architektúru, bezpečnosť a každú zmenu pred nasadením kontrolujem ja. Preto stíha jeden človek to, na čo bol kedysi potrebný tím."
+        "a": "Rutinný kód píšu AI agenti pod mojím dohľadom. Architektúru a bezpečnosť riešim ja a každú zmenu pred nasadením kontrolujem."
       },
       {
         "q": "Čo keď spoluprácu ukončím?",
-        "a": "Softvér beží ďalej, lebo je váš. Platíte už len hosting a prípadné AI služby priamo ich poskytovateľom. Keď budete chcieť niečo pridať, ozvite sa."
+        "a": "Softvér aj prístup k\u00a0účtom vám zostávajú. Prevádzku a údržbu si potom zabezpečujete sami a služby ako hosting či AI platíte priamo poskytovateľom. Keď budete chcieť niečo pridať, ozvite sa."
       },
       {
         "q": "Ako prebieha prvý kontakt?",
@@ -277,7 +277,7 @@
       },
       {
         "q": "Ako dlho to trvá?",
-        "a": "Audit týždeň až dva. MVP 4 až 8 týždňov. Väčšie projekty podľa písomného plánu, ktorý dostanete pred začiatkom."
+        "a": "Závisí to od rozsahu. Audit zvyčajne trvá týždeň až dva, prvá verzia štyri až osem týždňov. Písomný plán s\u00a0termínmi dostanete pred začiatkom."
       },
       {
         "q": "Koľko to stojí?",
@@ -285,7 +285,7 @@
       },
       {
         "q": "Dá sa to neskôr rozšíriť?",
-        "a": "Áno. Kód, testy aj dokumentácia sú vo vašom repozitári. Pokračujete s nami alebo s kýmkoľvek iným."
+        "a": "Áno. Kód, testy aj dokumentácia sú vo vašom repozitári. Pokračujete s\u00a0nami alebo s\u00a0kýmkoľvek iným."
       }
     ]
   }
