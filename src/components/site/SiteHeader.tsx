@@ -31,7 +31,7 @@ export function SiteHeader() {
           className="inline-flex h-9 items-center"
         >
           <motion.span
-            className="inline-flex items-center gap-2 font-mono font-medium text-[18px] sm:gap-2.5 leading-none tracking-[-0.02em] text-fg"
+            className="inline-flex items-center gap-2 font-mono font-medium text-[18px] sm:gap-2.5 leading-none tracking-normal text-fg"
             initial={{ opacity: 0 }}
             animate={{ opacity: splashDone ? 1 : 0 }}
             transition={{ duration: HEADER_BRAND_S, ease: EASE }}

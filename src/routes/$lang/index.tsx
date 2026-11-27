@@ -36,7 +36,7 @@ function Home() {
         id="services"
         aria-labelledby="services-title"
         // inset dark band: the nested .dark scope swaps the tokens in light mode too
-        className="dark mt-16 scroll-mt-24 rounded-shell bg-surface px-4 py-12 text-fg ring-1 ring-line sm:px-8 lg:mt-24 lg:p-12"
+        className="dark band mt-16 scroll-mt-24 rounded-shell bg-surface px-4 py-12 text-fg ring-1 ring-line sm:px-8 lg:mt-24 lg:p-12"
       >
         <div className="mb-8 lg:mb-10">
           <SectionHead

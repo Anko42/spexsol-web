@@ -239,6 +239,11 @@
   white-space: nowrap;
 }
 
+/* Dark page: the inset dark services band needs a visible edge (light page keeps --line). */
+.dark .band {
+  --tw-ring-color: color-mix(in srgb, var(--fg) 22%, transparent);
+}
+
 /* Paper grain. Fixed, non-interactive, very faint. */
 body::before {
   content: '';
