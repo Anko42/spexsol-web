@@ -29,3 +29,8 @@ export const caseStudies: CaseStudy[] = [
 
 export const getCaseStudyBySlug = (slug: string): CaseStudy | undefined =>
   caseStudies.find((c) => c.slug === slug)
+
+/** Hero proof: the first entry of each group (live, workflow, ai). */
+export const heroProof: CaseStudy[] = caseStudies.filter(
+  (c, i, all) => all.findIndex((x) => x.group === c.group) === i,
+)
