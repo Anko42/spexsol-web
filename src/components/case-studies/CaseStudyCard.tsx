@@ -14,16 +14,16 @@ export function CaseStudyCard({ caseStudy }: { caseStudy: CaseStudy }) {
     <Link
       to="/$lang/case-studies/$slug"
       params={{ lang, slug: caseStudy.slug }}
-      className="group grid grid-cols-[3.5rem_1fr_auto] items-center gap-4 border-t border-line py-5 transition-colors hover:bg-card/60 sm:grid-cols-[4rem_1fr_auto_auto] sm:gap-6 sm:px-2"
+      className="group grid grid-cols-[2.5rem_1fr_auto] items-start gap-3 border-t border-line py-5 transition-colors hover:bg-card/60 sm:grid-cols-[4rem_1fr_auto_auto] sm:items-center sm:gap-6 sm:px-2"
     >
       <span
         aria-hidden="true"
-        className="well flex size-14 items-center justify-center rounded-[14px] sm:size-16 sm:rounded-[16px]"
+        className="well flex size-10 items-center justify-center rounded-[12px] sm:size-16 sm:rounded-[16px]"
       >
-        <ConceptMark slug={caseStudy.slug} className="size-7 text-fg sm:size-8" />
+        <ConceptMark slug={caseStudy.slug} className="size-5 text-fg sm:size-8" />
       </span>
       <div className="min-w-0">
-        <h3 className="text-balance text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
+        <h3 className="text-balance text-[18px] font-semibold sm:text-[20px] leading-tight tracking-[-0.02em] text-fg">
           {t(`${k}.name`)}
         </h3>
         <p className="mt-1 md:line-clamp-2 text-[14px] leading-6 text-fg-muted">{t(`${k}.tagline`)}</p>

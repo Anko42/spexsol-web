@@ -17,7 +17,7 @@ export function Hero() {
       initial="hidden"
       animate="visible"
       variants={staggerContainer}
-      className="grid grid-cols-1 gap-10 pb-10 pt-24 sm:pt-32 lg:grid-cols-12 lg:items-end lg:gap-8 lg:pb-14"
+      className="grid grid-cols-1 gap-8 pb-10 pt-20 sm:gap-10 sm:pt-32 lg:grid-cols-12 lg:items-end lg:gap-8 lg:pb-14"
     >
       <div className="lg:col-span-7">
         <motion.h1
@@ -29,11 +29,11 @@ export function Hero() {
         </motion.h1>
         <motion.p
           variants={staggerItem}
-          className="mt-6 max-w-[50ch] text-[17px] leading-7 text-fg-muted sm:text-[18px] sm:leading-8"
+          className="mt-5 max-w-[50ch] sm:mt-6 text-[17px] leading-7 text-fg-muted sm:text-[18px] sm:leading-8"
         >
           {t('hero.subtitle')}
         </motion.p>
-        <motion.div variants={staggerItem} className="mt-9">
+        <motion.div variants={staggerItem} className="mt-7 sm:mt-9">
           <Button asChild size="lg" variant="accent">
             <a href="#contact">
               {t('hero.cta')}
@@ -41,7 +41,7 @@ export function Hero() {
             </a>
           </Button>
         </motion.div>
-        <motion.div variants={staggerItem} className="mt-6 flex items-center gap-3">
+        <motion.div variants={staggerItem} className="mt-5 flex items-center gap-3 sm:mt-6">
           <Image
             src="/andrej.png"
             alt=""

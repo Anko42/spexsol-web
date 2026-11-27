@@ -52,7 +52,7 @@ export function MvpFigure() {
                 style={{ gridColumn: `${start + 2} / span ${span}` }}
                 className={cn(
                   'h-4 sm:h-6',
-                  i === PHASES.length - 1 ? 'bg-accent' : 'bg-accent/20',
+                  i === PHASES.length - 1 ? 'bg-accent' : 'bg-accent/50',
                 )}
               />
             </Fragment>
