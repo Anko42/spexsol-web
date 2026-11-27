@@ -6,7 +6,7 @@ export function CeoCard() {
   const email = t('ceo.email')
 
   return (
-    <figure className="flex items-start gap-5">
+    <figure className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-5">
       <Image
         src="/andrej.png"
         alt={t('ceo.name')}
@@ -22,7 +22,7 @@ export function CeoCard() {
         <p className="mt-2 max-w-[38ch] text-[15px] leading-6 text-fg-muted">
           {t('ceo.tagline')}
         </p>
-        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-mono text-[13px]">
+        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[14px]">
           <a href={`mailto:${email}`} className="link-underline text-fg">
             {email}
           </a>

@@ -62,7 +62,7 @@ export function Splash() {
               : { y: '-100%', transition: { duration: CURTAIN_S, ease: CURTAIN_EASE } }
           }
         >
-          <div className="relative flex items-center gap-3 px-6 font-mono font-medium text-[36px] leading-none tracking-[-0.05em] text-fg sm:text-[56px]">
+          <div className="relative flex items-center gap-3 px-6 font-mono font-medium text-[32px] leading-none tracking-normal text-fg sm:text-[56px]">
             <span className="inline-flex">
               {reduce ? (
                 <Logo className="h-[1em] w-auto shrink-0" />

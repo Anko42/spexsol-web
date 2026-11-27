@@ -235,7 +235,7 @@ export function ContactForm({ defaultTopic = 'product' }: { defaultTopic?: Conta
           <div
             role="radiogroup"
             aria-labelledby="contact-topic-label"
-            className="well flex w-fit max-w-full flex-wrap gap-1 !rounded-[22px] p-1"
+            className="well flex w-full flex-col gap-1 !rounded-[22px] p-1 sm:w-fit sm:max-w-full sm:flex-row sm:flex-wrap"
           >
             {CONTACT_TOPICS.map((value) => {
               const selected = topic === value
@@ -247,7 +247,7 @@ export function ContactForm({ defaultTopic = 'product' }: { defaultTopic?: Conta
                   aria-checked={selected}
                   onClick={() => setTopic(value)}
                   className={cn(
-                    'h-9 cursor-pointer rounded-full px-4 text-[14px] transition-[background-color,color,box-shadow] duration-150',
+                    'h-9 cursor-pointer rounded-full px-4 text-left text-[14px] sm:text-center transition-[background-color,color,box-shadow] duration-150',
                     selected
                       ? 'bg-surface font-medium text-fg shadow-[0_0_0_1px_var(--line),var(--shadow-soft)]'
                       : 'text-fg-muted hover:text-fg',

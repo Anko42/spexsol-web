@@ -238,3 +238,95 @@ test('AC-504 no rolling word, widget or green hero block', () => {
     assert.ok(!src.includes(x), `Hero.tsx: ${x}`)
   assert.ok(!read('../routes/$lang/index.tsx').includes('rounded-b-shell'))
 })
+
+const src = (p: string) => {
+  const u = new URL(p, import.meta.url)
+  return existsSync(u) ? readFileSync(u, 'utf8') : ''
+}
+const tsx = (d: string) => walk(new URL(d, import.meta.url), ['.tsx'])
+
+test('AC-601 one tag style for mono labels', () => {
+  const body = css.match(/(?:@utility tag|\.tag)\s*\{([^}]*)\}/)?.[1] ?? ''
+  for (const x of ['var(--font-mono)', '11px', 'uppercase', '0.06em', '3px']) assert.ok(body.includes(x), `tag ${x}`)
+  const users = [
+    '../components/case-studies/CaseStudyCard.tsx', '../components/products/ProductChips.tsx',
+    '../routes/$lang/case-studies/$slug.tsx', '../components/site/ServicesShowcase.tsx',
+    '../components/site/FullPicture.tsx', '../components/site/Offer.tsx', '../components/site/Hero.tsx',
+  ]
+  for (const p of users) assert.match(src(p), /["'` ]tag["'` ]/, p)
+  for (const f of tsx('../')) {
+    const s = readFileSync(f, 'utf8')
+    assert.ok(!s.includes('tagClass'), `${f}: tagClass`)
+    if (f.includes('/components/site/figures/') || f.endsWith('ConceptIllustration.tsx')) continue
+    for (const l of s.split('\n'))
+      assert.ok(!(l.includes('font-mono') && l.includes('uppercase')), `${f}: ${l.trim()}`)
+  }
+  assert.ok(!src('../components/site/Offer.tsx').includes('eyebrow'), 'Offer.tsx eyebrow')
+})
+
+test('AC-602 studio card links are sans and the card stacks', () => {
+  const s = src('../components/site/CeoCard.tsx')
+  assert.ok(!s.includes('font-mono'), 'font-mono')
+  assert.ok(s.includes('flex-col'), 'flex-col')
+  assert.ok(s.includes('sm:flex-row'), 'sm:flex-row')
+})
+
+test('AC-603 wordmark has one tracking in splash, header, footer', () => {
+  const sets = ['Splash', 'SiteHeader', 'SiteFooter'].map((n) => {
+    const lines = src(`../components/site/${n}.tsx`).split('\n').filter((l) => l.includes('font-mono font-medium'))
+    assert.equal(lines.length, 1, `${n}: one wordmark line`)
+    const t = [...(lines[0] ?? '').matchAll(/tracking-\S+?(?=["'` ]|$)/g)].map((m) => m[0]).sort()
+    for (const x of t) assert.ok(!x.startsWith('tracking-[-') && !/^tracking-tight(er)?$/.test(x), `${n}: ${x}`)
+    return t
+  })
+  assert.deepEqual(sets[1], sets[0], 'header = splash')
+  assert.deepEqual(sets[2], sets[0], 'footer = splash')
+})
+
+test('AC-604 strip is two flat groups', () => {
+  const s = src('../components/site/FullPicture.tsx')
+  for (const x of ['tags.build', 'tags.grow', 'slice(0, 2)', 'strip.label']) assert.ok(s.includes(x), x)
+  assert.doesNotMatch(s, /TILES|grid-cols-5|bg-grow-soft\/|bg-accent\/\d/)
+  for (const l of ['en', 'sk']) assert.equal(json(`./locales/${l}/home.json`).strip.items.length, 5)
+})
+
+test('AC-605 offer CTA labels fit a 320px card', () => {
+  const en = json('./locales/en/home.json').offer
+  const sk = json('./locales/sk/home.json').offer
+  for (const k of ['fixed', 'monthly']) {
+    for (const l of [en, sk]) {
+      const v = l[k].cta
+      assert.ok(typeof v === 'string' && v.length >= 1 && v.length <= 19, `${k}.cta "${v}" (${v?.length})`)
+    }
+    assert.notEqual(sk[k].cta, en[k].cta)
+  }
+})
+
+test('AC-606 dark-mode services band has an edge', () => {
+  assert.match(css, /\.dark \.band\s*\{[^}]*--tw-ring-color/)
+  const idx = src('../routes/$lang/index.tsx')
+  const tag = idx.match(/<section[^>]*id="services"[^>]*>/s)?.[0] ?? ''
+  const cls = tag.match(/className=(?:"([^"]*)"|\{[^}]*\})/s)?.[0] ?? ''
+  assert.match(cls, /\bband\b/, 'band')
+  assert.match(cls, /\bring-1\b/, 'ring-1')
+})
+
+test('AC-609 mobile header has one settings button reusing the switchers', () => {
+  const en = json('./locales/en/common.json')
+  const sk = json('./locales/sk/common.json')
+  assert.equal(en.settings, 'Settings')
+  assert.equal(sk.settings, 'Nastavenia')
+  assert.deepEqual(Object.keys(flat(sk)).sort(), Object.keys(flat(en)).sort())
+  const s = src('../components/site/SettingsMenu.tsx')
+  for (const x of ['aria-expanded', 'aria-controls', 'Escape', '.focus()', "'settings'", '<LangSwitcher', '<ThemeToggle', 'sm:hidden'])
+    assert.ok(s.includes(x), `SettingsMenu ${x}`)
+  for (const x of ['localStorage', 'navigate', 'classList', 'popover']) assert.ok(!s.includes(x), `SettingsMenu ${x}`)
+  const h = src('../components/site/SiteHeader.tsx')
+  assert.ok(h.includes('<SettingsMenu'), '<SettingsMenu')
+  assert.ok(h.includes('hidden items-center gap-1 sm:flex'), 'desktop wrapper')
+  for (const f of tsx('../components/')) {
+    const c = readFileSync(f, 'utf8')
+    if (c.includes('language_switch')) assert.ok(f.endsWith('LangSwitcher.tsx'), `${f}: language_switch`)
+    if (c.includes("setItem('theme'")) assert.ok(f.endsWith('ThemeToggle.tsx'), `${f}: setItem theme`)
+  }
+})

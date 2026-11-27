@@ -7,8 +7,6 @@ import { heroProof } from '~/data/case-studies'
 import { useLang } from '~/hooks/useLang'
 import { staggerContainer, staggerItem } from '~/lib/motion-presets'
 
-const MONO = 'font-mono text-[11px] font-medium uppercase tracking-wider text-fg-muted'
-
 export function Hero() {
   const { t } = useTranslation(['home', 'caseStudies', 'common'])
   const lang = useLang()
@@ -19,7 +17,7 @@ export function Hero() {
       initial="hidden"
       animate="visible"
       variants={staggerContainer}
-      className="grid grid-cols-1 gap-10 pb-10 pt-24 sm:pt-32 lg:grid-cols-12 lg:items-end lg:gap-8 lg:pb-14"
+      className="grid grid-cols-1 gap-8 pb-10 pt-20 sm:gap-10 sm:pt-32 lg:grid-cols-12 lg:items-end lg:gap-8 lg:pb-14"
     >
       <div className="lg:col-span-7">
         <motion.h1
@@ -31,11 +29,11 @@ export function Hero() {
         </motion.h1>
         <motion.p
           variants={staggerItem}
-          className="mt-6 max-w-[50ch] text-[17px] leading-7 text-fg-muted sm:text-[18px] sm:leading-8"
+          className="mt-5 max-w-[50ch] sm:mt-6 text-[17px] leading-7 text-fg-muted sm:text-[18px] sm:leading-8"
         >
           {t('hero.subtitle')}
         </motion.p>
-        <motion.div variants={staggerItem} className="mt-9">
+        <motion.div variants={staggerItem} className="mt-7 sm:mt-9">
           <Button asChild size="lg" variant="accent">
             <a href="#contact">
               {t('hero.cta')}
@@ -43,7 +41,7 @@ export function Hero() {
             </a>
           </Button>
         </motion.div>
-        <motion.div variants={staggerItem} className="mt-6 flex items-center gap-3">
+        <motion.div variants={staggerItem} className="mt-5 flex items-center gap-3 sm:mt-6">
           <Image
             src="/andrej.png"
             alt=""
@@ -60,7 +58,7 @@ export function Hero() {
       </div>
 
       <motion.div variants={staggerItem} className="lg:col-span-5">
-        <p id="hero-proof" className={MONO}>
+        <p id="hero-proof" className="label">
           {t('common:nav.caseStudies')}
         </p>
         <ul aria-labelledby="hero-proof" className="mt-3 border-b border-line">
@@ -74,7 +72,7 @@ export function Hero() {
                   className="group grid grid-cols-[1fr_auto] items-center gap-4 border-t border-line py-4"
                 >
                   <span className="min-w-0">
-                    <span className={`${MONO} flex items-center gap-2`}>
+                    <span className="tag gap-2">
                       {live && <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />}
                       {t(`caseStudies:status.${c.status}`)}
                     </span>

@@ -19,14 +19,14 @@ export function Offer() {
         <div
           key={key}
           className={cn(
-            'flex flex-col rounded-[16px] p-6 shadow-[0_0_0_1px_var(--line-soft)] sm:p-8',
+            'flex flex-col rounded-[16px] p-5 shadow-[0_0_0_1px_var(--line-soft)] sm:p-8',
             key === 'monthly' ? 'bg-grow-soft' : 'bg-surface',
           )}
         >
           <p
             className={cn(
-              'eyebrow self-start',
-              key === 'monthly' && '!bg-grow !text-grow-fg !shadow-none',
+              'tag self-start',
+              key === 'monthly' && 'border-transparent bg-grow text-grow-fg',
             )}
           >
             {t(`offer.${key}.tag`)}

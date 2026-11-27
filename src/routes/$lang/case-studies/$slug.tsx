@@ -47,7 +47,7 @@ function CaseStudyDetail() {
           </Button>
           <dl className="w-full border-b border-line lg:max-w-md">
             <Spec term={t(`${k}.spec.status`)}>
-              <span className="inline-flex h-6 items-center rounded-[3px] border border-line px-2 font-mono text-[11px] uppercase tracking-[0.06em] text-fg">
+              <span className="tag text-fg">
                 {status}
               </span>
             </Spec>

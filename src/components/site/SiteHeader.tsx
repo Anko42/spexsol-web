@@ -5,6 +5,7 @@ import { useLang } from '~/hooks/useLang'
 import { Logo } from '~/components/site/Logo'
 import { LangSwitcher } from '~/components/site/LangSwitcher'
 import { ThemeToggle } from '~/components/site/ThemeToggle'
+import { SettingsMenu } from '~/components/site/SettingsMenu'
 import { useSplash } from '~/components/site/SplashContext'
 import { EASE, HEADER_BRAND_S } from '~/components/site/splashTimings'
 import { cn } from '~/lib/utils'
@@ -31,7 +32,7 @@ export function SiteHeader() {
           className="inline-flex h-9 items-center"
         >
           <motion.span
-            className="inline-flex items-center gap-2 font-mono font-medium text-[18px] sm:gap-2.5 leading-none tracking-[-0.02em] text-fg"
+            className="inline-flex items-center gap-2 font-mono font-medium text-[18px] sm:gap-2.5 leading-none tracking-normal text-fg"
             initial={{ opacity: 0 }}
             animate={{ opacity: splashDone ? 1 : 0 }}
             transition={{ duration: HEADER_BRAND_S, ease: EASE }}
@@ -65,9 +66,12 @@ export function SiteHeader() {
           >
             {t('nav.contact')}
           </Link>
-          <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-line sm:block" />
-          <LangSwitcher />
-          <ThemeToggle />
+          <div className="hidden items-center gap-1 sm:flex">
+            <span aria-hidden="true" className="mx-1 h-4 w-px bg-line" />
+            <LangSwitcher />
+            <ThemeToggle />
+          </div>
+          <SettingsMenu />
         </nav>
       </div>
     </header>
