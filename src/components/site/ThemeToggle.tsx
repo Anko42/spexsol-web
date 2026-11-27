@@ -44,7 +44,7 @@ export function ThemeToggle({ className }: { className?: string }) {
           )}
         />
       </span>
-      <span className="hidden sm:inline">{t(isDark ? 'theme.dark' : 'theme.light')}</span>
+      <span>{t(isDark ? 'theme.dark' : 'theme.light')}</span>
     </button>
   )
 }
