@@ -58,7 +58,7 @@ export const collaborations: Collaboration[] = [
     url: 'https://gentlemens.sk',
     role: {
       en: 'iOS apps in React Native',
-      sk: 'iOS aplikácie v React Native',
+      sk: 'iOS aplikácie v\u00a0React Native',
     },
     from: 2025,
     logo: '/logos/gentlemens.png',
@@ -99,7 +99,7 @@ export const collaborations: Collaboration[] = [
     url: 'https://www.garwan.com',
     role: {
       en: 'Cryptocurrency portal, live blog and sports website with video streaming',
-      sk: 'Portál o kryptomenách, živý blog a športový web s videoprenosmi',
+      sk: 'Portál o\u00a0kryptomenách, živý blog a športový web s\u00a0videoprenosmi',
     },
     from: 2021,
     to: 2023,
@@ -125,7 +125,7 @@ export const collaborations: Collaboration[] = [
     url: 'https://bbbpets.sk',
     role: {
       en: 'First e-shop, built in 2020 and still running',
-      sk: 'Prvý e-shop, postavený v roku 2020 a dodnes v prevádzke',
+      sk: 'Prvý e-shop, postavený v\u00a0roku 2020 a dodnes v\u00a0prevádzke',
     },
     from: 2020,
     to: 2020,
