@@ -30,93 +30,93 @@
     "name": "JARVIS: AI Operations Assistant",
     "eyebrow": "In production / internal project",
     "category": "AI assistants · Workflow automation · Invoicing",
-    "tagline": "One Slack assistant that reads the inbox, issues invoices and books courts. Running daily at SpexSol since August 2026.",
-    "title": "An AI assistant we run ourselves",
-    "intro": "Jarvis is our in-house assistant: a Slack bot built on Claude that triages email, drafts and issues invoices and books sports courts on its own. It has been in production since August 2026. We built it to run SpexSol, and to learn what AI automation really needs before we propose it to clients.",
-    "cta": "Talk about your version",
-    "illustrationCaption": "System schema",
+    "tagline": "A Slack assistant that sorts our email, issues invoices and books sports courts. In daily use at SpexSol since August 2026.",
+    "title": "An assistant we built for our own work",
+    "intro": "JARVIS is a Slack bot built on Claude. It sorts our email, prepares and issues invoices, and books sports courts. It has been in production at SpexSol since August 2026. We built it for our own operations, and to learn what AI automation really needs before we propose it to clients.",
+    "cta": "Talk about a similar assistant",
+    "illustrationCaption": "System diagram",
     "sections": {
-      "challenge": "The challenge",
+      "challenge": "The problem",
       "solution": "What we built",
       "workflow": "How it works",
       "value": "What it does",
-      "principles": "Design rules",
+      "principles": "Rules",
       "nextSteps": "What we learned"
     },
     "spec": {
       "status": "Status",
       "category": "Category",
       "audience": "Who it's for",
-      "audienceValue": "SpexSol internal operations; the same pattern fits any small team buried in routine admin",
-      "live": "Live"
+      "audienceValue": "SpexSol's internal operations. A similar setup could suit small teams with a lot of routine admin.",
+      "live": "Website"
     },
     "challenge": {
-      "heading": "Where our own time was going",
-      "body": "Reading mail for things that need a reply. Writing invoices and the email that goes with them. Chasing court bookings that open at odd hours. Small tasks, every day, each demanding attention at the wrong moment."
+      "heading": "Routine tasks that kept interrupting us",
+      "body": "Checking email for messages that need a reply. Writing invoices and the emails that go with them. Catching court bookings that open at odd hours. Each task is small, but they come up every day, always at an inconvenient moment."
     },
     "solution": {
-      "heading": "What we built",
-      "body": "A Slack-first assistant. Claude decides which tool to call; code decides what is allowed. Anything that spends money or sends a message outside waits for explicit confirmation. Integrations run through self-hosted n8n, so credentials never reach the model. Booking is deterministic browser automation, with the model used only to repair a broken step."
+      "heading": "A Slack assistant that asks before it acts",
+      "body": "JARVIS works through Slack. Claude chooses which tool to use; our code decides what is allowed. Anything that spends money or sends a message outside the company waits for explicit confirmation. Connections to our other services run through n8n on our own server, so passwords and access keys never reach the model. Court booking follows fixed steps in a browser; the model steps in only to fix a step that breaks."
     },
     "workflow": {
       "steps": [
         {
-          "title": "Ask",
-          "body": "A message in Slack, or a scheduled job at 10:00 each morning."
+          "title": "Request",
+          "body": "A message in Slack, or a scheduled task every morning at 10:00."
         },
         {
-          "title": "Decide",
-          "body": "Claude picks a tool from a typed registry and fills in its arguments."
+          "title": "Choose",
+          "body": "Claude picks the right tool from a fixed list and fills in its details."
         },
         {
-          "title": "Gate",
-          "body": "The executor checks permissions, budget and retries before anything runs."
-        },
-        {
-          "title": "Act",
-          "body": "Search mail, draft an email, generate an EN 16931 invoice PDF, check or book a court."
+          "title": "Check",
+          "body": "Our code checks permissions, budget and the number of retries before anything runs."
         },
         {
           "title": "Confirm",
-          "body": "Bookings and outgoing email need a button press or a spoken yes."
+          "body": "Bookings and outgoing email wait for a button press or a spoken \"yes\"."
         },
         {
-          "title": "Log",
-          "body": "Every call, token and decision lands in Postgres with an audit trail."
+          "title": "Do",
+          "body": "Search email, draft a message, create an EN 16931 invoice PDF, check or book a court."
+        },
+        {
+          "title": "Record",
+          "body": "Every call, its AI usage and the decision taken are saved in Postgres as an audit trail."
         }
       ]
     },
     "value": {
-      "heading": "What it does today",
+      "heading": "What it handles today",
       "items": [
-        "Daily mail digest: what from the last 24 hours actually needs a reply.",
-        "Invoices issued from a Slack message, with the PDF and covering email drafted.",
-        "Court availability across three venues cached and bookable, with a public read-only view.",
-        "An admin UI that shows exactly what the system sends to the model."
+        "A daily email digest: which messages from the last 24 hours actually need a reply.",
+        "Invoices issued from a Slack message, with the PDF and a draft covering email prepared.",
+        "Court availability at three venues, stored for quick lookup and bookable through the assistant. A public page shows it read-only.",
+        "An admin screen that shows exactly what the system sends to the model."
       ],
-      "disclaimer": "Internal deployment, one team. The points above describe scope, not measured client savings."
+      "disclaimer": "Internal use by one team. The list above describes what the system does, not measured savings for clients."
     },
     "principles": {
-      "heading": "Rules we did not bend",
+      "heading": "Four rules we held to",
       "items": [
-        "The model proposes; code enforces. Approval is a gate in the executor, not a line in a prompt.",
-        "Only sender, subject and a short snippet leave the mailbox. Never the body.",
-        "Deterministic automation for predictable steps; AI only where the input is unstructured.",
-        "Everything self-hosted on one server, admin access over a private network only."
+        "The model proposes; our code enforces. Approval is built into the software, not left to an instruction in a prompt.",
+        "Only the sender, subject and a short snippet leave the mailbox. Never the message body.",
+        "Fixed automation for predictable steps; AI only where the input is free text.",
+        "The system runs on a single server of our own; admin access only over a private network."
       ]
     },
     "nextSteps": {
-      "heading": "What it taught us",
-      "body": "A second venue broke assumptions the first one hid, so adapters now read their configuration off the page instead of from constants. Token spend had to be measured per turn before it could be managed. These are the lessons we bring to a client project on day one."
+      "heading": "Two lessons from running it",
+      "body": "The second venue broke assumptions the first one hid, so the booking modules now read each venue's settings from its web page instead of fixed values. We also had to measure AI usage per request before we could control it. We bring these lessons to client projects from day one."
     },
     "closing": {
-      "heading": "Want this for your team?",
-      "body": "Most of Jarvis is reusable: the tool gate, the integration layer, the audit trail. Let's talk about which of your routine tasks it could absorb first.",
+      "heading": "Want something similar for your team?",
+      "body": "Much of JARVIS can be reused: the approval checks, the integration layer and the audit trail. Let's talk about which of your routine tasks it could take over first.",
       "cta": "Get in touch"
     },
     "meta": {
-      "title": "JARVIS, AI assistant in production | SpexSol",
-      "description": "Slack assistant built on Claude that triages mail, issues invoices and books courts. Running at SpexSol since August 2026."
+      "title": "JARVIS: AI assistant in production | SpexSol",
+      "description": "Slack assistant built on Claude that sorts email, issues invoices and books sports courts. In production at SpexSol since August 2026."
     }
   },
   "fieldflow": {
@@ -926,7 +926,7 @@
     "jarvis": {
       "inputTag": "slack",
       "outputTag": "action",
-      "outputStatus": "confirmed",
+      "outputStatus": "awaiting approval",
       "fields": [
         {
           "label": "tool",
@@ -941,8 +941,8 @@
           "value": "1 250,00 €"
         },
         {
-          "label": "gate",
-          "value": "approval required"
+          "label": "approval",
+          "value": "required"
         },
         {
           "label": "email",
