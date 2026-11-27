@@ -40,7 +40,6 @@
 }
 
 @theme {
-  --font-display: 'Newsreader', ui-serif, Georgia, serif;
   --font-body: 'Geist', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
@@ -201,16 +200,10 @@
     border-radius: 9999px;
     background: var(--surface);
     box-shadow: 0 0 0 1px var(--line), var(--shadow-soft);
+    font-family: var(--font-mono);
     font-size: 12px;
     font-weight: 500;
     color: var(--fg-muted);
-  }
-
-  .display {
-    font-family: var(--font-display);
-    font-weight: 400;
-    letter-spacing: -0.025em;
-    font-optical-sizing: auto;
   }
 
   .ease-spring {

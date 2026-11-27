@@ -15,8 +15,8 @@ const SWAP_MS = 3000
 const FACE_EM = 1.15
 const TITLE =
   'text-[clamp(2.5rem,5.5vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.035em]'
-// Rolling word: serif italic on an amber highlight. The pause spacer must share it.
-const FACE = 'rounded-lg bg-grow px-2 font-display font-medium italic tracking-tight text-grow-fg'
+// Rolling word: amber highlight, inherits the headline face. The pause spacer must share it.
+const FACE = 'rounded-lg bg-grow px-2 text-grow-fg'
 // Light-outline buttons on the green block.
 const ON_BRAND_OUTLINE =
   'bg-transparent text-fg shadow-[inset_0_0_0_1px_var(--brand-muted)] hover:bg-brand-fg/10 hover:shadow-[inset_0_0_0_1px_var(--brand-fg)]'

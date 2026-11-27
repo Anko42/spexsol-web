@@ -142,7 +142,7 @@ function PrivacyPolicy() {
         <NumberedList items={toNumberedItems(thirdPartyItems)} />
         <p>{t('privacy.sections.thirdParties.providersIntro')}</p>
         <NumberedList items={toNumberedItems(thirdPartyProviders)} />
-        <p className="text-[14px] italic leading-5 text-fg-muted">
+        <p className="text-[14px] leading-5 text-fg-muted">
           {t('privacy.sections.thirdParties.providersNote')}
         </p>
       </LegalSection>
