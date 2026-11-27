@@ -1,7 +1,7 @@
 {
   "eyebrow": "SpexSol / Case studies",
   "pageTitle": "Solution examples for everyday business tasks",
-  "pageSubtitle": "Invoices buried in inboxes, timesheets scattered across spreadsheets, or requests lost in chat? Explore practical ways custom software could make everyday work easier.",
+  "pageSubtitle": "Invoices buried in inboxes, timesheets scattered across spreadsheets, or requests lost in chat? Each one shows the steps, who checks what, and whether it runs today.",
   "disclosure": "Except where marked as in production, these are proposed solutions, not launched products or completed client projects.",
   "indexCta": "Let's talk about your workflow",
   "backToList": "Back to case studies",
@@ -19,7 +19,7 @@
     "nextSteps": "Next steps"
   },
   "ai": {
-    "title": "AI Assistants & Intelligent Automation",
+    "title": "AI assistants",
     "intro": "Examples of AI applied to tasks involving unstructured information. Predictable steps are handled with reliable conventional automation."
   },
   "meta": {
@@ -107,7 +107,7 @@
     },
     "nextSteps": {
       "heading": "Two lessons from running it",
-      "body": "The second venue broke assumptions the first one hid, so the booking modules now read each venue's settings from its web page instead of fixed values. We also had to measure AI usage per request before we could control it. We bring these lessons to client projects from day one."
+      "body": "The second venue exposed assumptions we had not noticed with the first, so the booking modules now read each venue's settings from its web page instead of fixed values. We also had to measure AI usage per request before we could control it. We bring these lessons to client projects from day one."
     },
     "closing": {
       "heading": "Want something similar for your team?",
@@ -1239,7 +1239,7 @@
   },
   "live": {
     "title": "In production",
-    "intro": "Internal projects we use ourselves, clearly labelled as internal."
+    "intro": "Internal projects we run ourselves."
   },
   "workflow": {
     "title": "Workflow automation",
