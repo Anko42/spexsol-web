@@ -1,30 +1,30 @@
 {
-  "eyebrow": "SpexSol / Riešenia pre firmy",
-  "pageTitle": "Menej ručnej práce. Viac času na to podstatné.",
-  "pageSubtitle": "Faktúry v e-mailoch, výkazy v tabuľkách či požiadavky stratené v správach? Pozrite si naše návrhy, ako tieto každodenné problémy vyriešiť pomocou softvéru na mieru.",
-  "disclosure": "Okrem riešení označených ako v prevádzke ide o návrhy, nie o nasadené produkty ani dokončené klientske projekty.",
-  "indexCta": "Porozprávajme sa o vašej firme",
-  "backToList": "Späť na prehľad riešení",
-  "conceptIllustration": "Návrh riešenia",
+  "eyebrow": "SpexSol / Prípadové štúdie",
+  "pageTitle": "Príklady riešení pre každodenné firemné úlohy",
+  "pageSubtitle": "Faktúry v e-mailoch, výkazy v tabuľkách či požiadavky stratené v správach? Pozrite si, ako by softvér na mieru mohol uľahčiť každodennú prácu.",
+  "disclosure": "Okrem štúdií označených ako v prevádzke ide o návrhy riešení, nie o nasadené produkty ani dokončené klientske projekty.",
+  "indexCta": "Porozprávajme sa o vašich procesoch",
+  "backToList": "Späť na prípadové štúdie",
+  "conceptIllustration": "Ilustrácia návrhu riešenia",
   "status": {
     "concept": "Návrh riešenia",
     "production": "V prevádzke"
   },
   "sections": {
-    "challenge": "Kde vzniká problém",
-    "solution": "Ako by sme ho vyriešili",
-    "workflow": "Ako by riešenie fungovalo",
-    "value": "Čo by firma získala",
-    "principles": "Na čom nám záleží",
-    "nextSteps": "Ako pokračovať"
+    "challenge": "Problém",
+    "solution": "Náš prístup",
+    "workflow": "Ako by to mohlo fungovať",
+    "value": "Možné prínosy",
+    "principles": "Zásady návrhu",
+    "nextSteps": "Ďalšie kroky"
   },
   "ai": {
     "title": "AI asistenti a inteligentná automatizácia",
     "intro": "Príklady využitia AI tam, kde pomáha pracovať s neštruktúrovanými informáciami. Bežné úlohy riešime spoľahlivou automatizáciou bez zbytočnej AI."
   },
   "meta": {
-    "title": "Návrhy riešení pre firmy | SpexSol",
-    "description": "Praktické návrhy, ako zjednodušiť fakturáciu, servis, evidenciu práce, cenové ponuky a ďalšie firemné procesy pomocou softvéru na mieru."
+    "title": "Prípadové štúdie | SpexSol",
+    "description": "Návrhy softvéru na mieru pre servisné protokoly, faktúry, cenové ponuky, dochádzku, sklad a požiadavky na údržbu a jeden interný systém v prevádzke."
   },
   "jarvis": {
     "name": "JARVIS: AI asistent pre chod firmy",
@@ -121,9 +121,9 @@
   },
   "fieldflow": {
     "name": "Digitalizácia servisných protokolov",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Spracovanie dokumentov",
-    "tagline": "Zo servisného protokolu hotová správa. Bez zdĺhavého prepisovania.",
+    "tagline": "Návrh postupu na spracovanie servisných protokolov do štruktúrovaných záznamov.",
     "title": "Digitalizácia servisných protokolov",
     "intro": "Technik odfotí vyplnený protokol a pošle ho cez chat. V kancelárii potom niekto musí údaje prepísať, skontrolovať a poslať ďalej. Takto by sa táto práca dala zjednodušiť.",
     "cta": "Pozrime sa na váš prípad",
@@ -138,8 +138,8 @@
       "body": "Po každom výjazde príde fotka papierového protokolu. Koordinátor musí zistiť, ku ktorej zákazke patrí, prečítať údaje a prepísať ich do správnej podoby. Pri väčšom počte zákaziek je čoraz ťažšie udržať si prehľad."
     },
     "solution": {
-      "heading": "Technik odfotí protokol, koordinátor už len skontroluje údaje",
-      "body": "Technik by protokol jednoducho nahral cez mobil. Systém by pomocou AI pripravil údaje na kontrolu. Koordinátor by ich overil, prípadne opravil a schválil výslednú správu. Bez jeho potvrdenia by sa nič neodoslalo."
+      "heading": "Nahrajte protokol, skontrolujte údaje a schváľte ich.",
+      "body": "Technik by nahral protokol cez mobil. Údaje by sa získali priamo z digitálnych dokumentov alebo pomocou OCR zo skenov a fotografií. AI by mohla pomôcť tam, kde jednoduchšie metódy nestačia. Koordinátor by výsledok skontroloval a schválil pred akýmkoľvek odoslaním."
     },
     "workflow": {
       "steps": [
@@ -167,27 +167,27 @@
         "Menej ručného prepisovania a preposielania.",
         "Jednotné záznamy, ktoré sa ľahšie dohľadávajú.",
         "Jasne určené, kto kontroluje a kto schvaľuje.",
-        "Lepší prehľad o nedokončených a neúplných správach."
+        "Lepší prehľad o chýbajúcich alebo neúplných protokoloch."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Automatizácia, pri ktorej má kontrolu človek",
       "items": [
         "Jednoduché nahratie priamo z terénu.",
-        "Výslovné potvrdenie človekom pred odoslaním navonok.",
+        "Výslovné schválenie človekom pred odoslaním mimo firmy.",
         "Chýbajúce alebo neisté údaje zreteľne označené na kontrolu.",
-        "Dohľadateľnosť od pôvodnej fotky až po hotovú správu.",
+        "Dohľadateľnosť od pôvodnej fotky až po výsledný protokol.",
         "Primeraná ochrana údajov a riadenie prístupu."
       ]
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
@@ -197,11 +197,11 @@
   },
   "invoiceflow": {
     "name": "Automatizácia spracovania faktúr",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Spracovanie dokumentov",
     "tagline": "Všetky faktúry na jednom mieste. Od prijatia po schválenie.",
     "title": "Automatizácia spracovania faktúr",
-    "intro": "Faktúry prichádzajú e-mailom, v prílohách aj na papieri. Niekto ich musí zaevidovať, skontrolovať a naháňať schválenia. Tento príklad ukazuje, ako by jednotnejší postup znížil rutinnú prácu.",
+    "intro": "Faktúry prichádzajú e-mailom aj na papieri. Niekto ich musí zaevidovať, skontrolovať údaje a pripomínať schválenie. Tento návrh riešenia ukazuje, ako by jednotnejší postup mohol obmedziť opakovanú prácu.",
     "cta": "Pozrime sa na váš prípad",
     "spec": {
       "status": "Stav",
@@ -211,11 +211,11 @@
     },
     "challenge": {
       "heading": "Keď nikto nevie, kde sa faktúra práve nachádza",
-      "body": "Faktúry sú rozdelené medzi e-mailové schránky a papierové dokumenty. Údaje sa prepisujú ručne a schvaľovanie prebieha cez správy. Ťažko sa potom zisťuje, čo už bolo schválené, čo ešte čaká a kde sa mohla stať chyba."
+      "body": "Faktúry sú roztrúsené medzi osobnými a spoločnými e-mailovými schránkami a papierovými zložkami. Údaje sa prepisujú ručne a schvaľovanie prebieha v e-mailových vláknach. Ťažko sa zisťuje, ktoré faktúry čakajú na schválenie, ktoré sú schválené a ktoré môžu byť duplicitné."
     },
     "solution": {
       "heading": "Faktúry na jednom mieste, schvaľovanie pod kontrolou",
-      "body": "Faktúry by sa zhromažďovali na jednom mieste. AI by predvyplnila základné údaje a upozornila na možné duplicity. Zodpovedný človek by všetko skontroloval a schválil. Následne by bolo možné pripraviť údaje na import do účtovného softvéru."
+      "body": "Faktúry by sa zhromažďovali na jednom mieste. Údaje by sa získali priamo z elektronických dokumentov alebo zo skenov pomocou OCR. Kontroly podľa pravidiel by označili chýbajúce údaje a možné duplicity. AI by mohla pomôcť tam, kde jednoduchšie metódy nestačia. Každú faktúru by pred exportom skontroloval a schválil človek."
     },
     "workflow": {
       "steps": [
@@ -229,7 +229,7 @@
         },
         {
           "title": "Kontrola",
-          "body": "Kontroly odhalia chýbajúce polia, nezrovnalosti a možné duplicity."
+          "body": "Overia sa chýbajúce údaje, nezrovnalosti a možné duplicity."
         },
         {
           "title": "Pridelenie",
@@ -246,7 +246,7 @@
       ]
     },
     "value": {
-      "heading": "Menej administratívy a jasný stav každej faktúry",
+      "heading": "Čo by sa mohlo zlepšiť pri spracovaní faktúr",
       "items": [
         "Jedno miesto pre príjem faktúr.",
         "Menej prepisovania údajov medzi dokumentmi a tabuľkami.",
@@ -254,10 +254,10 @@
         "Lepší prehľad o čakajúcich schváleniach a blížiacich sa splatnostiach.",
         "Včasné odhalenie možných duplicít a chýbajúcich údajov."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
-      "heading": "Financie majú všetko pod kontrolou",
+      "heading": "Faktúry naďalej schvaľuje váš tím",
       "items": [
         "Schválenie človekom skôr, než faktúra odíde do účtovníctva.",
         "Pôvodný dokument vždy vedľa vyťažených údajov.",
@@ -268,21 +268,21 @@
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
       "title": "Automatizácia spracovania faktúr | SpexSol",
-      "description": "Faktúry prichádzajú e-mailom, v prílohách aj na papieri. Niekto ich musí zaevidovať, skontrolovať a naháňať schválenia. Tento príklad ukazuje, ako by jednotnejší postup znížil rutinnú prácu."
+      "description": "Faktúry prichádzajú e-mailom aj na papieri. Niekto ich musí zaevidovať, skontrolovať údaje a pripomínať schválenie. Tento návrh riešenia ukazuje, ako by jednotnejší postup mohol obmedziť opakovanú prácu."
     }
   },
   "quoteflow": {
     "name": "Správa a schvaľovanie cenových ponúk",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Obchod",
     "tagline": "Cenové ponuky bez nekonečného kopírovania tabuliek.",
     "title": "Správa a schvaľovanie cenových ponúk",
@@ -299,8 +299,8 @@
       "body": "Obchodníci kopírujú položky zo starších ponúk, dohľadávajú ceny a ručne upravujú výpočty. Schválenie výnimiek sa rieši cez e-mail a nie vždy je jasné, ktorá verzia ponuky je aktuálna."
     },
     "solution": {
-      "heading": "Jednotné ceny, šablóny a schvaľovanie",
-      "body": "Obchodník by si vybral šablónu a položky z katalógu. Systém by použil dohodnuté cenové pravidlá a výnimočné zľavy poslal na schválenie. Výsledkom by bola prehľadná ponuka s jasne označenou verziou."
+      "heading": "Šablóny, cenové pravidlá a schvaľovanie v jednom postupe",
+      "body": "Obchodník by vybral šablónu a položky zo spoločného katalógu. Uplatnili by sa dohodnuté cenové pravidlá a mimoriadne zľavy by schvaľoval manažér. Pri každej ponuke by bola dostupná prehľadná história verzií."
     },
     "workflow": {
       "steps": [
@@ -314,7 +314,7 @@
         },
         {
           "title": "Nacenenie",
-          "body": "Dohodnuté cenové pravidlá a marže sa uplatnia automaticky."
+          "body": "Automaticky sa uplatnia dohodnuté pravidlá pre ceny a marže."
         },
         {
           "title": "Schválenie výnimiek",
@@ -339,10 +339,10 @@
         "Prehľadná história zmien a verzií.",
         "Prehľad o otvorených ponukách a tých, ktoré čakajú na ďalší krok."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
-      "heading": "Konzistentnosť bez zbytočnej strnulosti",
+      "heading": "Spoločné pravidlá a schvaľovanie výnimiek",
       "items": [
         "Šablóny a spoločný katalóg produktov.",
         "Cenové pravidlá dohodnuté s vedením, nie schované vo vzorcoch.",
@@ -353,11 +353,11 @@
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
@@ -367,11 +367,11 @@
   },
   "shiftflow": {
     "name": "Evidencia odpracovaného času",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Mobilné výkazy",
-    "tagline": "Odpracované hodiny bez dohľadávania správ na konci mesiaca.",
+    "tagline": "Zapisujte odpracované hodiny priebežne počas mesiaca.",
     "title": "Evidencia odpracovaného času",
-    "intro": "Zamestnanci posielajú odpracované hodiny cez SMS alebo chat a vedúci ich potom prepisujú do tabuliek. Tento príklad ukazuje, ako hodiny zapisovať priebežne a pripraviť podklady pre mzdy bez zbytočného dohľadávania.",
+    "intro": "Zamestnanci posielajú odpracované hodiny cez SMS alebo chat a vedúci ich potom prepisujú do tabuliek. Tento návrh riešenia ukazuje, ako hodiny zapisovať priebežne a pripraviť podklady pre mzdy bez zbytočného dohľadávania.",
     "cta": "Pozrime sa na váš prípad",
     "spec": {
       "status": "Stav",
@@ -385,7 +385,7 @@
     },
     "solution": {
       "heading": "Zápis cez mobil, schválenie vedúcim",
-      "body": "Zamestnanec by po skončení zmeny zapísal hodiny cez mobil a priradil ich k zákazke alebo stavbe. Vedúci by ich priebežne kontroloval. Schválené údaje by slúžili ako podklad pre mzdy."
+      "body": "Zamestnanec by po skončení zmeny zapísal hodiny cez mobil a priradil ich k zákazke alebo pracovisku. Vedúci by ich priebežne kontroloval. Schválené údaje by slúžili ako podklad pre mzdy."
     },
     "workflow": {
       "steps": [
@@ -395,11 +395,11 @@
         },
         {
           "title": "Priradenie",
-          "body": "Každý záznam sa priradí k zákazke, stavbe alebo zmene."
+          "body": "Každý záznam sa priradí k zákazke, pracovisku alebo zmene."
         },
         {
           "title": "Kontrola",
-          "body": "Vedúci záznamy skontroluje a potvrdí."
+          "body": "Vedúci záznamy skontroluje a schváli."
         },
         {
           "title": "Riešenie výnimiek",
@@ -418,12 +418,12 @@
         "Menej ručného skladania údajov na konci mesiaca.",
         "Jasný záznam, kto ktoré hodiny schválil."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Jednoduché pre tím, prehľadné pre vedúcich",
       "items": [
-        "Rýchly zápis z mobilu, ktorý nezdržuje pracovný deň.",
+        "Zápis cez mobil prispôsobený bežnému pracovnému dňu.",
         "Kontrola vedúcim skôr, než sa čokoľvek dostane do miezd.",
         "Exporty pripravené pre mzdy; integrácie zvážime neskôr.",
         "Primerané riadenie prístupu a ochrana údajov."
@@ -431,25 +431,25 @@
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
       "title": "Evidencia odpracovaného času | SpexSol",
-      "description": "Zamestnanci posielajú odpracované hodiny cez SMS alebo chat a vedúci ich potom prepisujú do tabuliek. Tento príklad ukazuje, ako hodiny zapisovať priebežne a pripraviť podklady pre mzdy bez zbytočného dohľadávania."
+      "description": "Zamestnanci posielajú odpracované hodiny cez SMS alebo chat a vedúci ich potom prepisujú do tabuliek. Tento návrh riešenia ukazuje, ako hodiny zapisovať priebežne a pripraviť podklady pre mzdy bez zbytočného dohľadávania."
     }
   },
   "stockflow": {
     "name": "Správa skladových zásob",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Prehľad o zásobách",
-    "tagline": "Vždy vedieť, čo máte na sklade.",
+    "tagline": "Evidujte pohyby zásob v spoločnom prehľade.",
     "title": "Správa skladových zásob",
-    "intro": "Keď sa príjem a výdaj tovaru zapisuje do rôznych súborov, skutočný stav zásob sa zisťuje ťažko. Takto by skladníci mohli evidovať pohyby zásob z mobilu.",
+    "intro": "Keď sa príjem a výdaj tovaru zapisujú do rôznych súborov, skutočný stav zásob sa zisťuje ťažko. Takto by skladníci mohli evidovať pohyby zásob z mobilu.",
     "cta": "Pozrime sa na váš prípad",
     "spec": {
       "status": "Stav",
@@ -490,13 +490,13 @@
       ]
     },
     "value": {
-      "heading": "Aktuálne zásoby bez zdĺhavého porovnávania súborov",
+      "heading": "Čo by sa mohlo zlepšiť pri evidencii zásob",
       "items": [
         "Aktuálny stav zásob bez zosúlaďovania viacerých súborov.",
         "Dohľadateľné korekcie s autorom a časom.",
         "Menej ručného prenášania údajov medzi tabuľkami."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Prakticky a jednoducho",
@@ -509,23 +509,23 @@
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
       "title": "Správa skladových zásob | SpexSol",
-      "description": "Keď sa príjem a výdaj tovaru zapisuje do rôznych súborov, skutočný stav zásob sa zisťuje ťažko. Takto by skladníci mohli evidovať pohyby zásob z mobilu."
+      "description": "Keď sa príjem a výdaj tovaru zapisujú do rôznych súborov, skutočný stav zásob sa zisťuje ťažko. Takto by skladníci mohli evidovať pohyby zásob z mobilu."
     }
   },
   "fixflow": {
     "name": "Správa požiadaviek na údržbu",
-    "eyebrow": "Návrh riešenia od SpexSol",
+    "eyebrow": "Návrh riešenia",
     "category": "Automatizácia procesov · Správa požiadaviek",
-    "tagline": "Každá nahlásená porucha má svojho riešiteľa.",
+    "tagline": "Prideľte každej nahlásenej poruche riešiteľa a sledujte jej stav.",
     "title": "Správa požiadaviek na údržbu",
     "intro": "Pokazená klimatizácia, nefunkčné osvetlenie či problém na prevádzke. Hlásenia prichádzajú telefonicky a e-mailom, no nie vždy je jasné, kto ich rieši. Takto by sa dali spravovať na jednom mieste.",
     "cta": "Pozrime sa na váš prípad",
@@ -574,24 +574,24 @@
         "Prehľadná história porúch a opráv, v ktorej sa dá hľadať.",
         "Menej požiadaviek, na ktoré sa zabudlo."
       ],
-      "disclaimer": "Ide o predpokladané prínosy. Riešenie zatiaľ nebolo overené v prevádzke."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Jednoduché nahlásenie, prehľadné riadenie",
       "items": [
         "Rýchle nahlásenie, fotka podľa potreby.",
-        "V každom momente práve jeden zodpovedný.",
+        "Pri každej požiadavke vždy jeden jasne určený riešiteľ.",
         "Kontrola koordinátorom pred uzavretím požiadavky.",
         "Primerané riadenie prístupu a ochrana údajov."
       ]
     },
     "nextSteps": {
       "heading": "Ako by sme začali",
-      "body": "Zatiaľ ide o návrh, nie o hotový produkt ani riešenie nasadené u zákazníka. Prvým krokom by bolo pripraviť malú skúšobnú verziu na vzorových alebo oprávnene poskytnutých údajoch a overiť, či prináša očakávaný úžitok."
+      "body": "Ide o návrh riešenia, nie o hotový produkt ani dokončený projekt pre zákazníka. Najprv by sme prešli váš súčasný postup a otestovali malý prototyp. Až potom by sme sa dohodli na rozsahu a technológiách."
     },
     "closing": {
       "heading": "Riešite vo firme niečo podobné?",
-      "body": "Nemusíte hneď meniť celý systém. Pozrieme sa na váš súčasný postup, nájdeme najväčšie zdržania a navrhneme rozumný prvý krok.",
+      "body": "Môžeme prejsť váš súčasný postup a navrhnúť praktický prvý krok podľa potrieb vašej firmy.",
       "cta": "Poďme sa porozprávať"
     },
     "meta": {
@@ -601,17 +601,17 @@
   },
   "sales-assistant": {
     "name": "AI asistent pre obchodné dopyty",
-    "eyebrow": "Príklad riešenia / koncept",
+    "eyebrow": "Návrh riešenia",
     "category": "AI asistenti · Automatizácia procesov",
     "tagline": "Z dopytu konkrétny ďalší krok. Bez zdĺhavého prepisovania do CRM.",
     "title": "AI asistent obchodného tímu",
-    "intro": "Nové dopyty prichádzajú e-mailom aj cez formuláre. Obchodníci musia opakovane zisťovať, čo zákazník potrebuje, dohľadávať kontext a prepisovať informácie do CRM. Ukazujeme, ako by sa dal tento proces zjednodušiť; nejde o hotový produkt.",
+    "intro": "Nové dopyty prichádzajú e-mailom aj cez formuláre. Obchodníci musia opakovane zisťovať, čo zákazník potrebuje, dohľadávať kontext a prepisovať informácie do CRM. Ide o návrh riešenia, nie o hotový produkt.",
     "cta": "Porozprávajme sa o vašom procese",
     "spec": {
       "status": "Stav",
       "category": "Kategória",
       "audience": "Pre koho",
-      "audienceValue": "Obchodné tímy, B2B služby, agentúry a poskytovatelia technických služieb"
+      "audienceValue": "Obchodné tímy B2B firiem, agentúry a poskytovatelia technických služieb"
     },
     "challenge": {
       "heading": "Kde dnes vzniká zbytočná práca",
@@ -619,13 +619,13 @@
     },
     "solution": {
       "heading": "Ako by sme to riešili",
-      "body": "Asistent by zhrnul požiadavku, identifikoval chýbajúce informácie a pripravil návrh odpovede. Po kontrole obchodníkom by sa relevantné údaje uložili do CRM."
+      "body": "Asistent by mohol zhrnúť dopyt, označiť chýbajúce informácie a pripraviť návrh odpovede. Po kontrole a schválení obchodníkom by sa údaje mohli uložiť do CRM."
     },
     "workflow": {
       "steps": [
         {
           "title": "Prijatie dopytu",
-          "body": "Nový e-mail alebo formulár sa bezpečne zaznamená."
+          "body": "Zaznamená sa nový dopyt z e-mailu alebo webového formulára."
         },
         {
           "title": "Analýza",
@@ -652,18 +652,18 @@
         "Jednotnejšie informácie v CRM.",
         "Rýchlejšia príprava odpovedí bez straty kontroly."
       ],
-      "disclaimer": "Očakávané prínosy konceptu, nie namerané výsledky."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Na čom by riešenie stálo",
       "items": [
-        "Žiadne automatické cenové alebo zmluvné záväzky.",
-        "Odoslanie externej komunikácie podlieha schváleniu.",
+        "AI samostatne neurčuje ceny ani neprijíma zmluvné záväzky.",
+        "Správy mimo firmy musí pred odoslaním schváliť človek.",
         "Prístup k údajom a CRM podľa oprávnení."
       ]
     },
     "nextSteps": {
-      "heading": "Ako by sme koncept overili",
+      "heading": "Ako by sme návrh overili",
       "body": "Overili by sme kvalitu zhrnutí, správnosť zápisu do CRM a čas potrebný na kontrolu na testovacích alebo schválených vzorových dopytoch. Zatiaľ nejde o realizované riešenie ani referenciu."
     },
     "closing": {
@@ -678,11 +678,11 @@
   },
   "support-assistant": {
     "name": "AI asistent zákazníckej podpory",
-    "eyebrow": "Príklad riešenia / koncept",
+    "eyebrow": "Návrh riešenia",
     "category": "AI asistenti · Automatizácia procesov",
     "tagline": "Odpovede z vašich podkladov, nie vymyslené sľuby.",
     "title": "AI zákaznícka podpora",
-    "intro": "Podpora opakovane rieši podobné otázky, no odpovede sú roztrúsené v návodoch, e-mailoch a interných dokumentoch. Ukazujeme, ako by sa dal tento proces zjednodušiť; nejde o hotový produkt.",
+    "intro": "Podpora opakovane rieši podobné otázky, no odpovede sú roztrúsené v návodoch, e-mailoch a interných dokumentoch. Ide o návrh riešenia, nie o hotový produkt.",
     "cta": "Porozprávajme sa o vašom procese",
     "spec": {
       "status": "Stav",
@@ -729,7 +729,7 @@
         "Konzistentnejšie informácie pre zákazníkov.",
         "Jednoduchšie odovzdanie zložitých prípadov."
       ],
-      "disclaimer": "Očakávané prínosy konceptu, nie namerané výsledky."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Na čom by riešenie stálo",
@@ -740,7 +740,7 @@
       ]
     },
     "nextSteps": {
-      "heading": "Ako by sme koncept overili",
+      "heading": "Ako by sme návrh overili",
       "body": "Na vzorových otázkach by sme vyhodnotili správnosť odpovedí, citácie zdrojov a prípady, ktoré majú prejsť na človeka. Zatiaľ nejde o realizované riešenie ani referenciu."
     },
     "closing": {
@@ -755,11 +755,11 @@
   },
   "knowledge-assistant": {
     "name": "AI asistent pre interné znalosti",
-    "eyebrow": "Príklad riešenia / koncept",
+    "eyebrow": "Návrh riešenia",
     "category": "AI asistenti · Automatizácia procesov",
     "tagline": "Firemné postupy a dokumenty bez zdĺhavého hľadania.",
     "title": "Interný znalostný asistent",
-    "intro": "Zamestnanci hľadajú odpovede v rôznych priečinkoch, wiki stránkach a starých dokumentoch. Často sa musia pýtať kolegov na tie isté veci. Ukazujeme, ako by sa dal tento proces zjednodušiť; nejde o hotový produkt.",
+    "intro": "Zamestnanci hľadajú odpovede v rôznych priečinkoch, wiki stránkach a starých dokumentoch. Často sa musia pýtať kolegov na tie isté veci. Ide o návrh riešenia, nie o hotový produkt.",
     "cta": "Porozprávajme sa o vašom procese",
     "spec": {
       "status": "Stav",
@@ -806,7 +806,7 @@
         "Jednoduchšie zaškolenie nových kolegov.",
         "Lepšia využiteľnosť existujúcej dokumentácie."
       ],
-      "disclaimer": "Očakávané prínosy konceptu, nie namerané výsledky."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Na čom by riešenie stálo",
@@ -817,7 +817,7 @@
       ]
     },
     "nextSteps": {
-      "heading": "Ako by sme koncept overili",
+      "heading": "Ako by sme návrh overili",
       "body": "Začali by sme obmedzenou sadou dokumentov a merali správnosť odpovedí, dodržiavanie oprávnení a kvalitu citácií. Zatiaľ nejde o realizované riešenie ani referenciu."
     },
     "closing": {
@@ -832,11 +832,11 @@
   },
   "workflow-coordinator": {
     "name": "AI koordinátor firemných úloh",
-    "eyebrow": "Príklad riešenia / koncept",
+    "eyebrow": "Návrh riešenia",
     "category": "AI asistenti · Automatizácia procesov",
     "tagline": "Menej zabudnutých úloh. Jasnejší ďalší krok.",
     "title": "AI koordinátor procesov",
-    "intro": "Úlohy sa presúvajú medzi e-mailom, chatom a internými systémami. Chýbajúce podklady alebo nejasná zodpovednosť sa často odhalia až po termíne. Ukazujeme, ako by sa dal tento proces zjednodušiť; nejde o hotový produkt.",
+    "intro": "Úlohy sa presúvajú medzi e-mailom, chatom a internými systémami. Chýbajúce podklady alebo nejasná zodpovednosť sa často odhalia až po termíne. Ide o návrh riešenia, nie o hotový produkt.",
     "cta": "Porozprávajme sa o vašom procese",
     "spec": {
       "status": "Stav",
@@ -868,7 +868,7 @@
         },
         {
           "title": "Schválenie",
-          "body": "Človek potvrdí zásahy s obchodným alebo prevádzkovým dopadom."
+          "body": "Človek schváli zásahy s obchodným alebo prevádzkovým dopadom."
         },
         {
           "title": "Vykonanie",
@@ -883,7 +883,7 @@
         "Menej manuálneho sledovania stavu úloh.",
         "Lepší prehľad o zodpovednosti a ďalších krokoch."
       ],
-      "disclaimer": "Očakávané prínosy konceptu, nie namerané výsledky."
+      "disclaimer": "Ide o možné prínosy, nie o namerané výsledky nasadenia u zákazníka."
     },
     "principles": {
       "heading": "Na čom by riešenie stálo",
@@ -894,7 +894,7 @@
       ]
     },
     "nextSteps": {
-      "heading": "Ako by sme koncept overili",
+      "heading": "Ako by sme návrh overili",
       "body": "Na testovacích procesoch by sme overili správnosť upozornení, užitočnosť návrhov a bezpečné vykonávanie akcií. Zatiaľ nejde o realizované riešenie ani referenciu."
     },
     "closing": {
@@ -910,12 +910,12 @@
   "calculator": {
     "title": "Koľko času by ste mohli ušetriť?",
     "disclaimer": "Len orientačný výpočet, nie výsledok z reálnej zákazky.",
-    "assumptions": "Výpočet nezahŕňa náklady na vývoj, prevádzku ani čas potrebný na kontrolu a riešenie výnimiek. Ušetrený čas automaticky neznamená rovnakú finančnú úsporu.",
+    "assumptions": "Odhad úspory času nezohľadňuje kontrolu človekom ani riešenie výnimiek. Odhad hodnoty ušetreného času nezahŕňa náklady na vývoj a prevádzku. Ušetrený čas automaticky neznamená finančnú úsporu.",
     "inputs": {
       "volume": "Koľko položiek spracujete mesačne?",
       "minutesPerItem": "Koľko minút trvá spracovanie jednej položky?",
       "hourlyCost": "Koľko stojí hodina práce (€)?",
-      "reduction": "Akú časť ručnej práce by bolo možné odstrániť (%)?"
+      "reduction": "Odhad skrátenia času ručného spracovania (%)"
     },
     "outputs": {
       "hours": "Odhad ušetrených hodín mesačne",
@@ -979,7 +979,7 @@
         },
         {
           "label": "poznámky",
-          "value": "— nízka istota",
+          "value": "— treba skontrolovať",
           "ok": false
         }
       ]
@@ -1014,7 +1014,7 @@
     "quoteflow": {
       "inputTag": "katalóg",
       "outputTag": "pdf · v2",
-      "outputStatus": "odoslané",
+      "outputStatus": "čaká na schválenie",
       "fields": [
         {
           "label": "zákazník",
@@ -1083,7 +1083,7 @@
           "value": "24"
         },
         {
-          "label": "z → do",
+          "label": "odkiaľ → kam",
           "value": "A-03 → B-11"
         },
         {
@@ -1151,10 +1151,10 @@
     "support-assistant": {
       "inputTag": "otázka",
       "outputTag": "odpoveď so zdrojom",
-      "outputStatus": "odoslané",
+      "outputStatus": "čaká na schválenie",
       "fields": [
         {
-          "label": "zámer",
+          "label": "téma",
           "value": "podmienky vrátenia"
         },
         {
@@ -1166,12 +1166,12 @@
           "value": "vysoká"
         },
         {
-          "label": "tón",
-          "value": "zákaznícky"
+          "label": "príjemca",
+          "value": "zákazník"
         },
         {
-          "label": "eskalovať",
-          "value": "— nie, automatický návrh",
+          "label": "odovzdanie",
+          "value": "— netreba, len návrh",
           "ok": false
         }
       ]
@@ -1197,8 +1197,8 @@
           "value": "povolený"
         },
         {
-          "label": "medzera",
-          "value": "— diéty nenájdené",
+          "label": "chýba",
+          "value": "— stravné sa nenašlo",
           "ok": false
         }
       ]
@@ -1238,11 +1238,11 @@
     }
   },
   "live": {
-    "title": "Vyvinuté a v prevádzke",
-    "intro": "Interné projekty, ktoré už sami používame v každodennej prevádzke."
+    "title": "V prevádzke",
+    "intro": "Interné projekty, ktoré sami používame a jasne označujeme ako interné."
   },
   "workflow": {
     "title": "Automatizácia procesov",
-    "intro": "Návrhy na zjednodušenie bežnej administratívy: od dokumentov k prehľadným údajom."
+    "intro": "Návrhy riešení pre bežnú administratívu: prevod dokumentov na štruktúrované údaje."
   }
 }
