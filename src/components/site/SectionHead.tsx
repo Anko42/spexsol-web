@@ -15,7 +15,7 @@ export function SectionHead({ id, title, description }: SectionHeadProps) {
         {title}
       </h2>
       {description && (
-        <p className="mt-3 text-[16px] leading-7 text-fg-muted sm:text-[17px]">{description}</p>
+        <p className="mt-3 text-[17px] leading-7 text-fg-muted">{description}</p>
       )}
     </div>
   )
