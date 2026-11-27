@@ -28,7 +28,7 @@ export function ContactSection({
             </div>
           )}
           <div className="shell">
-            <div className="core p-6">
+            <div className="core p-4 min-[375px]:p-6">
               <h3 className="text-[14px] font-medium text-fg-muted">{t('studio.title')}</h3>
               <div className="mt-4">
                 <CeoCard />
@@ -41,7 +41,7 @@ export function ContactSection({
         </div>
       </div>
       <div className="shell lg:col-span-7">
-        <div className="core p-6 sm:p-8">
+        <div className="core p-4 min-[375px]:p-6 sm:p-8">
           <ContactForm defaultTopic={defaultTopic} />
         </div>
       </div>
