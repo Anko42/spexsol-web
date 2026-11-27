@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import * as cs from '../data/case-studies.ts'
 
 const read = (p: string) => readFileSync(new URL(p, import.meta.url), 'utf8')
 const json = (p: string) => JSON.parse(read(p))
@@ -18,11 +19,13 @@ test('AC-002 theme toggle strings exist in en and sk', () => {
   for (const s of ["'Dark'", "'Light'", 'Switch to']) assert.ok(!src.includes(s), s)
 })
 
-test('AC-003 sk hero subtitle is number-neutral and binds s', () => {
-  const s: string = json('./locales/sk/home.json').hero.subtitle
-  assert.ok(!s.startsWith('Nahradíme ich'))
-  assert.match(s, /(?<!\p{L})s \p{L}/u)
-  assert.doesNotMatch(s, /(?<!\p{L})s /u)
+test('AC-503 sk hero binds single-letter prepositions (replaces AC-003)', () => {
+  const { title, subtitle } = json('./locales/sk/home.json').hero
+  for (const v of [title, subtitle]) {
+    assert.equal(typeof v, 'string')
+    assert.doesNotMatch(v, /(?<!\p{L})[kosuvz] /iu, v)
+  }
+  assert.ok(!subtitle.startsWith('Nahradíme ich'))
 })
 
 test('AC-004 contact form has no topic select', () => {
@@ -52,7 +55,7 @@ test('AC-301 home copy has the same keys in en and sk and the new strings', () =
   const fs = flat(sk)
   assert.deepEqual(Object.keys(fs).sort(), Object.keys(fe).sort())
   const paths = [
-    'hero.subtitle', 'hero.widget.grow', 'hero.widget.growMeta', 'tags.build', 'tags.grow', 'strip.label',
+    'hero.subtitle', 'tags.build', 'tags.grow', 'strip.label',
     ...[0, 1, 2, 3, 4].flatMap((i) => [`strip.items.${i}.title`, `strip.items.${i}.note`]),
     'services.grow.title', 'services.grow.description',
     ...[0, 1, 2, 3].map((i) => `services.grow.deliverables.${i}`),
@@ -66,7 +69,6 @@ test('AC-301 home copy has the same keys in en and sk and the new strings', () =
     assert.equal(l.strip?.items?.length, 5)
     assert.equal(l.figures?.grow?.items?.length, 4)
   }
-  assert.ok(en.hero.subtitle.includes('AI answers'))
   assert.notEqual(sk.hero.subtitle, en.hero.subtitle)
 })
 
@@ -178,4 +180,61 @@ test('AC-404 landing, header and footer use one type scale', () => {
       .map((m) => `${f.split('/src/')[1]}: ${m[1]}px`),
   )
   assert.deepEqual(bad, [])
+})
+
+const heroSrc = () => read('../components/site/Hero.tsx')
+const heroKeys = ['cta', 'note', 'subtitle', 'title']
+
+test('AC-501 hero copy is four static strings in en and sk', () => {
+  const en = json('./locales/en/home.json')
+  const sk = json('./locales/sk/home.json')
+  assert.deepEqual(Object.keys(flat(sk)).sort(), Object.keys(flat(en)).sort())
+  const src = heroSrc()
+  for (const l of [en, sk]) {
+    assert.deepEqual(Object.keys(l.hero).sort(), heroKeys)
+    for (const k of heroKeys) assert.ok(typeof l.hero[k] === 'string' && l.hero[k].trim(), k)
+    assert.ok(l.hero.title.length <= 36, l.hero.title)
+    assert.ok(Math.max(...l.hero.title.split(/\s+/).map((w: string) => w.length)) <= 13, l.hero.title)
+    assert.doesNotMatch(l.hero.subtitle, /make sure|ahead of|o krok vpredu|postaráme/i)
+  }
+  for (const k of heroKeys) assert.ok(src.includes(`hero.${k}`), `Hero.tsx uses hero.${k}`)
+  for (const f of walk(srcDir, ['.tsx']))
+    for (const m of readFileSync(f, 'utf8').matchAll(/'(?:home:)?hero\.([\w.]+)'/g))
+      assert.ok(heroKeys.includes(m[1]), `${f}: hero.${m[1]}`)
+  for (const k of ['title', 'subtitle']) assert.notEqual(sk.hero[k], en.hero[k])
+})
+
+test('AC-502 hero proof comes from the work list', () => {
+  const proof = (cs as { heroProof?: cs.CaseStudy[] }).heroProof ?? []
+  assert.ok(proof.length >= 2 && proof.length <= 4, `length ${proof.length}`)
+  for (const p of proof) assert.ok(cs.caseStudies.includes(p), p.slug)
+  assert.equal(new Set(proof.map((p) => p.slug)).size, proof.length)
+  assert.equal(proof[0]?.status, 'production')
+  for (const l of ['en', 'sk']) {
+    const c = json(`./locales/${l}/caseStudies.json`)
+    for (const p of proof) {
+      for (const k of ['name', 'tagline']) assert.ok(c[p.slug]?.[k]?.trim(), `${l} ${p.slug}.${k}`)
+      assert.ok(c.status?.[p.status]?.trim(), `${l} status.${p.status}`)
+    }
+  }
+  for (const r of ['$slug.tsx', 'index.tsx'])
+    assert.ok(existsSync(new URL(`../routes/$lang/case-studies/${r}`, import.meta.url)), r)
+  const src = heroSrc()
+  assert.ok(src.includes('heroProof'))
+  assert.ok(src.includes('to="/$lang/case-studies/$slug"'))
+  for (const c of cs.caseStudies)
+    for (const q of [`'${c.slug}'`, `"${c.slug}"`]) assert.ok(!src.includes(q), q)
+})
+
+test('AC-504 no rolling word, widget or green hero block', () => {
+  assert.ok(!existsSync(new URL('../components/site/ProjectWidget.tsx', import.meta.url)))
+  for (const f of walk(srcDir, ['.tsx', '.json'])) {
+    const s = readFileSync(f, 'utf8')
+    for (const x of ['ProjectWidget', 'pauseAnimation', 'titleBefore', '"replaces"'])
+      assert.ok(!s.includes(x), `${f}: ${x}`)
+  }
+  const src = heroSrc()
+  for (const x of ['setInterval', 'rotateX', 'useState', 'bg-grow', 'on-brand', 'aria-pressed'])
+    assert.ok(!src.includes(x), `Hero.tsx: ${x}`)
+  assert.ok(!read('../routes/$lang/index.tsx').includes('rounded-b-shell'))
 })

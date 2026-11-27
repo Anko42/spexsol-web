@@ -1,33 +1,9 @@
 {
   "hero": {
-    "titleBefore": "Stále sa pri riadení firmy spoliehate na",
-    "words": [
-      "Excel",
-      "papiere",
-      "e‑maily",
-      "kopírovanie"
-    ],
-    "titleAfter": "?",
-    "titleFull": "Stále sa pri riadení firmy spoliehate na Excel a papiere?",
-    "subtitle": "Aplikáciu vyvinieme a potom sa postaráme, aby ste ju vedeli merať, aby ju ľudia našli na Googli aj v odpovediach AI a aby ste v porovnaní s konkurenciou boli o krok vpredu.",
+    "title": "Softvér vyvíjame aj rozvíjame.",
+    "subtitle": "Webové a mobilné aplikácie, automatizácia a funkcie AI. Po spustení nastavíme analytiku, venujeme sa SEO a vyhľadávaniu cez AI a sledujeme konkurenciu.",
     "cta": "Opíšte svoj projekt",
-    "ctaSecondary": "Pozrite si, čo vyvíjame",
-    "note": "Odpoveď do 1 pracovného dňa",
-    "widget": {
-      "title": "Ukážkový projekt",
-      "discovery": "Analýza",
-      "design": "Dizajn",
-      "build": "Vývoj",
-      "launch": "Spustenie",
-      "grow": "Rast",
-      "growMeta": "analytika · SEO",
-      "done": "Hotovo",
-      "progress": "Týždeň 3 zo 6",
-      "store": "App Store",
-      "replaces": "Nahrádza",
-      "reply": "Odpoveď do 1 pracovného dňa"
-    },
-    "pauseAnimation": "Pozastaviť animáciu nadpisu"
+    "note": "Odpoveď do 1 pracovného dňa"
   },
   "tags": {
     "build": "Vývoj",
