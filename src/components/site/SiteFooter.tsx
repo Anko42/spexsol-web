@@ -26,7 +26,7 @@ export function SiteFooter() {
             to="/$lang"
             params={{ lang }}
             aria-label="SpexSol — home"
-            className="inline-flex items-center gap-3 font-display text-[28px] leading-none tracking-[-0.02em] text-fg"
+            className="inline-flex items-center gap-3 font-mono font-medium text-[24px] leading-none tracking-[-0.02em] text-fg"
           >
             <Logo className="h-[0.8em] w-auto" />
             {t('brand')}

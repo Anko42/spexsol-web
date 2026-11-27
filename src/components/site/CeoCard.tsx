@@ -15,7 +15,7 @@ export function CeoCard() {
         className="size-24 shrink-0 rounded-card border border-line bg-card object-cover object-top sm:size-28"
       />
       <figcaption className="flex min-w-0 flex-col gap-1">
-        <span className="text-[20px] font-semibold leading-tight tracking-[-0.02em] text-fg">
+        <span className="text-[18px] font-semibold leading-tight tracking-[-0.02em] text-fg">
           {t('ceo.name')}
         </span>
         <span className="label">{t('ceo.role')}</span>

@@ -66,7 +66,7 @@
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
   "contact": {
-    "title": "Start a <i>conversation</i>",
+    "title": "Start a conversation",
     "subtitle": "Tell us what you're building. No obligation, we reply within one business day.",
     "fullName": "Full name",
     "fullNamePlaceholder": "Jana Kováčová",
@@ -174,7 +174,7 @@
         "Follow-up call"
       ]
     },
-    "heading": "What we <i>do</i>",
+    "heading": "What we do",
     "lead": "Pick an area to see what you get.",
     "deliverablesLabel": "What you get"
   },
@@ -247,7 +247,7 @@
     }
   },
   "offer": {
-    "heading": "Ways to <i>work</i> with us",
+    "heading": "Ways to work with us",
     "lead": "We don't bill by the hour. Scope and price are agreed up front, based on what you need.",
     "monthly": {
       "tag": "Ongoing",

@@ -71,6 +71,12 @@ test('AC-301 home copy has the same keys in en and sk and the new strings', () =
 })
 
 const css = read('../styles/app.css')
+const walk = (d: URL, ext: string[]): string[] =>
+  readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory()
+      ? walk(new URL(`${e.name}/`, d), ext)
+      : ext.some((x) => e.name.endsWith(x)) ? [new URL(e.name, d).pathname] : [],
+  )
 const block = (sel: RegExp) => css.match(new RegExp(sel.source + String.raw`\s*\{([^}]*)\}`, 'm'))?.[1] ?? ''
 const themes = { light: block(/^:root/), dark: block(/^\.dark/) }
 const tokens = ['brand', 'brand-fg', 'brand-muted', 'grow', 'grow-fg', 'grow-soft', 'grow-text']
@@ -81,11 +87,7 @@ test('AC-302 new colours are tokens in light and dark', () => {
   for (const [mode, scope] of Object.entries(themes))
     for (const n of tokens) assert.ok(hex(scope, n), `${mode} --${n}`)
   for (const n of tokens) assert.ok(css.includes(`--color-${n}: var(--${n})`), `--color-${n}`)
-  const walk = (d: URL): string[] =>
-    readdirSync(d, { withFileTypes: true }).flatMap((e) =>
-      e.isDirectory() ? walk(new URL(`${e.name}/`, d)) : e.name.endsWith('.tsx') ? [new URL(e.name, d).pathname] : [],
-    )
-  for (const f of walk(new URL('../components/site/', import.meta.url)))
+  for (const f of walk(new URL('../components/site/', import.meta.url), ['.tsx']))
     assert.doesNotMatch(readFileSync(f, 'utf8'), /#[0-9a-fA-F]{6}\b/, f)
 })
 
@@ -116,15 +118,64 @@ test('AC-303 text on green and amber passes AA', () => {
     }
 })
 
-test('AC-304 no new fonts or packages', () => {
+test('AC-402 only Geist and Geist Mono are loaded, no new packages (supersedes AC-304)', () => {
   const root = read('../routes/__root.tsx')
   const href =
-    'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap'
+    'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap'
   assert.ok(root.includes(href))
+  assert.ok(!root.includes('Newsreader'))
   assert.equal(root.split('fonts.googleapis.com/css2').length - 1, 1)
   assert.ok(!css.includes('@font-face'))
   assert.ok(!css.includes('url(http'))
   const pkg = json('../../package.json')
   assert.equal(Object.keys(pkg.dependencies).length, 23)
   assert.equal(Object.keys(pkg.devDependencies).length, 9)
+})
+
+const srcDir = new URL('../', import.meta.url)
+
+test('AC-401 no serif or italic in site UI', () => {
+  for (const f of walk(srcDir, ['.tsx', '.css', '.json'])) {
+    const s = readFileSync(f, 'utf8')
+    assert.ok(!s.includes('Newsreader'), `${f} Newsreader`)
+    assert.ok(!s.includes('font-display'), `${f} font-display`)
+    assert.doesNotMatch(s, /<\/?i[\s>]/, `${f} <i>`)
+  }
+  assert.doesNotMatch(css, /(?<!sans-)serif/)
+  for (const f of walk(srcDir, ['.tsx', '.css']))
+    assert.doesNotMatch(readFileSync(f, 'utf8'), /(?<![\w-])italic\b/, `${f} italic`)
+})
+
+test('AC-403 home copy has no italic markers and the same keys', () => {
+  const en = json('./locales/en/home.json')
+  const sk = json('./locales/sk/home.json')
+  const fe = flat(en)
+  const fs = flat(sk)
+  assert.deepEqual(Object.keys(fs).sort(), Object.keys(fe).sort())
+  for (const f of [fe, fs])
+    for (const [k, v] of Object.entries(f))
+      if (typeof v === 'string') assert.doesNotMatch(v, /<\/?i>/, k)
+  assert.equal(en.services.heading, 'What we do')
+  assert.equal(en.offer.heading, 'Ways to work with us')
+  assert.equal(en.contact.title, 'Start a conversation')
+  assert.equal(sk.services.heading, 'Čo robíme')
+  assert.equal(sk.offer.heading, 'Ako môžeme spolupracovať')
+  assert.equal(sk.contact.title, 'Ozvite sa')
+})
+
+test('AC-404 landing, header and footer use one type scale', () => {
+  const scale = new Set([11, 12, 13, 14, 15, 17, 18, 24])
+  const site = new URL('../components/site/', import.meta.url)
+  const files = [
+    ...readdirSync(site)
+      .filter((n) => n.endsWith('.tsx') && n !== 'Splash.tsx')
+      .map((n) => new URL(n, site).pathname),
+    new URL('../routes/$lang/index.tsx', import.meta.url).pathname,
+  ]
+  const bad = files.flatMap((f) =>
+    [...readFileSync(f, 'utf8').matchAll(/text-\[(\d+(?:\.\d+)?)px\]/g)]
+      .filter((m) => !scale.has(Number(m[1])))
+      .map((m) => `${f.split('/src/')[1]}: ${m[1]}px`),
+  )
+  assert.deepEqual(bad, [])
 })

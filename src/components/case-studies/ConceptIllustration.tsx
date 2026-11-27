@@ -44,7 +44,7 @@ export function ConceptIllustration({ slug, caption }: { slug: string; caption: 
                 className="flex items-center gap-3 border-b border-line-soft py-1.5 last:border-b-0"
               >
                 <span className="w-[5.5rem] shrink-0 text-fg-muted">{row.label}</span>
-                <span className={cn('truncate', row.ok === false ? 'text-fg-muted italic' : 'text-fg')}>
+                <span className={cn('truncate', row.ok === false ? 'text-fg-muted' : 'text-fg')}>
                   {row.value}
                 </span>
                 <span
