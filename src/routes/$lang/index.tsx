@@ -99,7 +99,7 @@ function Home() {
       <section
         id="contact"
         aria-labelledby="contact-title"
-        className="mb-8 mt-8 scroll-mt-24 rounded-shell bg-brand px-4 py-10 sm:px-8 lg:mt-12 lg:p-12"
+        className="-mx-4 mb-8 mt-8 scroll-mt-24 rounded-shell bg-brand px-3 py-10 min-[375px]:mx-0 min-[375px]:px-4 sm:px-8 lg:mt-12 lg:p-12"
       >
         <ContactSection />
       </section>
