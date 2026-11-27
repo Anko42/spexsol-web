@@ -14,7 +14,7 @@
     "items": [
       {
         "title": "Aplikácie a web",
-        "note": "MVP za pár týždňov"
+        "note": "dohodnutý rozsah"
       },
       {
         "title": "Automatizácia",
@@ -29,7 +29,7 @@
         "note": "SEO a vyhľadávanie cez AI"
       },
       {
-        "title": "Náskok",
+        "title": "Porovnanie",
         "note": "prehľad konkurencie"
       }
     ]
@@ -37,7 +37,7 @@
   "ceo": {
     "name": "Andrej Skalický",
     "role": "Zakladateľ",
-    "tagline": "Vyvíjam spoľahlivé systémy a nástroje pre produktové tímy.",
+    "tagline": "Vyvíjam softvér pre firmy.",
     "email": "skalicky@spexsol.sk",
     "linkedin": "https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/"
   },
@@ -74,7 +74,7 @@
       "nameRequired": "Zadajte svoje meno",
       "emailInvalid": "Zadajte platnú e-mailovú adresu",
       "phoneInvalid": "Zadajte platné telefónne číslo",
-      "messageTooShort": "Napíšte správu s aspoň 10 znakmi",
+      "messageTooShort": "Napíšte aspoň 10 znakov",
       "messageRequired": "Napíšte krátku správu"
     },
     "submit": "Odoslať správu",
@@ -85,19 +85,19 @@
   },
   "products": {
     "title": "Naša práca",
-    "description": "Aplikácie a weby, ktoré sme vytvorili. Pozrite si naše projekty.",
+    "description": "Aplikácie a weby, ktoré sme vytvorili.",
     "cta": "Pozrieť produkty"
   },
   "services": {
     "mvp": {
-      "title": "MVP za pár týždňov",
-      "description": "Prvá verzia, za ktorú reálny zákazník zaplatí. Web a iOS, 4 až 8 týždňov, rozsah dohodnutý vopred.",
+      "title": "Prvá verzia (MVP)",
+      "description": "Prvá verzia vašej aplikácie pre web a iOS. Rozsah a termín dohodneme pred začiatkom vývoja.",
       "deliverables": [
         "Písomný plán na prvý mesiac",
         "Prvá verzia na webe alebo iOS",
         "TestFlight a App Store",
         "Analytika od prvého dňa",
-        "Odovzdanie bez viazanosti"
+        "Odovzdanie kódu a dokumentácie"
       ]
     },
     "product": {
@@ -112,7 +112,7 @@
     },
     "automation": {
       "title": "Automatizácie a skripty",
-      "description": "Menej ručnej práce v tabuľkách. Interné nástroje, automatizácia procesov a integrácie prispôsobené tomu, ako pracujete.",
+      "description": "Automatizujeme opakovanú prácu v tabuľkách a prepájame nástroje, ktoré používate. Vyvíjame aj interné nástroje podľa vašich procesov.",
       "deliverables": [
         "Analýza procesov",
         "Skripty a integrácie",
@@ -122,21 +122,21 @@
     },
     "ai": {
       "title": "Integrácie AI",
-      "description": "Praktické funkcie s jazykovými modelmi: AI agenti, vyhľadávanie vo vašich dokumentoch (RAG) a štruktúrované výstupy.",
+      "description": "Funkcie jazykových modelov na konkrétne úlohy: vyhľadávanie vo vašich dokumentoch, príprava štruktúrovaných údajov a vykonávanie dohodnutých krokov.",
       "deliverables": [
         "Posúdenie využitia",
-        "RAG / agenti",
+        "Vyhľadávanie v dokumentoch a AI agenti",
         "Štruktúrované výstupy",
         "Sledovanie nákladov a kvality"
       ]
     },
     "grow": {
       "title": "Analytika, SEO a vyhľadávanie cez AI",
-      "description": "Nastavíme analytiku, upravíme stránky tak, aby ich vedeli čítať Google aj AI asistenti, a pravidelne prejdeme, čo robí konkurencia.",
+      "description": "Nastavíme analytiku, upravíme stránky tak, aby ich vedeli čítať Google aj AI asistenti, a prejdeme, čo robí konkurencia.",
       "deliverables": [
         "Nastavenie analytiky",
         "Technické SEO",
-        "Pripravenosť na vyhľadávanie cez AI",
+        "Prístup AI asistentov k obsahu",
         "Prehľad konkurencie"
       ]
     },
@@ -162,7 +162,7 @@
   },
   "work": {
     "title": "Produkty a prípadové štúdie",
-    "subtitle": "Vyvíjame a prevádzkujeme vlastné aplikácie. V prípadových štúdiách ukazujeme návrhy riešení a jeden interný systém v prevádzke. Pri každom uvádzame jeho stav; nejde o projekty dodané klientom.",
+    "subtitle": "Prípadové štúdie zahŕňajú návrhy riešení a jeden interný systém v prevádzke. Pri každom uvádzame stav. Nejde o projekty dodané klientom.",
     "all": "Všetky prípadové štúdie"
   },
   "studio": {
@@ -217,7 +217,7 @@
         },
         {
           "label": "Konkurencia",
-          "status": "prejdená"
+          "status": "preskúmaná"
         }
       ]
     }
@@ -261,15 +261,15 @@
       },
       {
         "q": "Čo ak ochoriete alebo prestanete pracovať?",
-        "a": "Vo vašom repozitári je kód, dokumentácia aj zdôvodnenie rozhodnutí. Zadanie je spísané a zmeny pokrývajú testy, takže ďalší skúsený vývojár môže nadviazať na hotovú prácu."
+        "a": "Vo vašom repozitári je kód, dokumentácia, spísané zadanie aj zdôvodnenie rozhodnutí. Zmeny pokrývajú testy, takže ďalší vývojár má podklady na prevzatie projektu."
       },
       {
         "q": "Ako využívate AI pri vývoji?",
-        "a": "Rutinný kód píšu AI agenti pod mojím dohľadom. Architektúru, bezpečnosť a každú zmenu pred nasadením kontrolujem ja. Preto stíha jeden človek to, na čo bol kedysi potrebný tím."
+        "a": "Rutinný kód píšu AI agenti pod mojím dohľadom. Architektúru a bezpečnosť riešim ja a každú zmenu pred nasadením kontrolujem."
       },
       {
         "q": "Čo keď spoluprácu ukončím?",
-        "a": "Softvér beží ďalej, lebo je váš. Platíte už len hosting a prípadné AI služby priamo ich poskytovateľom. Keď budete chcieť niečo pridať, ozvite sa."
+        "a": "Softvér aj prístup k účtom vám zostávajú. Prevádzku a údržbu si potom zabezpečujete sami a služby ako hosting či AI platíte priamo poskytovateľom. Keď budete chcieť niečo pridať, ozvite sa."
       },
       {
         "q": "Ako prebieha prvý kontakt?",
@@ -277,7 +277,7 @@
       },
       {
         "q": "Ako dlho to trvá?",
-        "a": "Audit týždeň až dva. MVP 4 až 8 týždňov. Väčšie projekty podľa písomného plánu, ktorý dostanete pred začiatkom."
+        "a": "Závisí to od rozsahu. Audit zvyčajne trvá týždeň až dva, prvá verzia štyri až osem týždňov. Písomný plán s termínmi dostanete pred začiatkom."
       },
       {
         "q": "Koľko to stojí?",
