@@ -10,7 +10,7 @@
     "button": "Start a project"
   },
   "sections": {
-    "about": "About",
+    "about": "About the project",
     "screenshots": "Screenshots"
   },
   "links": {
@@ -27,7 +27,7 @@
   "spec": {
     "category": "Category",
     "platform": "Platform",
-    "get": "Get it"
+    "get": "Open or download"
   },
   "collab": {
     "title": "Companies <name>Andrej</name> has worked with",
@@ -45,6 +45,10 @@
   },
   "meta": {
     "title": "Products & partnerships — SpexSol",
-    "description": "Apps and websites SpexSol built, and companies we have worked with."
+    "description": "Apps and websites built by SpexSol, and companies Andrej Skalický has worked with."
+  },
+  "alt": {
+    "icon": "{{name}} app icon",
+    "screenshot": "{{name}} screenshot {{n}}"
   }
 }

@@ -27,10 +27,10 @@
   "spec": {
     "category": "Kategória",
     "platform": "Platforma",
-    "get": "Stiahnuť"
+    "get": "Otvoriť alebo stiahnuť"
   },
   "collab": {
-    "title": "Firmy, s ktorými pracoval <name>Andrej</name>",
+    "title": "Firmy, s ktorými spolupracoval <name>Andrej</name>",
     "subtitle": "V rámci SpexSolu aj predtým na voľnej nohe.",
     "ongoing": "Prebieha",
     "group": {
@@ -46,5 +46,9 @@
   "meta": {
     "title": "Produkty a spolupráce — SpexSol",
     "description": "Aplikácie a weby, ktoré vytvoril SpexSol, a firmy, s ktorými spolupracoval Andrej Skalický."
+  },
+  "alt": {
+    "icon": "Ikona aplikácie {{name}}",
+    "screenshot": "{{name}}, snímka obrazovky {{n}}"
   }
 }

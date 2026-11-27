@@ -25,62 +25,65 @@ export const Route = createRootRoute({
       await i18n.changeLanguage(lang)
     }
   },
-  head: () => ({
-    meta: [
-      { charSet: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'theme-color', content: '#f5f3ee', media: '(prefers-color-scheme: light)' },
-      { name: 'theme-color', content: '#12110e', media: '(prefers-color-scheme: dark)' },
-      { title: 'SpexSol' },
-    ],
-    links: [
-      { rel: 'stylesheet', href: appCss },
-      { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-      {
-        rel: 'preconnect',
-        href: 'https://fonts.gstatic.com',
-        crossOrigin: 'anonymous',
-      },
-      {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap',
-      },
-      { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-      { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
-      { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
-      { rel: 'manifest', href: '/site.webmanifest' },
-    ],
-    scripts: [
-      {
-        type: 'application/ld+json',
-        children: JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Organization',
-          name: 'SpexSol s. r. o.',
-          alternateName: 'SpexSol',
-          url: SITE_URL,
-          logo: `${SITE_URL}/icon-512.png`,
-          email: 'skalicky@spexsol.sk',
-          description:
-            'Small Slovak software studio. Web and mobile products, automation, AI integrations and code audits.',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: 'Bojničky 2',
-            postalCode: '920 55',
-            addressLocality: 'Bojničky',
-            addressCountry: 'SK',
-          },
-          vatID: 'SK2122528089',
-          taxID: '2122528089',
-          founder: {
-            '@type': 'Person',
-            name: 'Andrej Skalický',
-            sameAs: ['https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/'],
-          },
-        }),
-      },
-    ],
-  }),
+  head: ({ params }) => {
+    const seg = (params as { lang?: string }).lang
+    const lang = isSupportedLanguage(seg) ? seg : DEFAULT_LANGUAGE
+    return {
+      meta: [
+        { charSet: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'theme-color', content: '#f5f3ee', media: '(prefers-color-scheme: light)' },
+        { name: 'theme-color', content: '#12110e', media: '(prefers-color-scheme: dark)' },
+        { title: 'SpexSol' },
+      ],
+      links: [
+        { rel: 'stylesheet', href: appCss },
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        {
+          rel: 'preconnect',
+          href: 'https://fonts.gstatic.com',
+          crossOrigin: 'anonymous',
+        },
+        {
+          rel: 'stylesheet',
+          href: 'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap',
+        },
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
+      ],
+      scripts: [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'SpexSol s. r. o.',
+            alternateName: 'SpexSol',
+            url: SITE_URL,
+            logo: `${SITE_URL}/icon-512.png`,
+            email: 'skalicky@spexsol.sk',
+            description: i18n.t('common:meta.organization', { lng: lang }),
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: 'Bojničky 2',
+              postalCode: '920 55',
+              addressLocality: 'Bojničky',
+              addressCountry: 'SK',
+            },
+            vatID: 'SK2122528089',
+            taxID: '2122528089',
+            founder: {
+              '@type': 'Person',
+              name: 'Andrej Skalický',
+              sameAs: ['https://www.linkedin.com/in/andrej-skalick%C3%BD-09208413a/'],
+            },
+          }),
+        },
+      ],
+    }
+  },
   errorComponent: DefaultCatchBoundary,
   notFoundComponent: () => <NotFound />,
   shellComponent: RootDocument,

@@ -85,8 +85,8 @@ export const collaborations: Collaboration[] = [
     name: 'Kontentino',
     url: 'https://www.kontentino.com',
     role: {
-      en: 'Frontend of a social media planning SaaS',
-      sk: 'Frontend SaaS nástroja na plánovanie sociálnych sietí',
+      en: 'User interface for a social media content planning tool',
+      sk: 'Používateľské rozhranie nástroja na plánovanie obsahu pre sociálne siete',
     },
     from: 2024,
     to: 2024,
@@ -98,8 +98,8 @@ export const collaborations: Collaboration[] = [
     name: 'Garwan k.s.',
     url: 'https://www.garwan.com',
     role: {
-      en: 'Crypto hub, live blog and sports site with streaming',
-      sk: 'Krypto hub, live blog a športový web so streamingom',
+      en: 'Cryptocurrency portal, live blog and sports website with video streaming',
+      sk: 'Portál o kryptomenách, živý blog a športový web s videoprenosmi',
     },
     from: 2021,
     to: 2023,
@@ -111,8 +111,8 @@ export const collaborations: Collaboration[] = [
     name: 'M7 s.r.o.',
     url: 'https://www.m7.sk',
     role: {
-      en: 'CRM and e-commerce platforms',
-      sk: 'CRM a e-commerce platformy',
+      en: 'Customer management systems and online stores',
+      sk: 'Systémy na správu zákazníkov a internetové obchody',
     },
     from: 2020,
     to: 2021,
