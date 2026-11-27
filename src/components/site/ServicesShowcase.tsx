@@ -122,7 +122,7 @@ export function ServicesShowcase() {
                   {s.kind && (
                     <span
                       className={cn(
-                        "mr-1 inline-block rounded-md px-1.5 py-0.5 align-middle font-mono text-[11px] font-medium uppercase tracking-wider",
+                        "tag mr-1 align-middle border-transparent",
                         s.kind === "grow" ? "bg-grow-soft text-grow-text" : "bg-accent/15 text-accent",
                       )}
                     >

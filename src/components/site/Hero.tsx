@@ -7,8 +7,6 @@ import { heroProof } from '~/data/case-studies'
 import { useLang } from '~/hooks/useLang'
 import { staggerContainer, staggerItem } from '~/lib/motion-presets'
 
-const MONO = 'font-mono text-[11px] font-medium uppercase tracking-wider text-fg-muted'
-
 export function Hero() {
   const { t } = useTranslation(['home', 'caseStudies', 'common'])
   const lang = useLang()
@@ -60,7 +58,7 @@ export function Hero() {
       </div>
 
       <motion.div variants={staggerItem} className="lg:col-span-5">
-        <p id="hero-proof" className={MONO}>
+        <p id="hero-proof" className="label">
           {t('common:nav.caseStudies')}
         </p>
         <ul aria-labelledby="hero-proof" className="mt-3 border-b border-line">
@@ -74,7 +72,7 @@ export function Hero() {
                   className="group grid grid-cols-[1fr_auto] items-center gap-4 border-t border-line py-4"
                 >
                   <span className="min-w-0">
-                    <span className={`${MONO} flex items-center gap-2`}>
+                    <span className="tag gap-2">
                       {live && <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />}
                       {t(`caseStudies:status.${c.status}`)}
                     </span>

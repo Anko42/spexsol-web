@@ -4,9 +4,6 @@ import type { CaseStudy } from '~/data/case-studies'
 import { useLang } from '~/hooks/useLang'
 import { ConceptMark } from './ConceptIllustration'
 
-const tagClass =
-  'inline-flex h-6 items-center rounded-[3px] border border-line px-2 font-mono text-[11px] uppercase tracking-[0.06em] text-fg-muted'
-
 /** Case study as a hairline list row, same rhythm as ProductCard. Status chip always visible. */
 export function CaseStudyCard({ caseStudy }: { caseStudy: CaseStudy }) {
   const lang = useLang()
@@ -30,10 +27,10 @@ export function CaseStudyCard({ caseStudy }: { caseStudy: CaseStudy }) {
           {t(`${k}.name`)}
         </h3>
         <p className="mt-1 md:line-clamp-2 text-[14px] leading-6 text-fg-muted">{t(`${k}.tagline`)}</p>
-        <span className={`${tagClass} mt-2 sm:hidden`}>{t(`status.${caseStudy.status}`)}</span>
+        <span className="tag mt-2 sm:hidden">{t(`status.${caseStudy.status}`)}</span>
       </div>
       <div className="hidden flex-wrap gap-2 sm:flex">
-        <span className={tagClass}>{t(`status.${caseStudy.status}`)}</span>
+        <span className="tag">{t(`status.${caseStudy.status}`)}</span>
       </div>
       <span
         aria-hidden="true"
