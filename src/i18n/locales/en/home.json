@@ -1,33 +1,9 @@
 {
   "hero": {
-    "titleBefore": "Still running your business on",
-    "words": [
-      "spreadsheets",
-      "paper forms",
-      "email threads",
-      "copy‑paste"
-    ],
-    "titleAfter": "?",
-    "titleFull": "Still running your business on spreadsheets and paper forms?",
-    "subtitle": "We build the app, then make sure it's measured, found on Google and in AI answers, and ahead of your competitors.",
+    "title": "We build software and help it grow.",
+    "subtitle": "Web and mobile apps, automation and AI features. After launch we set up analytics, work on SEO and AI search, and keep an eye on your competitors.",
     "cta": "Describe your project",
-    "ctaSecondary": "See what we build",
-    "note": "Reply within 1 business day",
-    "widget": {
-      "title": "Example project",
-      "discovery": "Discovery",
-      "design": "Design",
-      "build": "Build",
-      "launch": "Launch",
-      "grow": "Grow",
-      "growMeta": "analytics · SEO",
-      "done": "Done",
-      "progress": "Week 3 of 6",
-      "store": "App Store",
-      "replaces": "Replaces",
-      "reply": "Reply within 1 business day"
-    },
-    "pauseAnimation": "Pause headline animation"
+    "note": "Reply within 1 business day"
   },
   "tags": {
     "build": "Build",

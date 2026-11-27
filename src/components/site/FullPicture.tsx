@@ -19,10 +19,9 @@ export function FullPicture() {
   const items = t('strip.items', { returnObjects: true }) as Item[]
 
   return (
-    // mt clears the hero widget that overlaps the green block
     <ul
       aria-label={t('strip.label')}
-      className="mt-24 grid overflow-hidden rounded-card ring-1 ring-line md:grid-cols-5"
+      className="grid overflow-hidden rounded-card ring-1 ring-line md:grid-cols-5"
     >
       {items.map((item, i) => (
         <li key={item.title} className={cn('px-5 py-4', TILES[i][0])}>
