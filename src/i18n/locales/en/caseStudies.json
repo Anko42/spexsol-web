@@ -30,9 +30,9 @@
     "name": "JARVIS: AI Operations Assistant",
     "eyebrow": "In production / internal project",
     "category": "AI assistants · Workflow automation · Invoicing",
-    "tagline": "A Slack assistant that sorts our email, issues invoices and books sports courts. In daily use at SpexSol since August 2026.",
+    "tagline": "A Slack assistant that sorts our email and issues invoices. In daily use at SpexSol since August 2026.",
     "title": "An assistant we built for our own work",
-    "intro": "JARVIS is a Slack bot built on Claude. It sorts our email, prepares and issues invoices, and books sports courts. It has been in production at SpexSol since August 2026. We built it for our own operations, and to learn what AI automation really needs before we propose it to clients.",
+    "intro": "JARVIS is a Slack bot built on Claude. It sorts our email and prepares and issues invoices. It has been in production at SpexSol since August 2026. We built it for our own operations, and to learn what AI automation really needs before we propose it to clients.",
     "cta": "Talk about a similar assistant",
     "illustrationCaption": "System diagram",
     "sections": {
@@ -47,16 +47,15 @@
       "status": "Status",
       "category": "Category",
       "audience": "Who it's for",
-      "audienceValue": "SpexSol's internal operations. A similar setup could suit small teams with a lot of routine admin.",
-      "live": "Website"
+      "audienceValue": "SpexSol's internal operations. A similar setup could suit small teams with a lot of routine admin."
     },
     "challenge": {
       "heading": "Routine tasks that kept interrupting us",
-      "body": "Checking email for messages that need a reply. Writing invoices and the emails that go with them. Catching court bookings that open at odd hours. Each task is small, but they come up every day, always at an inconvenient moment."
+      "body": "Checking email for messages that need a reply. Writing invoices and the emails that go with them. Each task is small, but they come up every day, always at an inconvenient moment."
     },
     "solution": {
       "heading": "A Slack assistant that asks before it acts",
-      "body": "JARVIS works through Slack. Claude chooses which tool to use; our code decides what is allowed. Anything that spends money or sends a message outside the company waits for explicit confirmation. Connections to our other services run through n8n on our own server, so passwords and access keys never reach the model. Court booking follows fixed steps in a browser; the model steps in only to fix a step that breaks."
+      "body": "We run JARVIS in Slack because that is where we already work all day. It can work just as well in Microsoft Teams, email, a web chat or whatever channel your team uses. Claude chooses which tool to use; our code decides what is allowed. Anything that spends money or sends a message outside the company waits for explicit confirmation. Connections to our other services run through n8n on our own server, so passwords and access keys never reach the model."
     },
     "workflow": {
       "steps": [
@@ -74,11 +73,11 @@
         },
         {
           "title": "Confirm",
-          "body": "Bookings and outgoing email wait for a button press or a spoken \"yes\"."
+          "body": "Payments and outgoing email wait for a button press or a spoken \"yes\"."
         },
         {
           "title": "Do",
-          "body": "Search email, draft a message, create an EN 16931 invoice PDF, check or book a court."
+          "body": "Search email, draft a message, create an EN 16931 invoice PDF."
         },
         {
           "title": "Record",
@@ -87,14 +86,21 @@
       ]
     },
     "value": {
-      "heading": "What it handles today",
+      "heading": "What it handles today, and what it could do next",
       "items": [
         "A daily email digest: which messages from the last 24 hours actually need a reply.",
         "Invoices issued from a Slack message, with the PDF and a draft covering email prepared.",
-        "Court availability at three venues, stored for quick lookup and bookable through the assistant. A public page shows it read-only.",
-        "An admin screen that shows exactly what the system sends to the model."
+        "An admin screen that shows exactly what the system sends to the model.",
+        "Small personal errands too, such as booking sports courts. Free slots are public at <site>badminton.spexsol.sk</site>."
       ],
-      "disclaimer": "Internal use by one team. The list above describes what the system does, not measured savings for clients."
+      "planned": [
+        "Payment follow-up: track unpaid invoices, match bank payments and draft reminders.",
+        "Calendar: schedule meetings, prepare a short brief before each one and send follow-up notes after.",
+        "Leads: sort new enquiries, draft a first reply and keep the CRM up to date.",
+        "Reports and documents: a weekly summary of work and finances, answers from internal documents, receipts forwarded to the accountant."
+      ],
+      "plannedTag": "On request",
+      "disclaimer": "Internal use by one team. Items marked \"On request\" can be added on the same base when you need them. The list describes what the system does or could do, not measured savings for clients. Have a different automation in mind? <contact>We are happy to talk about that too.</contact>"
     },
     "principles": {
       "heading": "Four rules we held to",
@@ -106,8 +112,8 @@
       ]
     },
     "nextSteps": {
-      "heading": "Two lessons from running it",
-      "body": "The second venue exposed assumptions we had not noticed with the first, so the booking modules now read each venue's settings from its web page instead of fixed values. We also had to measure AI usage per request before we could control it. We bring these lessons to client projects from day one."
+      "heading": "A lesson from running it",
+      "body": "We had to measure AI usage per request before we could control it. Now every call is logged with its cost, and we bring that habit to client projects from day one."
     },
     "closing": {
       "heading": "Want something similar for your team?",
@@ -116,7 +122,7 @@
     },
     "meta": {
       "title": "JARVIS: AI assistant in production | SpexSol",
-      "description": "Slack assistant built on Claude that sorts email, issues invoices and books sports courts. In production at SpexSol since August 2026."
+      "description": "Slack assistant built on Claude that sorts email and issues invoices. In production at SpexSol since August 2026."
     }
   },
   "fieldflow": {

@@ -1,5 +1,5 @@
 import { Link, createFileRoute, notFound } from '@tanstack/react-router'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { ConceptIllustration } from '~/components/case-studies/ConceptIllustration'
 import { WorkflowSteps } from '~/components/case-studies/WorkflowSteps'
 import { ContactLegalCTA } from '~/components/legal/ContactLegalCTA'
@@ -32,6 +32,7 @@ function CaseStudyDetail() {
   const k = caseStudy.slug
   const steps = t(`${k}.workflow.steps`, { returnObjects: true }) as { title: string; body: string }[]
   const valueItems = t(`${k}.value.items`, { returnObjects: true }) as string[]
+  const planned = t(`${k}.value.planned`, { returnObjects: true, defaultValue: [] }) as string[]
   const principles = t(`${k}.principles.items`, { returnObjects: true }) as string[]
   const status = t(`status.${caseStudy.status}`)
 
@@ -53,13 +54,6 @@ function CaseStudyDetail() {
             </Spec>
             <Spec term={t(`${k}.spec.category`)}>{t(`${k}.category`)}</Spec>
             <Spec term={t(`${k}.spec.audience`)}>{t(`${k}.spec.audienceValue`)}</Spec>
-            {caseStudy.link && (
-              <Spec term={t(`${k}.spec.live`)}>
-                <a href={caseStudy.link} target="_blank" rel="noopener" className="link-underline font-medium">
-                  {new URL(caseStudy.link).host}
-                </a>
-              </Spec>
-            )}
           </dl>
         </div>
       </PageHeader>
@@ -82,9 +76,30 @@ function CaseStudyDetail() {
       </section>
 
       <Section id="value" label={t([`${k}.sections.value`, 'sections.value'])} heading={t(`${k}.value.heading`)}>
-        <Bullets items={valueItems} />
+        <Bullets
+          items={[
+            ...valueItems.map((_, i) => (
+              <Trans
+                t={t}
+                i18nKey={`${k}.value.items.${i}`}
+                components={{
+                  site: <a href={caseStudy.link} target="_blank" rel="noopener" className="link-underline font-medium" />,
+                }}
+              />
+            )),
+            ...planned.map((item) => (
+              <span>
+                {item} <span className="tag ml-1 whitespace-nowrap text-fg-muted">{t(`${k}.value.plannedTag`)}</span>
+              </span>
+            )),
+          ]}
+        />
         <p className="mt-6 max-w-[68ch] border-l-2 border-line pl-4 text-[14px] leading-6 text-fg-muted">
-          {t(`${k}.value.disclaimer`)}
+          <Trans
+            t={t}
+            i18nKey={`${k}.value.disclaimer`}
+            components={{ contact: <Link to="/$lang/contact" params={{ lang }} className="link-underline font-medium text-fg" /> }}
+          />
         </p>
       </Section>
 
@@ -160,11 +175,11 @@ function Prose({ children }: { children: string }) {
   return <p className="max-w-[68ch] text-[17px] leading-8 text-fg-muted">{children}</p>
 }
 
-function Bullets({ items }: { items: string[] }) {
+function Bullets({ items }: { items: React.ReactNode[] }) {
   return (
     <ul className="max-w-[68ch] divide-y divide-line border-y border-line">
-      {items.map((item) => (
-        <li key={item} className="flex gap-4 py-3 text-[16px] leading-7 text-fg">
+      {items.map((item, i) => (
+        <li key={i} className="flex gap-4 py-3 text-[16px] leading-7 text-fg">
           <span aria-hidden="true" className="mt-3 size-1.5 shrink-0 rounded-full bg-accent" />
           {item}
         </li>

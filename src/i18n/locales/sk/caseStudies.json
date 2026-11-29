@@ -30,9 +30,9 @@
     "name": "JARVIS: AI asistent pre chod firmy",
     "eyebrow": "V\u00a0prevádzke / interný projekt",
     "category": "AI asistenti · Automatizácia procesov · Fakturácia",
-    "tagline": "Asistent v\u00a0Slacku, ktorý triedi našu poštu, vystavuje faktúry a rezervuje športové kurty. V\u00a0SpexSole ho denne používame od augusta 2026.",
+    "tagline": "Asistent v\u00a0Slacku, ktorý triedi našu poštu a vystavuje faktúry. V\u00a0SpexSole ho denne používame od augusta 2026.",
     "title": "Asistent, ktorého sme si postavili pre vlastnú prácu",
-    "intro": "JARVIS je bot v\u00a0Slacku postavený na modeli Claude. Triedi nám poštu, pripravuje a vystavuje faktúry a rezervuje športové kurty. V\u00a0SpexSole je v\u00a0prevádzke od augusta 2026. Postavili sme ho pre vlastnú prevádzku a tiež preto, aby sme zistili, čo AI automatizácia v\u00a0praxi vyžaduje, skôr než ju navrhneme klientom.",
+    "intro": "JARVIS je bot v\u00a0Slacku postavený na modeli Claude. Triedi nám poštu, pripravuje a vystavuje faktúry. V\u00a0SpexSole je v\u00a0prevádzke od augusta 2026. Postavili sme ho pre vlastnú prevádzku a tiež preto, aby sme zistili, čo AI automatizácia v\u00a0praxi vyžaduje, skôr než ju navrhneme klientom.",
     "cta": "Preberme podobného asistenta",
     "illustrationCaption": "Schéma systému",
     "sections": {
@@ -47,16 +47,15 @@
       "status": "Stav",
       "category": "Kategória",
       "audience": "Pre koho",
-      "audienceValue": "Interná prevádzka SpexSolu. Podobné riešenie môže vyhovovať malým tímom s\u00a0veľkým objemom rutinnej administratívy.",
-      "live": "Web"
+      "audienceValue": "Interná prevádzka SpexSolu. Podobné riešenie môže vyhovovať malým tímom s\u00a0veľkým objemom rutinnej administratívy."
     },
     "challenge": {
       "heading": "Rutina, ktorá nás neustále vyrušovala",
-      "body": "Kontrola pošty a zisťovanie, či na niečo treba odpovedať. Písanie faktúr a sprievodných e-mailov. Sledovanie rezervácií kurtov, ktoré sa otvárajú v\u00a0nevhodných hodinách. Sú to malé úlohy, no vracajú sa denne a vždy v\u00a0nevhodnej chvíli."
+      "body": "Kontrola pošty a zisťovanie, či na niečo treba odpovedať. Písanie faktúr a sprievodných e-mailov. Sú to malé úlohy, no vracajú sa denne a vždy v\u00a0nevhodnej chvíli."
     },
     "solution": {
       "heading": "Asistent v\u00a0Slacku, ktorý sa pred akciou opýta",
-      "body": "JARVIS funguje v\u00a0Slacku. Claude vyberá, ktorý nástroj použiť, a náš kód určuje, čo je dovolené. Čokoľvek, čo stojí peniaze alebo odosiela správu mimo firmy, čaká na výslovné potvrdenie. Prepojenia na ostatné služby bežia cez n8n na našom serveri, takže prístupové údaje sa k\u00a0modelu nikdy nedostanú. Rezervácie kurtov sa robia v\u00a0prehliadači podľa pevných krokov; model zasiahne, až keď sa niektorý krok pokazí."
+      "body": "JARVIS používame v\u00a0Slacku, lebo v\u00a0ňom aj tak pracujeme celý deň. Rovnako dobre môže fungovať v\u00a0Microsoft Teams, e-maile, webovom chate alebo inom kanáli, ktorý používa váš tím. Claude vyberá, ktorý nástroj použiť, a náš kód určuje, čo je dovolené. Čokoľvek, čo stojí peniaze alebo odosiela správu mimo firmy, čaká na výslovné potvrdenie. Prepojenia na ostatné služby bežia cez n8n na našom serveri, takže prístupové údaje sa k\u00a0modelu nikdy nedostanú."
     },
     "workflow": {
       "steps": [
@@ -74,11 +73,11 @@
         },
         {
           "title": "Potvrdenie",
-          "body": "Rezervácie a odchádzajúce e-maily čakajú na stlačenie tlačidla alebo vyslovené „áno“."
+          "body": "Platby a odchádzajúce e-maily čakajú na stlačenie tlačidla alebo vyslovené „áno“."
         },
         {
           "title": "Vykonanie",
-          "body": "Vyhľadá poštu, pripraví e-mail, vytvorí faktúru v\u00a0PDF podľa EN 16931, overí alebo rezervuje kurt."
+          "body": "Vyhľadá poštu, pripraví e-mail, vytvorí faktúru v\u00a0PDF podľa EN 16931."
         },
         {
           "title": "Záznam",
@@ -87,14 +86,21 @@
       ]
     },
     "value": {
-      "heading": "Čo zvláda dnes",
+      "heading": "Čo zvláda dnes a čo môže robiť ďalej",
       "items": [
         "Denný prehľad pošty: ktoré správy z\u00a0posledných 24 hodín naozaj čakajú na odpoveď.",
         "Faktúra vystavená zo správy v\u00a0Slacku, s\u00a0pripraveným PDF a návrhom sprievodného e-mailu.",
-        "Dostupnosť kurtov v\u00a0troch areáloch, uložená pre rýchle vyhľadanie, s\u00a0rezerváciou cez asistenta. Verejná stránka ju zobrazuje len na čítanie.",
-        "Administrátorská obrazovka, ktorá ukazuje presne to, čo systém posiela modelu."
+        "Administrátorská obrazovka, ktorá ukazuje presne to, čo systém posiela modelu.",
+        "Aj drobné osobné úlohy, napríklad rezervácia športových kurtov. Voľné termíny sú verejne na <site>badminton.spexsol.sk</site>."
       ],
-      "disclaimer": "Interné nasadenie, jeden tím. Zoznam vyššie opisuje, čo systém robí, nie namerané úspory u\u00a0klientov."
+      "planned": [
+        "Sledovanie platieb: prehľad neuhradených faktúr, párovanie platieb z\u00a0banky a návrhy upomienok.",
+        "Kalendár: plánovanie stretnutí, krátky podklad pred každým z\u00a0nich a zápis s\u00a0ďalšími krokmi po ňom.",
+        "Dopyty: triedenie nových dopytov, návrh prvej odpovede a aktuálne údaje v\u00a0CRM.",
+        "Prehľady a dokumenty: týždenný súhrn práce a financií, odpovede z\u00a0interných dokumentov, bločky preposlané účtovníkovi."
+      ],
+      "plannedTag": "Na vyžiadanie",
+      "disclaimer": "Interné nasadenie, jeden tím. Položky označené „Na vyžiadanie“ doplníme na rovnakom základe, keď ich budete potrebovať. Zoznam opisuje, čo systém robí alebo môže robiť, nie namerané úspory u\u00a0klientov. Máte na mysli inú automatizáciu? <contact>Radi sa porozprávame aj o\u00a0nej.</contact>"
     },
     "principles": {
       "heading": "Štyri pravidlá, ktoré sme dodržali",
@@ -106,8 +112,8 @@
       ]
     },
     "nextSteps": {
-      "heading": "Dve skúsenosti z\u00a0prevádzky",
-      "body": "Druhý areál odhalil predpoklady, ktoré sme pri prvom nepostrehli, preto si rezervačné moduly nastavenia každého areálu čítajú z\u00a0jeho webovej stránky, nie z\u00a0pevných hodnôt. Spotrebu AI sme museli najprv merať pri každej požiadavke, až potom sa dala riadiť. Tieto skúsenosti prinášame do klientskych projektov od prvého dňa."
+      "heading": "Skúsenosť z\u00a0prevádzky",
+      "body": "Spotrebu AI sme museli najprv merať pri každej požiadavke, až potom sa dala riadiť. Dnes sa každé volanie zapisuje aj s\u00a0cenou a tento návyk prinášame do klientskych projektov od prvého dňa."
     },
     "closing": {
       "heading": "Chcete niečo podobné pre svoj tím?",
@@ -116,7 +122,7 @@
     },
     "meta": {
       "title": "JARVIS: AI asistent v\u00a0prevádzke | SpexSol",
-      "description": "Asistent v\u00a0Slacku postavený na modeli Claude, ktorý triedi poštu, vystavuje faktúry a rezervuje športové kurty. V\u00a0SpexSole je v\u00a0prevádzke od augusta 2026."
+      "description": "Asistent v\u00a0Slacku postavený na modeli Claude, ktorý triedi poštu a vystavuje faktúry. V\u00a0SpexSole je v\u00a0prevádzke od augusta 2026."
     }
   },
   "fieldflow": {
