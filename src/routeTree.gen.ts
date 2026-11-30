@@ -16,6 +16,8 @@ import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as LangTermsOfUseRouteImport } from './routes/$lang/terms-of-use'
 import { Route as LangPrivacyPolicyRouteImport } from './routes/$lang/privacy-policy'
 import { Route as LangContactRouteImport } from './routes/$lang/contact'
+import { Route as LangChatbotTermsRouteImport } from './routes/$lang/chatbot-terms'
+import { Route as LangChatbotDpaRouteImport } from './routes/$lang/chatbot-dpa'
 import { Route as LangAutomationAssessmentRouteImport } from './routes/$lang/automation-assessment'
 import { Route as LangProductsIndexRouteImport } from './routes/$lang/products/index'
 import { Route as LangCaseStudiesIndexRouteImport } from './routes/$lang/case-studies/index'
@@ -57,6 +59,16 @@ const LangContactRoute = LangContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => LangRoute,
 } as any)
+const LangChatbotTermsRoute = LangChatbotTermsRouteImport.update({
+  id: '/chatbot-terms',
+  path: '/chatbot-terms',
+  getParentRoute: () => LangRoute,
+} as any)
+const LangChatbotDpaRoute = LangChatbotDpaRouteImport.update({
+  id: '/chatbot-dpa',
+  path: '/chatbot-dpa',
+  getParentRoute: () => LangRoute,
+} as any)
 const LangAutomationAssessmentRoute =
   LangAutomationAssessmentRouteImport.update({
     id: '/automation-assessment',
@@ -88,6 +100,8 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$lang': typeof LangRouteWithChildren
   '/$lang/automation-assessment': typeof LangAutomationAssessmentRoute
+  '/$lang/chatbot-dpa': typeof LangChatbotDpaRoute
+  '/$lang/chatbot-terms': typeof LangChatbotTermsRoute
   '/$lang/contact': typeof LangContactRoute
   '/$lang/privacy-policy': typeof LangPrivacyPolicyRoute
   '/$lang/terms-of-use': typeof LangTermsOfUseRoute
@@ -101,6 +115,8 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$lang/automation-assessment': typeof LangAutomationAssessmentRoute
+  '/$lang/chatbot-dpa': typeof LangChatbotDpaRoute
+  '/$lang/chatbot-terms': typeof LangChatbotTermsRoute
   '/$lang/contact': typeof LangContactRoute
   '/$lang/privacy-policy': typeof LangPrivacyPolicyRoute
   '/$lang/terms-of-use': typeof LangTermsOfUseRoute
@@ -116,6 +132,8 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$lang': typeof LangRouteWithChildren
   '/$lang/automation-assessment': typeof LangAutomationAssessmentRoute
+  '/$lang/chatbot-dpa': typeof LangChatbotDpaRoute
+  '/$lang/chatbot-terms': typeof LangChatbotTermsRoute
   '/$lang/contact': typeof LangContactRoute
   '/$lang/privacy-policy': typeof LangPrivacyPolicyRoute
   '/$lang/terms-of-use': typeof LangTermsOfUseRoute
@@ -132,6 +150,8 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/$lang/automation-assessment'
+    | '/$lang/chatbot-dpa'
+    | '/$lang/chatbot-terms'
     | '/$lang/contact'
     | '/$lang/privacy-policy'
     | '/$lang/terms-of-use'
@@ -145,6 +165,8 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$lang/automation-assessment'
+    | '/$lang/chatbot-dpa'
+    | '/$lang/chatbot-terms'
     | '/$lang/contact'
     | '/$lang/privacy-policy'
     | '/$lang/terms-of-use'
@@ -159,6 +181,8 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/$lang/automation-assessment'
+    | '/$lang/chatbot-dpa'
+    | '/$lang/chatbot-terms'
     | '/$lang/contact'
     | '/$lang/privacy-policy'
     | '/$lang/terms-of-use'
@@ -227,6 +251,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangContactRouteImport
       parentRoute: typeof LangRoute
     }
+    '/$lang/chatbot-terms': {
+      id: '/$lang/chatbot-terms'
+      path: '/chatbot-terms'
+      fullPath: '/$lang/chatbot-terms'
+      preLoaderRoute: typeof LangChatbotTermsRouteImport
+      parentRoute: typeof LangRoute
+    }
+    '/$lang/chatbot-dpa': {
+      id: '/$lang/chatbot-dpa'
+      path: '/chatbot-dpa'
+      fullPath: '/$lang/chatbot-dpa'
+      preLoaderRoute: typeof LangChatbotDpaRouteImport
+      parentRoute: typeof LangRoute
+    }
     '/$lang/automation-assessment': {
       id: '/$lang/automation-assessment'
       path: '/automation-assessment'
@@ -267,6 +305,8 @@ declare module '@tanstack/react-router' {
 
 interface LangRouteChildren {
   LangAutomationAssessmentRoute: typeof LangAutomationAssessmentRoute
+  LangChatbotDpaRoute: typeof LangChatbotDpaRoute
+  LangChatbotTermsRoute: typeof LangChatbotTermsRoute
   LangContactRoute: typeof LangContactRoute
   LangPrivacyPolicyRoute: typeof LangPrivacyPolicyRoute
   LangTermsOfUseRoute: typeof LangTermsOfUseRoute
@@ -279,6 +319,8 @@ interface LangRouteChildren {
 
 const LangRouteChildren: LangRouteChildren = {
   LangAutomationAssessmentRoute: LangAutomationAssessmentRoute,
+  LangChatbotDpaRoute: LangChatbotDpaRoute,
+  LangChatbotTermsRoute: LangChatbotTermsRoute,
   LangContactRoute: LangContactRoute,
   LangPrivacyPolicyRoute: LangPrivacyPolicyRoute,
   LangTermsOfUseRoute: LangTermsOfUseRoute,

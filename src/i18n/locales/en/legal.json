@@ -1,4 +1,28 @@
 {
+  "chatbotTerms": {
+    "title": "SpexSol Chatbot Terms of Service",
+    "lastUpdatedLabel": "Last updated",
+    "lastUpdated": "November 30, 2026",
+    "intro": "These terms govern the SpexSol Chatbot service, which SpexSol s. r. o. provides to companies. Please read them before you start a subscription.",
+    "sections": [],
+    "related": "The data processing agreement is part of these terms:",
+    "meta": {
+      "title": "SpexSol Chatbot Terms of Service — SpexSol",
+      "description": "Terms for companies using SpexSol Chatbot: free trial, payment, pausing, removal and liability."
+    }
+  },
+  "chatbotDpa": {
+    "title": "SpexSol Chatbot Data Processing Agreement",
+    "lastUpdatedLabel": "Last updated",
+    "lastUpdated": "November 30, 2026",
+    "intro": "This agreement sets out how SpexSol processes personal data on behalf of SpexSol Chatbot customers, as required by Article 28 of the General Data Protection Regulation (GDPR). It is part of the SpexSol Chatbot Terms of Service.",
+    "sections": [],
+    "related": "This agreement is part of:",
+    "meta": {
+      "title": "SpexSol Chatbot Data Processing Agreement — SpexSol",
+      "description": "How SpexSol processes personal data as a processor for SpexSol Chatbot customers under Article 28 GDPR."
+    }
+  },
   "privacy": {
     "title": "Privacy Policy",
     "lastUpdatedLabel": "Last updated",
