@@ -7,6 +7,13 @@
 ## Pages
 - `/$lang/privacy-policy`
 - `/$lang/terms-of-use`
+- `/$lang/chatbot-terms` — SpexSol Chatbot terms of service (the URL Stripe Checkout shows as the terms the buyer accepts)
+- `/$lang/chatbot-dpa` — SpexSol Chatbot data processing agreement (part of the chatbot terms)
+
+## Chatbot terms and DPA
+- Content: top-level keys `chatbotTerms` and `chatbotDpa` in both `legal.json`, shape `{ title, lastUpdatedLabel, lastUpdated, intro, sections: [{ heading, paragraphs: string[], items: string[] }], related, meta: { title, description } }`. `items` is always present (may be `[]`); headings carry their number. Add or reorder sections in the array; no code change.
+- Rendered by `src/components/legal/LegalDocument.tsx`. The provider block reuses `terms.sections.contact.*`, so company details live only in the Terms of Use keys.
+- **Lawyer gate:** both documents are templates until a lawyer has reviewed them in both languages. Before go-live, `grep -c "TODO(F7" src/i18n/locales/*/legal.json` must print `0` (hosting provider, off-site backup retention) and `lastUpdated` must be bumped. See `docs/plans/F7.md` Go-live.
 
 ## Format
 Content lives in `src/i18n/locales/{en,sk}/legal.json` (namespace `legal`). Routes in `src/routes/$lang/` stay thin and only map keys onto `LegalSection` / `NumberedList`. No MDX, no CMS — keeps the build trivial and the content reviewable in PRs.

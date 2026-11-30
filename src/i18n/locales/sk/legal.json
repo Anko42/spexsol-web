@@ -163,7 +163,148 @@
     "lastUpdatedLabel": "Posledná aktualizácia",
     "lastUpdated": "30. novembra 2026",
     "intro": "Táto zmluva upravuje, ako SpexSol spracúva osobné údaje v mene zákazníkov služby SpexSol Chatbot podľa článku 28 nariadenia (EÚ) 2016/679 (GDPR). Je súčasťou Obchodných podmienok služby SpexSol Chatbot.",
-    "sections": [],
+    "sections": [
+      {
+        "heading": "1. Zmluvné strany a ich postavenie",
+        "paragraphs": [
+          "Zákazník je prevádzkovateľom osobných údajov spracúvaných v jeho inštancii chatbota. SpexSol s. r. o. je sprostredkovateľom.",
+          "Pri údajoch o účte a fakturácii samotného zákazníka je SpexSol prevádzkovateľom. Toto spracúvanie upravujú naše Zásady ochrany osobných údajov zverejnené na https://spexsol.sk/sk/privacy-policy."
+        ],
+        "items": []
+      },
+      {
+        "heading": "2. Predmet, doba, povaha a účel spracúvania",
+        "paragraphs": [
+          "Predmet: prevádzka služby chatbota pre zákazníka.",
+          "Povaha a účel: odpovedanie návštevníkom webovej stránky zákazníka, uchovávanie konverzácií, získavanie kontaktov záujemcov a zasielanie upozornení zákazníkovi.",
+          "Doba: počas trvania predplatného a ďalej až do odstránenia údajov podľa článku 12."
+        ],
+        "items": []
+      },
+      {
+        "heading": "3. Dotknuté osoby",
+        "paragraphs": [
+          "Spracúvame osobné údaje:"
+        ],
+        "items": [
+          "návštevníkov webovej stránky zákazníka, ktorí používajú chat;",
+          "zamestnancov zákazníka s prístupom do administračného rozhrania."
+        ]
+      },
+      {
+        "heading": "4. Kategórie osobných údajov",
+        "paragraphs": [
+          "Spracúvame:"
+        ],
+        "items": [
+          "text konverzácií;",
+          "meno, e-mail, telefónne číslo a poznámku z formulára pre záujemcov vrátane času udelenia súhlasu;",
+          "prihlasovací e-mail zamestnancov zákazníka;",
+          "technické údaje o požiadavkách, napríklad IP adresu, na ochranu služby pred zneužitím."
+        ]
+      },
+      {
+        "heading": "5. Pokyny zákazníka",
+        "paragraphs": [
+          "Osobné údaje spracúvame len na základe zdokumentovaných pokynov zákazníka. Sú nimi obchodné podmienky, táto zmluva a nastavenia, ktoré zákazník urobí v administračnom rozhraní.",
+          "Výnimkou je spracúvanie, ktoré nám ukladá právo Európskej únie alebo Slovenskej republiky. O takej povinnosti zákazníka vopred informujeme, ak to právo nezakazuje.",
+          "Ak sa domnievame, že pokyn porušuje predpisy o ochrane osobných údajov, bezodkladne to zákazníkovi oznámime."
+        ],
+        "items": []
+      },
+      {
+        "heading": "6. Mlčanlivosť a náš prístup k údajom",
+        "paragraphs": [
+          "Všetky osoby v SpexSol, ktoré majú prístup k údajom, sú viazané mlčanlivosťou.",
+          "Konzola, ktorou službu spravujeme, nezobrazuje text správ návštevníkov ani ich kontaktné údaje. Každý prístup sa zaznamenáva."
+        ],
+        "items": []
+      },
+      {
+        "heading": "7. Bezpečnosť (článok 32 GDPR)",
+        "paragraphs": [
+          "Prijímame primerané technické a organizačné opatrenia, najmä:"
+        ],
+        "items": [
+          "samostatnú databázu pre každého zákazníka;",
+          "servery v Európskej únii;",
+          "šifrovaný prenos údajov;",
+          "nočné zálohy so šifrovanými kópiami uloženými mimo servera;",
+          "prístup našich pracovníkov len s dvojfaktorovým prihlásením;",
+          "auditný záznam prístupov a úkonov."
+        ]
+      },
+      {
+        "heading": "8. Ďalší sprostredkovatelia",
+        "paragraphs": [
+          "Zákazník udeľuje všeobecné povolenie na zapojenie ďalších sprostredkovateľov uvedených nižšie.",
+          "O pridaní alebo výmene ďalšieho sprostredkovateľa informujeme vlastníka inštancie e-mailom najmenej 30 dní vopred. Ak zákazník nesúhlasí, môže predplatné zrušiť pred účinnosťou zmeny.",
+          "Každého ďalšieho sprostredkovateľa zaväzujeme povinnosťami na ochranu osobných údajov rovnocennými s touto zmluvou."
+        ],
+        "items": [
+          "TODO(F7-HOSTING) (EÚ) — servery a zálohy, na ktorých služba beží.",
+          "Anthropic Ireland, Limited (Írsko) — AI model chatu. Dostáva konverzáciu a časti znalostnej databázy použité na odpoveď, spracúva ich na vytvorenie odpovede a nepoužíva ich na trénovanie modelov. Údaje môžu byť spracúvané v Spojených štátoch; prenos je krytý štandardnými zmluvnými doložkami Európskej komisie v dodatku spoločnosti Anthropic o spracúvaní údajov.",
+          "Plus Five Five, Inc. (Resend, Spojené štáty) — doručovanie e-mailov: prihlasovacie odkazy, upozornenia, odkazy na obnovenie zrušeného predplatného a export údajov pred odstránením. Prenos je krytý štandardnými zmluvnými doložkami v dodatku spoločnosti Resend o spracúvaní údajov.",
+          "Stripe Payments Europe, Limited (Írsko) — platby, faktúry a fakturačné údaje zákazníka. Stripe môže údaje prenášať spoločnosti Stripe, LLC v Spojených štátoch podľa svojho dodatku o prenose údajov."
+        ]
+      },
+      {
+        "heading": "9. Prenos mimo EHP",
+        "paragraphs": [
+          "Osobné údaje prenášame mimo Európskeho hospodárskeho priestoru len na základe rozhodnutia Európskej komisie o primeranosti alebo štandardných zmluvných doložiek."
+        ],
+        "items": []
+      },
+      {
+        "heading": "10. Súčinnosť",
+        "paragraphs": [
+          "Administračné rozhranie umožňuje zákazníkovi exportovať a vymazať údaje dotknutej osoby. Takto zákazník vybavuje žiadosti o prístup k údajom alebo o ich vymazanie.",
+          "V primeranom rozsahu zákazníkovi pomôžeme aj s ďalšími žiadosťami dotknutých osôb, s posúdením vplyvu na ochranu údajov a s predchádzajúcou konzultáciou s dozorným orgánom."
+        ],
+        "items": []
+      },
+      {
+        "heading": "11. Oznámenie porušenia ochrany údajov",
+        "paragraphs": [
+          "Porušenie ochrany osobných údajov oznámime zákazníkovi bez zbytočného odkladu, najneskôr do 48 hodín od jeho zistenia.",
+          "Oznámenie obsahuje, pokiaľ sú známe, povahu porušenia, kategórie a približný počet dotknutých osôb a záznamov, pravdepodobné následky, prijaté alebo plánované opatrenia a kontaktnú osobu."
+        ],
+        "items": []
+      },
+      {
+        "heading": "12. Vymazanie a vrátenie údajov",
+        "paragraphs": [
+          "Po skončení služby pošleme vlastníkovi inštancie e-mailom export údajov a potom inštanciu aj jej databázu vymažeme.",
+          "Našu šifrovanú kópiu exportu vymažeme do 30 dní.",
+          "Lokálne zálohy zaniknú do 14 dní a zálohy uložené mimo servera do TODO(F7-BACKUP-RETENTION).",
+          "Na žiadosť zákazníka údaje vymažeme okamžite, ak ich uchovávanie nevyžaduje právny predpis."
+        ],
+        "items": []
+      },
+      {
+        "heading": "13. Audity",
+        "paragraphs": [
+          "Zákazníkovi poskytneme informácie potrebné na preukázanie plnenia tejto zmluvy. Zákazník o ne najprv písomne požiada.",
+          "Ak nepostačujú, môže zákazník alebo ním poverený audítor viazaný mlčanlivosťou vykonať audit na mieste najviac raz ročne, s oznámením 30 dní vopred a na náklady zákazníka."
+        ],
+        "items": []
+      },
+      {
+        "heading": "14. Zodpovednosť a prednosť dokumentov",
+        "paragraphs": [
+          "Na túto zmluvu sa vzťahuje obmedzenie zodpovednosti podľa obchodných podmienok v rozsahu, ktorý právo pripúšťa.",
+          "Ak sa táto zmluva a obchodné podmienky v otázkach ochrany osobných údajov líšia, má prednosť táto zmluva."
+        ],
+        "items": []
+      },
+      {
+        "heading": "15. Kontakt",
+        "paragraphs": [
+          "Otázky k ochrane osobných údajov nám pošlite na kontaktné údaje uvedené nižšie."
+        ],
+        "items": []
+      }
+    ],
     "related": "Táto zmluva je súčasťou:",
     "meta": {
       "title": "Zmluva o spracúvaní osobných údajov pre SpexSol Chatbot — SpexSol",

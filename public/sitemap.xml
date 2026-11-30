@@ -145,6 +145,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/terms-of-use"/>
   </url>
   <url>
+    <loc>https://spexsol.sk/en/chatbot-terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/chatbot-terms"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/chatbot-terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/chatbot-terms"/>
+  </url>
+  <url>
+    <loc>https://spexsol.sk/sk/chatbot-terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/chatbot-terms"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/chatbot-terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/chatbot-terms"/>
+  </url>
+  <url>
+    <loc>https://spexsol.sk/en/chatbot-dpa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/chatbot-dpa"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/chatbot-dpa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/chatbot-dpa"/>
+  </url>
+  <url>
+    <loc>https://spexsol.sk/sk/chatbot-dpa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/chatbot-dpa"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/chatbot-dpa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/chatbot-dpa"/>
+  </url>
+  <url>
     <loc>https://spexsol.sk/en/automation-assessment</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/automation-assessment"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/automation-assessment"/>

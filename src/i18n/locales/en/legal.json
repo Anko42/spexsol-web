@@ -163,7 +163,148 @@
     "lastUpdatedLabel": "Last updated",
     "lastUpdated": "November 30, 2026",
     "intro": "This agreement sets out how SpexSol processes personal data on behalf of SpexSol Chatbot customers, as required by Article 28 of the General Data Protection Regulation (GDPR). It is part of the SpexSol Chatbot Terms of Service.",
-    "sections": [],
+    "sections": [
+      {
+        "heading": "1. Parties and Roles",
+        "paragraphs": [
+          "The customer is the controller of the personal data processed in its chatbot instance. SpexSol s. r. o. is the processor.",
+          "For the customer's own account and billing data, SpexSol is a controller. Our Privacy Policy at https://spexsol.sk/en/privacy-policy covers that processing."
+        ],
+        "items": []
+      },
+      {
+        "heading": "2. Subject, Duration, Nature and Purpose",
+        "paragraphs": [
+          "Subject: running the chatbot service for the customer.",
+          "Nature and purpose: answering visitors of the customer's website, storing conversations, capturing leads and sending notifications to the customer.",
+          "Duration: the term of the subscription and the period until the data is removed under section 12."
+        ],
+        "items": []
+      },
+      {
+        "heading": "3. Data Subjects",
+        "paragraphs": [
+          "We process personal data of:"
+        ],
+        "items": [
+          "visitors of the customer's website who use the chat;",
+          "the customer's staff who have access to the dashboard."
+        ]
+      },
+      {
+        "heading": "4. Categories of Personal Data",
+        "paragraphs": [
+          "We process:"
+        ],
+        "items": [
+          "the text of conversations;",
+          "name, email, phone number and note from the lead form, with the time consent was given;",
+          "the login email of the customer's staff;",
+          "technical request data, such as the IP address, used to protect the service against abuse."
+        ]
+      },
+      {
+        "heading": "5. Instructions",
+        "paragraphs": [
+          "We process the data only on the customer's documented instructions. These are the terms of service, this agreement and the settings the customer makes in the dashboard.",
+          "The only exception is processing required by EU or Slovak law. In that case we inform the customer first, unless the law forbids it.",
+          "If we believe an instruction breaks data protection law, we tell the customer without delay."
+        ],
+        "items": []
+      },
+      {
+        "heading": "6. Confidentiality and Our Access",
+        "paragraphs": [
+          "Everyone at SpexSol who can access the data is bound to confidentiality.",
+          "The console we use to run the service does not show the text of visitor messages or visitor contact details. Every access is logged."
+        ],
+        "items": []
+      },
+      {
+        "heading": "7. Security (Article 32 GDPR)",
+        "paragraphs": [
+          "We take appropriate technical and organisational measures, in particular:"
+        ],
+        "items": [
+          "a separate database for each customer;",
+          "servers in the European Union;",
+          "encrypted transport of data;",
+          "nightly backups, with encrypted copies stored off-site;",
+          "access for our staff only with two-factor sign-in;",
+          "an audit log of access and actions."
+        ]
+      },
+      {
+        "heading": "8. Sub-processors",
+        "paragraphs": [
+          "The customer gives general authorisation to use the sub-processors listed below.",
+          "We email the owner of the instance at least 30 days before we add or replace a sub-processor. If the customer objects, it can cancel the subscription before the change takes effect.",
+          "We bind each sub-processor to data protection obligations equivalent to this agreement."
+        ],
+        "items": [
+          "TODO(F7-HOSTING) (EU) — the servers and backups that run the service.",
+          "Anthropic Ireland, Limited (Ireland) — the AI chat model. Receives the conversation and the knowledge passages used for the answer, processes them to return the answer, and does not use them to train models. Data may be processed in the United States; transfers are covered by the European Commission's Standard Contractual Clauses in Anthropic's data processing addendum.",
+          "Plus Five Five, Inc. (Resend, United States) — email delivery: sign-in links, notifications, links to restore a cancelled subscription and the data export before removal. Transfers are covered by the Standard Contractual Clauses in Resend's data processing addendum.",
+          "Stripe Payments Europe, Limited (Ireland) — payments, invoices and the customer's billing data. Stripe may transfer data to Stripe, LLC in the United States under its data transfers addendum."
+        ]
+      },
+      {
+        "heading": "9. Transfers Outside the EEA",
+        "paragraphs": [
+          "We transfer personal data outside the European Economic Area only on the basis of an adequacy decision of the European Commission or the Standard Contractual Clauses."
+        ],
+        "items": []
+      },
+      {
+        "heading": "10. Assistance",
+        "paragraphs": [
+          "The dashboard lets the customer export and delete the data of a data subject. This is how the customer handles requests for access or erasure.",
+          "Within reason, we also help the customer with other data subject requests, data protection impact assessments and prior consultation with the supervisory authority."
+        ],
+        "items": []
+      },
+      {
+        "heading": "11. Breach Notice",
+        "paragraphs": [
+          "We notify the customer of a personal data breach without undue delay, at the latest 48 hours after we become aware of it.",
+          "As far as known, the notice describes the nature of the breach, the categories and approximate number of people and records concerned, the likely consequences, the measures taken or planned, and a contact person."
+        ],
+        "items": []
+      },
+      {
+        "heading": "12. Deletion and Return",
+        "paragraphs": [
+          "When the service ends, we email an export of the data to the owner of the instance and then delete the instance and its database.",
+          "We delete our encrypted copy of that export within 30 days.",
+          "Local backups expire within 14 days and off-site backups within TODO(F7-BACKUP-RETENTION).",
+          "On the customer's request we delete the data immediately, unless the law requires us to keep it."
+        ],
+        "items": []
+      },
+      {
+        "heading": "13. Audits",
+        "paragraphs": [
+          "We give the customer the information needed to show compliance with this agreement. The customer first asks for it in writing.",
+          "If that is not enough, the customer or an auditor bound to confidentiality may carry out an on-site audit at most once a year, with 30 days' notice and at the customer's cost."
+        ],
+        "items": []
+      },
+      {
+        "heading": "14. Liability and Order of Documents",
+        "paragraphs": [
+          "The liability cap in the terms of service also applies to this agreement, to the extent the law allows.",
+          "If this agreement and the terms of service differ on data protection, this agreement prevails."
+        ],
+        "items": []
+      },
+      {
+        "heading": "15. Contact",
+        "paragraphs": [
+          "For questions about data protection, contact us using the details below."
+        ],
+        "items": []
+      }
+    ],
     "related": "This agreement is part of:",
     "meta": {
       "title": "SpexSol Chatbot Data Processing Agreement — SpexSol",
