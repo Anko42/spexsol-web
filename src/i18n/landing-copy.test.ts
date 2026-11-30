@@ -618,3 +618,43 @@ test('AC-817 page copy is complete in both languages', () => {
   for (const s of ['to="/$lang/chatbot-terms"', 'to="/$lang/chatbot-dpa"', 'to="/$lang/contact"', 'role="status"', 'checkoutUrl('])
     assert.ok(src.includes(s), s)
 })
+
+test('AC-817 chatbot Trans tags are not HTML void elements', () => {
+  // react-i18next renders a void tag name (<link>, <br>…) as an empty element and drops its text
+  const VOID = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']
+  for (const l of ['en', 'sk'])
+    for (const [k, v] of strings(loc(l, 'products').chatbot ?? {}))
+      for (const [, tag] of v.matchAll(/<\/?([a-z][\w-]*)\b/gi))
+        assert.ok(!VOID.includes(tag.toLowerCase()), `${l} chatbot.${k}: <${tag}>`)
+  assert.ok(chatbotRoute().includes('contact: <Link'), 'contact component')
+})
+
+test('AC-817 document formats are named', () => {
+  for (const l of ['en', 'sk']) {
+    const c = loc(l, 'products').chatbot
+    for (const s of [c?.features?.items?.[0]?.body, c?.faq?.items?.[0]?.a])
+      assert.match(sp(s ?? ''), /Word \(\.docx\)/, `${l} ${s}`)
+  }
+})
+
+test('AC-813 banner is focused on load and success claims no purchase', () => {
+  const src = chatbotRoute()
+  for (const s of ['tabIndex={-1}', '.focus()', 'bg-grow-soft', 'text-grow-text']) assert.ok(src.includes(s), s)
+  assert.match(sp(loc('en', 'products').chatbot?.banner?.success ?? ''), /^If you completed checkout/)
+  assert.match(sp(loc('sk', 'products').chatbot?.banner?.success ?? ''), /^Ak ste /)
+})
+
+test('AC-815 comeback field has a pattern and a localized placeholder', () => {
+  const src = chatbotRoute()
+  for (const s of ['pattern={EMAIL_PATTERN}', "placeholder={t('chatbot.comeback.placeholder')}"]) assert.ok(src.includes(s), s)
+  assert.equal(loc('en', 'products').chatbot?.comeback?.placeholder, 'name@company.com')
+  assert.equal(loc('sk', 'products').chatbot?.comeback?.placeholder, 'meno@firma.sk')
+})
+
+test('AC-816 home row marks the chatbot as available', () => {
+  const [en, sk] = ['en', 'sk'].map((l) => loc(l, 'home').work ?? {})
+  assert.equal(en.available, 'Available')
+  assert.equal(sk.available, 'Dostupné')
+  for (const w of [en, sk]) assert.doesNotMatch(sp(w.subtitle ?? ''), /These are not projects|Nejde o projekty/)
+  assert.ok(read('../routes/$lang/index.tsx').includes("status={t('work.available')}"), 'home passes the status')
+})

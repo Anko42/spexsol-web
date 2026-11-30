@@ -21,3 +21,6 @@ export const parseCheckout = (v: unknown): CheckoutState | undefined =>
   STATES.find((s) => s === v)
 
 export const parsePeriod = (v: unknown): Period => (v === 'year' ? 'year' : 'month')
+
+// RED stub, real pattern in the next commit
+export const EMAIL_PATTERN = ''

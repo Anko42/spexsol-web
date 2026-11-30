@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { PACKAGES, RETURN_URL, checkoutUrl, parseCheckout, parsePeriod } from './chatbot.ts'
+import { EMAIL_PATTERN, PACKAGES, RETURN_URL, checkoutUrl, parseCheckout, parsePeriod } from './chatbot.ts'
 
 const products = (l: string) =>
   JSON.parse(readFileSync(new URL(`../i18n/locales/${l}/products.json`, import.meta.url), 'utf8'))
@@ -9,7 +9,7 @@ const products = (l: string) =>
 test('AC-811 six buy links per language', () => {
   for (const plan of ['start', 'business', 'pro'] as const)
     for (const period of ['month', 'year'] as const)
-      for (const lang of ['en', 'sk'])
+      for (const lang of ['en', 'sk'] as const)
         assert.equal(
           checkoutUrl(plan, period, lang),
           `https://chatbot.spexsol.sk/checkout?plan=${plan}&period=${period}&lang=${lang}`,
@@ -44,4 +44,11 @@ test('AC-813 three checkout states have copy', () => {
 test('AC-814 unknown checkout values give no state', () => {
   for (const v of [undefined, '', 'error', 'Success', '<b>', ['success', 'cancelled'], 1])
     assert.equal(parseCheckout(v), undefined, JSON.stringify(v))
+})
+
+test('AC-815 email pattern matches the checkout service rule', () => {
+  // browsers compile the pattern attribute anchored and with the v flag
+  const re = new RegExp(`^(?:${EMAIL_PATTERN})$`, 'v')
+  for (const ok of ['a@b.co', 'first.last+tag@sub.company.sk', 'A_B%C-D@x-y.com']) assert.match(ok, re)
+  for (const bad of ['a@b', 'a@b.c', 'a b@c.com', '@b.com', 'a@b.c0m', 'a@@b.com']) assert.doesNotMatch(bad, re)
 })
