@@ -90,6 +90,7 @@
       "badgeOn": "“Powered by Spexsol” in the chat window",
       "badgeOff": "No Spexsol badge in the chat window",
       "buy": "Start free trial",
+      "soon": "Coming soon",
       "terms": "14 days free, card required, cancel any time. For companies only. Prices excl. VAT.",
       "legal": "Before you order, read the <terms>terms of service</terms> and the <dpa>data processing agreement</dpa>.",
       "custom": "Need your own domain or higher limits? <contact>Contact us</contact>."
@@ -99,6 +100,7 @@
       "business": { "name": "Business", "for": "For a busier website." },
       "pro": { "name": "Pro", "for": "For high traffic, without the Spexsol badge." }
     },
+    "preparing": "SpexSol Chatbot is in preparation and cannot be ordered yet. The packages and prices below are what we plan to offer. Want to know when it launches? <contact>Contact us</contact>.",
     "banner": {
       "success": "If you completed checkout, your chatbot is being set up. Check your email: the sign-in link arrives within a few minutes.",
       "cancelled": "Checkout was cancelled and nothing was charged. The packages are below.",

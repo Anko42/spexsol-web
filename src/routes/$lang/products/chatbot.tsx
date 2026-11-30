@@ -12,6 +12,7 @@ import {
   EMAIL_PATTERN,
   PACKAGES,
   RETURN_URL,
+  SALES_OPEN,
   checkoutUrl,
   parseCheckout,
   parsePeriod,
@@ -54,7 +55,16 @@ function ChatbotPage() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 pt-28 sm:px-6 sm:pt-32">
-      {checkout && (
+      {!SALES_OPEN && (
+        <p className="mb-8 rounded-[16px] bg-surface p-4 text-[15px] leading-6 text-fg shadow-[0_0_0_1px_var(--line)] sm:p-5">
+          <Trans
+            t={t}
+            i18nKey="chatbot.preparing"
+            components={{ contact: <Link to="/$lang/contact" params={{ lang }} className={linkClass} /> }}
+          />
+        </p>
+      )}
+      {SALES_OPEN && checkout && (
         <p
           role="status"
           tabIndex={-1}
@@ -164,12 +174,16 @@ function ChatbotPage() {
                 </li>
               </ul>
               <div className="mt-8">
-                <Button asChild size="lg" variant={pkg.id === 'business' ? 'accent' : 'outline'}>
-                  <a href={checkoutUrl(pkg.id, period, lang)}>
-                    {t('chatbot.pricing.buy')}
-                    <ButtonArrow />
-                  </a>
-                </Button>
+                {SALES_OPEN ? (
+                  <Button asChild size="lg" variant={pkg.id === 'business' ? 'accent' : 'outline'}>
+                    <a href={checkoutUrl(pkg.id, period, lang)}>
+                      {t('chatbot.pricing.buy')}
+                      <ButtonArrow />
+                    </a>
+                  </Button>
+                ) : (
+                  <p className="label inline-flex h-12 items-center">{t('chatbot.pricing.soon')}</p>
+                )}
               </div>
             </li>
           ))}
@@ -204,38 +218,40 @@ function ChatbotPage() {
         <Faq items={faq} />
       </section>
 
-      <section aria-labelledby="comeback-title" className="mt-24 max-w-[40rem]">
-        <SectionHead
-          id="comeback-title"
-          title={t('chatbot.comeback.title')}
-          description={t('chatbot.comeback.body')}
-        />
-        {/* Native GET form: the checkout service validates and answers; nothing is sent through this site. */}
-        <form method="get" action={RETURN_URL} className="mt-6 flex flex-col gap-2">
-          <Label htmlFor="comeback-email">{t('chatbot.comeback.label')}</Label>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Input
-              id="comeback-email"
-              type="email"
-              name="email"
-              required
-              maxLength={254}
-              autoComplete="email"
-              pattern={EMAIL_PATTERN}
-              placeholder={t('chatbot.comeback.placeholder')}
-              aria-describedby="comeback-hint"
-              className="user-invalid:shadow-[inset_0_0_0_1px_var(--danger)]"
-            />
-            <input type="hidden" name="lang" value={lang} />
-            <Button type="submit" size="lg" variant="outline">
-              {t('chatbot.comeback.submit')}
-            </Button>
-          </div>
-          <p id="comeback-hint" className="label">
-            {t('chatbot.comeback.hint')}
-          </p>
-        </form>
-      </section>
+      {SALES_OPEN && (
+        <section aria-labelledby="comeback-title" className="mt-24 max-w-[40rem]">
+          <SectionHead
+            id="comeback-title"
+            title={t('chatbot.comeback.title')}
+            description={t('chatbot.comeback.body')}
+          />
+          {/* Native GET form: the checkout service validates and answers; nothing is sent through this site. */}
+          <form method="get" action={RETURN_URL} className="mt-6 flex flex-col gap-2">
+            <Label htmlFor="comeback-email">{t('chatbot.comeback.label')}</Label>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Input
+                id="comeback-email"
+                type="email"
+                name="email"
+                required
+                maxLength={254}
+                autoComplete="email"
+                pattern={EMAIL_PATTERN}
+                placeholder={t('chatbot.comeback.placeholder')}
+                aria-describedby="comeback-hint"
+                className="user-invalid:shadow-[inset_0_0_0_1px_var(--danger)]"
+              />
+              <input type="hidden" name="lang" value={lang} />
+              <Button type="submit" size="lg" variant="outline">
+                {t('chatbot.comeback.submit')}
+              </Button>
+            </div>
+            <p id="comeback-hint" className="label">
+              {t('chatbot.comeback.hint')}
+            </p>
+          </form>
+        </section>
+      )}
     </div>
   )
 }

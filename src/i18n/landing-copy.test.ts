@@ -651,10 +651,27 @@ test('AC-815 comeback field has a pattern and a localized placeholder', () => {
   assert.equal(loc('sk', 'products').chatbot?.comeback?.placeholder, 'meno@firma.sk')
 })
 
-test('AC-816 home row marks the chatbot as available', () => {
+test('AC-816 home row marks the chatbot as available or in preparation, by the sales flag', () => {
   const [en, sk] = ['en', 'sk'].map((l) => loc(l, 'home').work ?? {})
   assert.equal(en.available, 'Available')
   assert.equal(sk.available, 'Dostupné')
-  for (const w of [en, sk]) assert.doesNotMatch(sp(w.subtitle ?? ''), /These are not projects|Nejde o projekty/)
-  assert.ok(read('../routes/$lang/index.tsx').includes("status={t('work.available')}"), 'home passes the status')
+  assert.equal(en.preparing, 'In preparation')
+  assert.equal(sk.preparing, 'Pripravujeme')
+  for (const w of [en, sk])
+    for (const k of ['subtitle', 'subtitlePreparing'])
+      assert.doesNotMatch(sp(w[k] ?? ''), /These are not projects|Nejde o projekty/)
+  const home = read('../routes/$lang/index.tsx')
+  assert.ok(home.includes("status={t(SALES_OPEN ? 'work.available' : 'work.preparing')}"), 'home passes the status')
+  assert.ok(home.includes("t(SALES_OPEN ? 'work.subtitle' : 'work.subtitlePreparing')"), 'home picks the subtitle')
+})
+
+test('chatbot sales flag: off by default, product page hides buying when off', () => {
+  const page = read('../routes/$lang/products/chatbot.tsx')
+  for (const s of ['{!SALES_OPEN && (', '{SALES_OPEN && checkout && (', '{SALES_OPEN ? (', '{SALES_OPEN && (\n        <section aria-labelledby="comeback-title"'])
+    assert.ok(page.includes(s), s)
+  for (const l of ['en', 'sk']) {
+    const c = loc(l, 'products').chatbot
+    assert.ok(c.preparing.includes('<contact>') && c.preparing.includes('</contact>'), `${l} preparing link`)
+    assert.ok(c.pricing.soon, `${l} soon`)
+  }
 })

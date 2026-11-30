@@ -1,6 +1,7 @@
 import { pageHead } from '~/utils/seo'
 import { Link, createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
+import { SALES_OPEN } from '~/lib/chatbot'
 import { Hero } from '~/components/site/Hero'
 import { FullPicture } from '~/components/site/FullPicture'
 import { ContactSection } from '~/components/site/ContactSection'
@@ -54,12 +55,12 @@ function Home() {
           <SectionHead
             id="work-title"
             title={t('work.title')}
-            description={t('work.subtitle')}
+            description={t(SALES_OPEN ? 'work.subtitle' : 'work.subtitlePreparing')}
           />
           <ul className="mt-8 border-b border-line">
             {products.map((product) => (
               <li key={product.slug}>
-                <ProductCard product={product} status={t('work.available')} />
+                <ProductCard product={product} status={t(SALES_OPEN ? 'work.available' : 'work.preparing')} />
               </li>
             ))}
             {caseStudies.filter((c) => !heroProof.includes(c)).slice(0, 3).map((c) => (

@@ -10,6 +10,10 @@ export const PACKAGES = [
 export type Plan = (typeof PACKAGES)[number]['id']
 export type Period = 'month' | 'year'
 
+// Feature flag, read at build time. Anything but 'on' shows the chatbot as in preparation:
+// no buy links, no checkout banner, no comeback form. `?.` because node --test has no import.meta.env.
+export const SALES_OPEN = import.meta.env?.VITE_CHATBOT_SALES === 'on'
+
 const CHECKOUT_URL = 'https://chatbot.spexsol.sk/checkout'
 export const RETURN_URL = `${CHECKOUT_URL}/return`
 

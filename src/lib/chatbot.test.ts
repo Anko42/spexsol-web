@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { EMAIL_PATTERN, PACKAGES, RETURN_URL, checkoutUrl, parseCheckout, parsePeriod } from './chatbot.ts'
+import { EMAIL_PATTERN, PACKAGES, RETURN_URL, SALES_OPEN, checkoutUrl, parseCheckout, parsePeriod } from './chatbot.ts'
 
 const products = (l: string) =>
   JSON.parse(readFileSync(new URL(`../i18n/locales/${l}/products.json`, import.meta.url), 'utf8'))
@@ -51,4 +51,8 @@ test('AC-815 email pattern matches the checkout service rule', () => {
   const re = new RegExp(`^(?:${EMAIL_PATTERN})$`, 'v')
   for (const ok of ['a@b.co', 'first.last+tag@sub.company.sk', 'A_B%C-D@x-y.com']) assert.match(ok, re)
   for (const bad of ['a@b', 'a@b.c', 'a b@c.com', '@b.com', 'a@b.c0m', 'a@@b.com']) assert.doesNotMatch(bad, re)
+})
+
+test('sales flag is off unless VITE_CHATBOT_SALES=on at build time', () => {
+  assert.equal(SALES_OPEN, false)
 })

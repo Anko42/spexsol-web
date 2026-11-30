@@ -90,6 +90,7 @@
       "badgeOn": "Nápis „Vytvoril Spexsol“ v okne chatu",
       "badgeOff": "Bez nápisu Spexsol v okne chatu",
       "buy": "Vyskúšať zadarmo",
+      "soon": "Čoskoro",
       "terms": "14 dní zadarmo, potrebná platobná karta, zrušenie kedykoľvek. Len pre firmy. Ceny sú bez DPH.",
       "legal": "Pred objednávkou si prečítajte <terms>obchodné podmienky</terms> a <dpa>zmluvu o spracúvaní osobných údajov</dpa>.",
       "custom": "Potrebujete vlastnú doménu alebo vyššie limity? <contact>Napíšte nám</contact>."
@@ -99,6 +100,7 @@
       "business": { "name": "Business", "for": "Pre web s väčšou návštevnosťou." },
       "pro": { "name": "Pro", "for": "Pre veľkú návštevnosť, bez nápisu Spexsol." }
     },
+    "preparing": "SpexSol Chatbot pripravujeme a zatiaľ sa nedá objednať. Balíky a ceny nižšie sú tie, ktoré plánujeme ponúkať. Chcete vedieť, kedy ho spustíme? <contact>Napíšte nám</contact>.",
     "banner": {
       "success": "Ak ste dokončili objednávku, váš chatbot sa pripravuje. Skontrolujte si e‑mail, prihlasovací odkaz príde o pár minút.",
       "cancelled": "Objednávku ste zrušili a nič sa nezaúčtovalo. Balíky nájdete nižšie.",

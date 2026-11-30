@@ -164,6 +164,8 @@
     "title": "Products & case studies",
     "subtitle": "Our chatbot is a product you can buy today. The case studies are proposed solutions and one internal system in production, each with its status; none is a project delivered to a client.",
     "available": "Available",
+    "preparing": "In preparation",
+    "subtitlePreparing": "Our chatbot is a product in preparation. The case studies are proposed solutions and one internal system in production, each with its status; none is a project delivered to a client.",
     "all": "All case studies"
   },
   "studio": {
