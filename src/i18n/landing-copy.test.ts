@@ -463,3 +463,79 @@ test('AC-710 organization description is localized', () => {
   assert.ok(e?.trim() && s?.trim())
   assert.notEqual(s, e)
 })
+
+const LEGAL_DOCS = ['chatbotTerms', 'chatbotDpa'] as const
+type Section = { heading?: unknown; paragraphs?: unknown; items?: unknown }
+const sectionsOf = (d: { sections?: Section[] } | undefined): Section[] => d?.sections ?? []
+const joined = (o: unknown) => strings(o ?? {}).map(([, v]) => sp(v)).join('\n')
+
+test('AC-801 chatbot legal pages exist with a date and the shared provider block', () => {
+  for (const doc of LEGAL_DOCS) {
+    const en = loc('en', 'legal')[doc]
+    const sk = loc('sk', 'legal')[doc]
+    for (const d of [en, sk]) {
+      const f = flat(d ?? {})
+      for (const k of ['title', 'lastUpdated', 'intro', 'related', 'meta.title', 'meta.description'])
+        assert.ok(String(f[k] ?? '').trim(), `${doc}.${k}`)
+      const sections = sectionsOf(d)
+      assert.ok(sections.length >= 15, `${doc} has ${sections.length} sections`)
+      for (const s of sections) {
+        assert.match(String(s.heading ?? ''), /^\d+\. /)
+        assert.ok(Array.isArray(s.paragraphs) && Array.isArray(s.items), String(s.heading))
+      }
+      for (const [k, v] of strings(d ?? {})) assert.doesNotMatch(v, /draft|template|návrh|šablón|koncept/i, k)
+    }
+    assert.notEqual(sk?.title, en?.title)
+  }
+  const docSrc = new URL('../components/legal/LegalDocument.tsx', import.meta.url)
+  const src = existsSync(docSrc) ? readFileSync(docSrc, 'utf8') : ''
+  assert.ok(src.includes('terms.sections.contact.company'), 'provider block: company')
+  assert.ok(src.includes('terms.sections.contact.ico'), 'provider block: ico')
+  for (const r of ['chatbot-terms', 'chatbot-dpa']) {
+    const p = new URL(`../routes/$lang/${r}.tsx`, import.meta.url)
+    assert.ok(existsSync(p) && readFileSync(p, 'utf8').includes('LegalDocument'), r)
+  }
+})
+
+test('AC-802 terms state the billing lifecycle', () => {
+  for (const l of ['en', 'sk']) {
+    const text = joined(loc(l, 'legal').chatbotTerms)
+    for (const re of [/\b14\b/, /\b15\b/, /\b30\b/, /Stripe/, /EUR/]) assert.match(text, re, `${l} ${re}`)
+    assert.ok(text.includes(`https://spexsol.sk/${l}/chatbot-dpa`), `${l} names the DPA address`)
+  }
+  const en = joined(loc('en', 'legal').chatbotTerms)
+  assert.match(en, /companies|business/i)
+  assert.match(en, /Slovak/)
+  assert.match(joined(loc('sk', 'legal').chatbotTerms), /Slovensk/)
+})
+
+test('AC-803 dpa names roles and sub-processors', () => {
+  const expected: Record<string, RegExp[]> = {
+    en: [/controller/i, /processor/i, /48 hours/, /audit/i],
+    sk: [/prevádzkovateľ/i, /sprostredkovateľ/i, /48 hod/, /audit/i],
+  }
+  const names = ['Stripe', 'Anthropic', 'Resend']
+  for (const [l, res] of Object.entries(expected)) {
+    const dpa = loc(l, 'legal').chatbotDpa
+    const text = joined(dpa)
+    for (const n of names) assert.ok(text.includes(n), `${l} ${n}`)
+    const subs = sectionsOf(dpa).find((s) => names.every((n) => joined(s.items).includes(n)))
+    assert.equal(Array.isArray(subs?.items) ? subs.items.length : 0, 4, `${l} sub-processor items`)
+    for (const re of res) assert.match(text, re, `${l} ${re}`)
+  }
+})
+
+test('AC-804 only the two known placeholders', () => {
+  const allowed = ['TODO(F7-HOSTING)', 'TODO(F7-BACKUP-RETENTION)']
+  const todos = (l: string) =>
+    LEGAL_DOCS.flatMap((d) => joined(loc(l, 'legal')[d]).match(/TODO\([^)]*\)/g) ?? []).sort()
+  const [en, sk] = [todos('en'), todos('sk')]
+  assert.ok(en.length > 0, 'en has the placeholders')
+  for (const m of [...en, ...sk]) assert.ok(allowed.includes(m), m)
+  assert.deepEqual(sk, en)
+  for (const l of ['en', 'sk'])
+    for (const d of LEGAL_DOCS) {
+      const text = joined(loc(l, 'legal')[d])
+      assert.ok(!text.includes('57004196') && !text.includes('Bojničky'), `${l} ${d} repeats company data`)
+    }
+})
