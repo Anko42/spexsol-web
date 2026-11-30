@@ -4,7 +4,154 @@
     "lastUpdatedLabel": "Last updated",
     "lastUpdated": "November 30, 2026",
     "intro": "These terms govern the SpexSol Chatbot service, which SpexSol s. r. o. provides to companies. Please read them before you start a subscription.",
-    "sections": [],
+    "sections": [
+      {
+        "heading": "1. Parties and Scope",
+        "paragraphs": [
+          "These terms form a contract between SpexSol s. r. o. (\"SpexSol\", \"we\") and the company that orders the service (\"customer\", \"you\"). Our company details are listed at the end of this page.",
+          "The service is an AI chatbot for the customer's website. Each customer gets its own instance at <name>.chatbot.spexsol.sk, with a dashboard for settings, content and conversations.",
+          "These terms cover the chatbot service only. The Terms of Use at https://spexsol.sk/en/terms-of-use continue to apply to our website itself."
+        ],
+        "items": []
+      },
+      {
+        "heading": "2. Companies Only",
+        "paragraphs": [
+          "We offer the service only to businesses. By ordering, you declare that you act in the course of your business or profession, not as a consumer, and that the person ordering may act for the customer.",
+          "Consumer protection rules, including the right to withdraw from a distance contract, therefore do not apply."
+        ],
+        "items": []
+      },
+      {
+        "heading": "3. The Contract",
+        "paragraphs": [
+          "The contract is formed when you complete Stripe Checkout and tick the box confirming that you accept these terms.",
+          "The Data Processing Agreement at https://spexsol.sk/en/chatbot-dpa is part of the contract. It governs the personal data we process for you when we run the chatbot."
+        ],
+        "items": []
+      },
+      {
+        "heading": "4. Service and Packages",
+        "paragraphs": [
+          "The packages, their prices and their message limits are shown on the product page at the time of the order. Limits apply per calendar month, counted in UTC.",
+          "When the monthly limit is reached, the chatbot refuses new messages until the first day of the next month. The owner of the instance gets an email warning. You can move to a higher package at any time.",
+          "In the Start and Business packages, the chat widget shows a small SpexSol badge. The Pro package has no badge.",
+          "The price includes the use of the AI model. A daily technical usage limit also applies to protect the service against abuse."
+        ],
+        "items": []
+      },
+      {
+        "heading": "5. Free Trial",
+        "paragraphs": [
+          "A new customer gets a 14-day free trial. A payment card is required to start it.",
+          "Unless you cancel during the trial, the first payment is charged on day 15. If that payment fails, section 8 applies.",
+          "Each customer can use the free trial only once."
+        ],
+        "items": []
+      },
+      {
+        "heading": "6. Price and Payment",
+        "paragraphs": [
+          "Prices are in EUR and do not include VAT. VAT is added as required by law; where the reverse charge applies, the customer accounts for the VAT.",
+          "You pay monthly or yearly in advance, as chosen at checkout. Payments are collected by Stripe, which also issues the invoices.",
+          "We may change prices with at least 30 days' notice by email. A new price applies from the first billing period that starts after the notice period ends."
+        ],
+        "items": []
+      },
+      {
+        "heading": "7. Changing the Package and Cancelling",
+        "paragraphs": [
+          "You change the package or cancel the subscription in the billing portal, opened from the Billing link in the dashboard.",
+          "A cancellation takes effect at the end of the paid period. Until then you can undo it in the billing portal. After that the service is paused and section 9 applies.",
+          "We do not refund a billing period that has already started."
+        ],
+        "items": []
+      },
+      {
+        "heading": "8. Non-Payment",
+        "paragraphs": [
+          "If a payment fails, Stripe retries it for up to 14 days. The service keeps running during that time.",
+          "If the payment still fails, we pause the service. The widget on your website then shows that the chat is not available, and the dashboard offers only billing and data export.",
+          "If you pay within 30 days of the pause, the service resumes with your settings and data unchanged."
+        ],
+        "items": []
+      },
+      {
+        "heading": "9. Removal and Data Export",
+        "paragraphs": [
+          "If the service stays paused for 30 days, we email an export of your data to the owner of the instance and then delete the instance and its database.",
+          "If you come back within those 30 days, we restore the same instance. No new free trial is available in that case."
+        ],
+        "items": []
+      },
+      {
+        "heading": "10. Your Obligations",
+        "paragraphs": [],
+        "items": [
+          "You must have the rights to all content you give the chatbot, such as your website, documents and answers.",
+          "You must use the service lawfully and not for spam, deception or illegal content.",
+          "You are the controller of the personal data of your website visitors. You must inform them about the chat and how their data is processed, for example in your privacy policy.",
+          "You must keep access to the dashboard safe and tell us without delay if you suspect misuse."
+        ]
+      },
+      {
+        "heading": "11. AI Answers",
+        "paragraphs": [
+          "The chatbot writes its answers with an AI model. Answers may be incomplete or wrong.",
+          "You are responsible for the content of your knowledge base and should check the answers regularly.",
+          "Answers are not professional advice, for example legal, medical or financial advice."
+        ],
+        "items": []
+      },
+      {
+        "heading": "12. Availability and Support",
+        "paragraphs": [
+          "We make reasonable efforts to keep the service available, but we do not guarantee any particular uptime. Maintenance or outages may interrupt the service.",
+          "We provide support by email (see section 17)."
+        ],
+        "items": []
+      },
+      {
+        "heading": "13. Intellectual Property",
+        "paragraphs": [
+          "The software, the service and their design remain ours. For the term of the subscription you get a non-exclusive, non-transferable right to use the service.",
+          "Your content remains yours. You allow us to use it only to provide the service to you."
+        ],
+        "items": []
+      },
+      {
+        "heading": "14. Liability",
+        "paragraphs": [
+          "Our total liability under this contract is limited to the fees you paid in the 12 months before the event that caused the damage.",
+          "We are not liable for indirect loss or lost profit.",
+          "Nothing in these terms limits liability that Slovak law does not allow to be limited."
+        ],
+        "items": []
+      },
+      {
+        "heading": "15. Changes to These Terms",
+        "paragraphs": [
+          "We may change these terms. We will email the owner of the instance at least 30 days before a change takes effect.",
+          "If you do not agree with the change, you can cancel the subscription before it takes effect."
+        ],
+        "items": []
+      },
+      {
+        "heading": "16. Governing Law",
+        "paragraphs": [
+          "These terms are governed by Slovak law. Disputes are decided by the competent courts of the Slovak Republic.",
+          "These terms are published in Slovak and English. If the two versions differ, the Slovak version prevails."
+        ],
+        "items": []
+      },
+      {
+        "heading": "17. Contact",
+        "paragraphs": [
+          "For questions about the service or these terms, contact us using the details below."
+        ],
+        "items": []
+      }
+    ],
     "related": "The data processing agreement is part of these terms:",
     "meta": {
       "title": "SpexSol Chatbot Terms of Service — SpexSol",

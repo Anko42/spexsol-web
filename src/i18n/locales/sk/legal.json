@@ -4,7 +4,154 @@
     "lastUpdatedLabel": "Posledná aktualizácia",
     "lastUpdated": "30. novembra 2026",
     "intro": "Tieto obchodné podmienky upravujú službu SpexSol Chatbot, ktorú spoločnosť SpexSol s. r. o. poskytuje podnikateľom. Prečítajte si ich, prosím, pred objednaním predplatného.",
-    "sections": [],
+    "sections": [
+      {
+        "heading": "1. Zmluvné strany a rozsah",
+        "paragraphs": [
+          "Tieto podmienky upravujú zmluvný vzťah medzi spoločnosťou SpexSol s. r. o. („SpexSol“, „my“) a spoločnosťou, ktorá si službu objedná („zákazník“, „vy“). Naše identifikačné údaje sú uvedené na konci tejto stránky.",
+          "Službou je chatbot s umelou inteligenciou pre webovú stránku zákazníka. Každý zákazník dostane vlastnú inštanciu na adrese <názov>.chatbot.spexsol.sk s administračným rozhraním na nastavenia, obsah a konverzácie.",
+          "Tieto podmienky sa vzťahujú len na službu chatbota. Na našu webovú stránku sa naďalej vzťahujú Podmienky používania zverejnené na https://spexsol.sk/sk/terms-of-use."
+        ],
+        "items": []
+      },
+      {
+        "heading": "2. Len pre podnikateľov",
+        "paragraphs": [
+          "Službu ponúkame výlučne podnikateľom. Objednávkou vyhlasujete, že konáte v rámci svojej podnikateľskej činnosti alebo povolania, nie ako spotrebiteľ, a že osoba, ktorá objednávku vykonáva, je oprávnená konať za zákazníka.",
+          "Predpisy na ochranu spotrebiteľa vrátane práva odstúpiť od zmluvy uzavretej na diaľku sa preto neuplatňujú."
+        ],
+        "items": []
+      },
+      {
+        "heading": "3. Uzavretie zmluvy",
+        "paragraphs": [
+          "Zmluva je uzavretá dokončením objednávky v Stripe Checkout, pri ktorom zaškrtnutím políčka potvrdíte súhlas s týmito podmienkami.",
+          "Súčasťou zmluvy je Zmluva o spracúvaní osobných údajov zverejnená na https://spexsol.sk/sk/chatbot-dpa. Upravuje spracúvanie osobných údajov, ktoré pre vás vykonávame pri prevádzke chatbota."
+        ],
+        "items": []
+      },
+      {
+        "heading": "4. Služba a balíky",
+        "paragraphs": [
+          "Balíky, ich ceny a limity správ sú uvedené na stránke produktu v čase objednávky. Limity platia za kalendárny mesiac určený podľa času UTC.",
+          "Po dosiahnutí mesačného limitu chatbot odmieta nové správy až do prvého dňa nasledujúceho mesiaca. Vlastník inštancie dostane upozornenie e-mailom. Na vyšší balík môžete prejsť kedykoľvek.",
+          "V balíkoch Start a Business sa v okne chatu zobrazuje malé označenie SpexSol. Balík Pro toto označenie nemá.",
+          "Cena zahŕňa používanie AI modelu. Na ochranu služby pred zneužitím platí aj denný technický limit používania."
+        ],
+        "items": []
+      },
+      {
+        "heading": "5. Bezplatné skúšobné obdobie",
+        "paragraphs": [
+          "Nový zákazník má 14-dňové bezplatné skúšobné obdobie. Na jeho začatie je potrebná platobná karta.",
+          "Ak predplatné počas skúšobného obdobia nezrušíte, prvá platba sa strhne 15. deň. Ak sa táto platba nepodarí, postupuje sa podľa článku 8.",
+          "Každý zákazník môže skúšobné obdobie využiť len raz."
+        ],
+        "items": []
+      },
+      {
+        "heading": "6. Cena a platby",
+        "paragraphs": [
+          "Ceny sú uvedené v EUR bez DPH. DPH sa pripočíta podľa platných predpisov; ak sa uplatní prenesenie daňovej povinnosti, daň odvádza zákazník.",
+          "Platíte mesačne alebo ročne vopred podľa voľby pri objednávke. Platby prijíma spoločnosť Stripe, ktorá vystavuje aj faktúry.",
+          "Ceny môžeme zmeniť po oznámení e-mailom najmenej 30 dní vopred. Nová cena platí od prvého fakturačného obdobia, ktoré začne po uplynutí tejto lehoty."
+        ],
+        "items": []
+      },
+      {
+        "heading": "7. Zmena balíka a zrušenie predplatného",
+        "paragraphs": [
+          "Balík zmeníte alebo predplatné zrušíte vo fakturačnom portáli, ktorý otvoríte odkazom Billing v administračnom rozhraní.",
+          "Zrušenie nadobúda účinnosť koncom zaplateného obdobia. Dovtedy ho môžete vo fakturačnom portáli odvolať. Potom sa služba pozastaví a postupuje sa podľa článku 9.",
+          "Platba za začaté fakturačné obdobie sa nevracia."
+        ],
+        "items": []
+      },
+      {
+        "heading": "8. Neuhradená platba",
+        "paragraphs": [
+          "Ak sa platba nepodarí, Stripe ju opakuje najviac 14 dní. Služba počas tejto doby funguje ďalej.",
+          "Ak platba nie je uhradená ani potom, službu pozastavíme. Okno chatu na vašej stránke potom oznamuje, že chat nie je dostupný, a administračné rozhranie ponúka len fakturáciu a export údajov.",
+          "Ak platbu uhradíte do 30 dní od pozastavenia, služba sa obnoví bez zmeny nastavení a údajov."
+        ],
+        "items": []
+      },
+      {
+        "heading": "9. Odstránenie služby a export údajov",
+        "paragraphs": [
+          "Ak je služba pozastavená 30 dní, pošleme vlastníkovi inštancie e-mailom export údajov a potom inštanciu aj jej databázu vymažeme.",
+          "Ak sa vrátite v rámci týchto 30 dní, obnovíme vám tú istú inštanciu. Nové bezplatné skúšobné obdobie vám v takom prípade nevzniká."
+        ],
+        "items": []
+      },
+      {
+        "heading": "10. Povinnosti zákazníka",
+        "paragraphs": [],
+        "items": [
+          "Musíte mať práva ku všetkému obsahu, ktorý chatbotu poskytnete, napríklad k webovej stránke, dokumentom a odpovediam.",
+          "Službu musíte používať v súlade s právnymi predpismi, nie na rozosielanie spamu, klamanie ani šírenie nezákonného obsahu.",
+          "Vo vzťahu k osobným údajom návštevníkov vašej stránky ste prevádzkovateľom. Návštevníkov musíte o chate a spracúvaní ich údajov informovať, napríklad vo svojich zásadách ochrany osobných údajov.",
+          "Prístup do administračného rozhrania musíte chrániť a podozrenie zo zneužitia nám bezodkladne oznámiť."
+        ]
+      },
+      {
+        "heading": "11. Odpovede umelej inteligencie",
+        "paragraphs": [
+          "Chatbot tvorí odpovede pomocou AI modelu. Odpovede môžu byť neúplné alebo nesprávne.",
+          "Za obsah svojej znalostnej databázy zodpovedáte vy a odpovede by ste mali pravidelne kontrolovať.",
+          "Odpovede nie sú odborným poradenstvom, napríklad právnym, zdravotným ani finančným."
+        ],
+        "items": []
+      },
+      {
+        "heading": "12. Dostupnosť a podpora",
+        "paragraphs": [
+          "Vynakladáme primerané úsilie, aby bola služba dostupná, nezaručujeme však žiadnu konkrétnu mieru dostupnosti. Údržba alebo výpadok môžu službu prerušiť.",
+          "Podporu poskytujeme e-mailom (kontakt je uvedený v článku 17)."
+        ],
+        "items": []
+      },
+      {
+        "heading": "13. Duševné vlastníctvo",
+        "paragraphs": [
+          "Softvér, služba a ich dizajn zostávajú naším vlastníctvom. Počas trvania predplatného máte nevýhradné a neprenosné právo službu používať.",
+          "Váš obsah zostáva vaším vlastníctvom. Oprávňujete nás používať ho len na poskytovanie služby vám."
+        ],
+        "items": []
+      },
+      {
+        "heading": "14. Zodpovednosť za škodu",
+        "paragraphs": [
+          "Naša celková zodpovednosť podľa tejto zmluvy je obmedzená sumou poplatkov, ktoré ste zaplatili za 12 mesiacov pred udalosťou, ktorá škodu spôsobila.",
+          "Nezodpovedáme za nepriamu škodu ani ušlý zisk.",
+          "Tieto podmienky neobmedzujú zodpovednosť v rozsahu, v akom ju slovenské právo obmedziť nedovoľuje."
+        ],
+        "items": []
+      },
+      {
+        "heading": "15. Zmeny podmienok",
+        "paragraphs": [
+          "Tieto podmienky môžeme zmeniť. Vlastníkovi inštancie to oznámime e-mailom najmenej 30 dní pred účinnosťou zmeny.",
+          "Ak so zmenou nesúhlasíte, môžete predplatné zrušiť pred jej účinnosťou."
+        ],
+        "items": []
+      },
+      {
+        "heading": "16. Rozhodné právo",
+        "paragraphs": [
+          "Tieto podmienky sa riadia právom Slovenskej republiky. Spory rozhodujú príslušné súdy Slovenskej republiky.",
+          "Podmienky sú zverejnené v slovenskom a anglickom jazyku. V prípade rozporu má prednosť slovenské znenie."
+        ],
+        "items": []
+      },
+      {
+        "heading": "17. Kontakt",
+        "paragraphs": [
+          "Otázky k službe alebo k týmto podmienkam nám pošlite na kontaktné údaje uvedené nižšie."
+        ],
+        "items": []
+      }
+    ],
     "related": "Súčasťou týchto podmienok je:",
     "meta": {
       "title": "Obchodné podmienky služby SpexSol Chatbot — SpexSol",
