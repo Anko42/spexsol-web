@@ -10,7 +10,7 @@
         "paragraphs": [
           "Tieto podmienky upravujú zmluvný vzťah medzi spoločnosťou SpexSol s. r. o. („SpexSol“, „my“) a spoločnosťou, ktorá si službu objedná („zákazník“, „vy“). Naše identifikačné údaje sú uvedené na konci tejto stránky.",
           "Službou je chatbot s umelou inteligenciou pre webovú stránku zákazníka. Každý zákazník dostane vlastnú inštanciu na adrese <názov>.chatbot.spexsol.sk s administračným rozhraním na nastavenia, obsah a konverzácie.",
-          "Tieto podmienky sa vzťahujú len na službu chatbota. Na našu webovú stránku sa naďalej vzťahujú Podmienky používania zverejnené na https://spexsol.sk/sk/terms-of-use."
+          "Tieto podmienky sa vzťahujú len na službu chatbota. Na našu webovú stránku sa naďalej vzťahujú [[terms]]."
         ],
         "items": []
       },
@@ -26,7 +26,7 @@
         "heading": "3. Uzavretie zmluvy",
         "paragraphs": [
           "Zmluva je uzavretá dokončením objednávky v Stripe Checkout, pri ktorom zaškrtnutím políčka potvrdíte súhlas s týmito podmienkami.",
-          "Súčasťou zmluvy je Zmluva o spracúvaní osobných údajov zverejnená na https://spexsol.sk/sk/chatbot-dpa. Upravuje spracúvanie osobných údajov, ktoré pre vás vykonávame pri prevádzke chatbota."
+          "Súčasťou zmluvy je [[chatbotDpa]]. Upravuje spracúvanie osobných údajov, ktoré pre vás vykonávame pri prevádzke chatbota."
         ],
         "items": []
       },
@@ -34,7 +34,7 @@
         "heading": "4. Služba a balíky",
         "paragraphs": [
           "Balíky, ich ceny a limity správ sú uvedené na stránke produktu v čase objednávky. Limity platia za kalendárny mesiac určený podľa času UTC.",
-          "Po dosiahnutí mesačného limitu chatbot odmieta nové správy až do prvého dňa nasledujúceho mesiaca. Vlastník inštancie dostane upozornenie e-mailom. Na vyšší balík môžete prejsť kedykoľvek.",
+          "Po dosiahnutí mesačného limitu chatbot odmieta nové správy až do prvého dňa nasledujúceho mesiaca. Vlastník inštancie dostane upozornenie e‑mailom. Na vyšší balík môžete prejsť kedykoľvek.",
           "V balíkoch Start a Business sa v okne chatu zobrazuje malé označenie SpexSol. Balík Pro toto označenie nemá.",
           "Cena zahŕňa používanie AI modelu. Na ochranu služby pred zneužitím platí aj denný technický limit používania."
         ],
@@ -54,7 +54,7 @@
         "paragraphs": [
           "Ceny sú uvedené v EUR bez DPH. DPH sa pripočíta podľa platných predpisov; ak sa uplatní prenesenie daňovej povinnosti, daň odvádza zákazník.",
           "Platíte mesačne alebo ročne vopred podľa voľby pri objednávke. Platby prijíma spoločnosť Stripe, ktorá vystavuje aj faktúry.",
-          "Ceny môžeme zmeniť po oznámení e-mailom najmenej 30 dní vopred. Nová cena platí od prvého fakturačného obdobia, ktoré začne po uplynutí tejto lehoty."
+          "Ceny môžeme zmeniť po oznámení e‑mailom najmenej 30 dní vopred. Nová cena platí od prvého fakturačného obdobia, ktoré začne po uplynutí tejto lehoty."
         ],
         "items": []
       },
@@ -79,7 +79,7 @@
       {
         "heading": "9. Odstránenie služby a export údajov",
         "paragraphs": [
-          "Ak je služba pozastavená 30 dní, pošleme vlastníkovi inštancie e-mailom export údajov (bez súborov, ktoré ste nahrali) a potom inštanciu aj jej databázu vymažeme.",
+          "Ak je služba pozastavená 30 dní, pošleme vlastníkovi inštancie e‑mailom export údajov (bez súborov, ktoré ste nahrali) a potom inštanciu aj jej databázu vymažeme.",
           "Ak sa vrátite v rámci týchto 30 dní, obnovíme vám tú istú inštanciu. Nové bezplatné skúšobné obdobie vám v takom prípade nevzniká."
         ],
         "items": []
@@ -107,7 +107,7 @@
         "heading": "12. Dostupnosť a podpora",
         "paragraphs": [
           "Vynakladáme primerané úsilie, aby bola služba dostupná, nezaručujeme však žiadnu konkrétnu mieru dostupnosti. Údržba alebo výpadok môžu službu prerušiť.",
-          "Podporu poskytujeme e-mailom (kontakt je uvedený v článku 17)."
+          "Podporu poskytujeme e‑mailom (kontakt je uvedený v článku 17)."
         ],
         "items": []
       },
@@ -131,7 +131,7 @@
       {
         "heading": "15. Zmeny podmienok",
         "paragraphs": [
-          "Tieto podmienky môžeme zmeniť. Vlastníkovi inštancie to oznámime e-mailom najmenej 30 dní pred účinnosťou zmeny.",
+          "Tieto podmienky môžeme zmeniť. Vlastníkovi inštancie to oznámime e‑mailom najmenej 30 dní pred účinnosťou zmeny.",
           "Ak so zmenou nesúhlasíte, môžete predplatné zrušiť pred jej účinnosťou."
         ],
         "items": []
@@ -152,7 +152,7 @@
         "items": []
       }
     ],
-    "related": "Súčasťou týchto podmienok je:",
+    "related": "Súčasťou týchto podmienok je [[chatbotDpa]].",
     "meta": {
       "title": "Obchodné podmienky služby SpexSol Chatbot — SpexSol",
       "description": "Podmienky služby SpexSol Chatbot pre firmy: skúšobné obdobie, platby, pozastavenie, odstránenie a zodpovednosť."
@@ -168,7 +168,7 @@
         "heading": "1. Zmluvné strany a ich postavenie",
         "paragraphs": [
           "Zákazník je prevádzkovateľom osobných údajov spracúvaných v jeho inštancii chatbota. SpexSol s. r. o. je sprostredkovateľom.",
-          "Pri údajoch o účte a fakturácii samotného zákazníka je SpexSol prevádzkovateľom. Toto spracúvanie upravujú naše Zásady ochrany osobných údajov zverejnené na https://spexsol.sk/sk/privacy-policy."
+          "Pri údajoch o účte a fakturácii samotného zákazníka je SpexSol prevádzkovateľom. Toto spracúvanie upravujú naše [[privacy]]."
         ],
         "items": []
       },
@@ -198,8 +198,8 @@
         ],
         "items": [
           "text konverzácií;",
-          "meno, e-mail, telefónne číslo a poznámku z formulára pre záujemcov vrátane času udelenia súhlasu;",
-          "prihlasovací e-mail zamestnancov zákazníka;",
+          "meno, e‑mail, telefónne číslo a poznámku z formulára pre záujemcov vrátane času udelenia súhlasu;",
+          "prihlasovací e‑mail zamestnancov zákazníka;",
           "technické údaje o požiadavkách, napríklad IP adresu, na ochranu služby pred zneužitím."
         ]
       },
@@ -238,13 +238,13 @@
         "heading": "8. Ďalší sprostredkovatelia",
         "paragraphs": [
           "Zákazník udeľuje všeobecné povolenie na zapojenie ďalších sprostredkovateľov uvedených nižšie.",
-          "O pridaní alebo výmene ďalšieho sprostredkovateľa informujeme vlastníka inštancie e-mailom najmenej 30 dní vopred. Ak zákazník nesúhlasí, môže predplatné zrušiť pred účinnosťou zmeny.",
+          "O pridaní alebo výmene ďalšieho sprostredkovateľa informujeme vlastníka inštancie e‑mailom najmenej 30 dní vopred. Ak zákazník nesúhlasí, môže predplatné zrušiť pred účinnosťou zmeny.",
           "Každého ďalšieho sprostredkovateľa zaväzujeme povinnosťami na ochranu osobných údajov rovnocennými s touto zmluvou."
         ],
         "items": [
           "TODO(F7-HOSTING) (EÚ) — servery a zálohy, na ktorých služba beží.",
           "Anthropic Ireland, Limited (Írsko) — AI model chatu. Dostáva konverzáciu a časti znalostnej databázy použité na odpoveď, spracúva ich na vytvorenie odpovede a nepoužíva ich na trénovanie modelov. Údaje môžu byť spracúvané v Spojených štátoch; prenos je krytý štandardnými zmluvnými doložkami Európskej komisie v dodatku spoločnosti Anthropic o spracúvaní údajov.",
-          "Plus Five Five, Inc. (Resend, Spojené štáty) — doručovanie e-mailov: prihlasovacie odkazy, upozornenia, odkazy na obnovenie zrušeného predplatného a export údajov pred odstránením. Prenos je krytý štandardnými zmluvnými doložkami v dodatku spoločnosti Resend o spracúvaní údajov.",
+          "Plus Five Five, Inc. (Resend, Spojené štáty) — doručovanie e‑mailov: prihlasovacie odkazy, upozornenia, odkazy na obnovenie zrušeného predplatného a export údajov pred odstránením. Prenos je krytý štandardnými zmluvnými doložkami v dodatku spoločnosti Resend o spracúvaní údajov.",
           "Stripe Payments Europe, Limited (Írsko) — platby, faktúry a fakturačné údaje zákazníka. Stripe môže údaje prenášať spoločnosti Stripe, LLC v Spojených štátoch podľa svojho dodatku o prenose údajov."
         ]
       },
@@ -274,7 +274,7 @@
       {
         "heading": "12. Vymazanie a vrátenie údajov",
         "paragraphs": [
-          "Po skončení služby pošleme vlastníkovi inštancie e-mailom export údajov (bez súborov, ktoré zákazník nahral) a potom inštanciu aj jej databázu vymažeme.",
+          "Po skončení služby pošleme vlastníkovi inštancie e‑mailom export údajov (bez súborov, ktoré zákazník nahral) a potom inštanciu aj jej databázu vymažeme.",
           "Kópiu exportu si neponechávame.",
           "Pri odstránení inštancie vymažeme aj jej lokálne zálohy. Zálohy uložené mimo servera zaniknú do TODO(F7-BACKUP-RETENTION).",
           "Konverzácie sa automaticky vymažú 90 dní od ich vytvorenia. Kontakty záujemcov uchovávame, kým ich zákazník nevymaže.",
@@ -306,7 +306,10 @@
         "items": []
       }
     ],
-    "related": "Táto zmluva je súčasťou:",
+    "related": "Táto zmluva dopĺňa [[chatbotTerms]] a je ich súčasťou.",
+    "cta": {
+      "heading": "Máte otázky k spracúvaniu údajov?"
+    },
     "meta": {
       "title": "Zmluva o spracúvaní osobných údajov pre SpexSol Chatbot — SpexSol",
       "description": "Ako SpexSol ako sprostredkovateľ spracúva osobné údaje pre zákazníkov služby SpexSol Chatbot podľa článku 28 GDPR."

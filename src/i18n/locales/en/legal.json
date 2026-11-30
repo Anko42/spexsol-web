@@ -10,7 +10,7 @@
         "paragraphs": [
           "These terms form a contract between SpexSol s. r. o. (\"SpexSol\", \"we\") and the company that orders the service (\"customer\", \"you\"). Our company details are listed at the end of this page.",
           "The service is an AI chatbot for the customer's website. Each customer gets its own instance at <name>.chatbot.spexsol.sk, with a dashboard for settings, content and conversations.",
-          "These terms cover the chatbot service only. The Terms of Use at https://spexsol.sk/en/terms-of-use continue to apply to our website itself."
+          "These terms cover the chatbot service only. The [[terms]] continue to apply to our website itself."
         ],
         "items": []
       },
@@ -26,7 +26,7 @@
         "heading": "3. The Contract",
         "paragraphs": [
           "The contract is formed when you complete Stripe Checkout and tick the box confirming that you accept these terms.",
-          "The Data Processing Agreement at https://spexsol.sk/en/chatbot-dpa is part of the contract. It governs the personal data we process for you when we run the chatbot."
+          "The [[chatbotDpa]] is part of the contract. It governs the personal data we process for you when we run the chatbot."
         ],
         "items": []
       },
@@ -152,7 +152,7 @@
         "items": []
       }
     ],
-    "related": "The data processing agreement is part of these terms:",
+    "related": "The [[chatbotDpa]] is part of these terms.",
     "meta": {
       "title": "SpexSol Chatbot Terms of Service — SpexSol",
       "description": "Terms for companies using SpexSol Chatbot: free trial, payment, pausing, removal and liability."
@@ -168,7 +168,7 @@
         "heading": "1. Parties and Roles",
         "paragraphs": [
           "The customer is the controller of the personal data processed in its chatbot instance. SpexSol s. r. o. is the processor.",
-          "For the customer's own account and billing data, SpexSol is a controller. Our Privacy Policy at https://spexsol.sk/en/privacy-policy covers that processing."
+          "For the customer's own account and billing data, SpexSol is a controller. Our [[privacy]] covers that processing."
         ],
         "items": []
       },
@@ -306,7 +306,10 @@
         "items": []
       }
     ],
-    "related": "This agreement is part of:",
+    "related": "This agreement supplements and forms part of the [[chatbotTerms]].",
+    "cta": {
+      "heading": "Questions about data processing?"
+    },
     "meta": {
       "title": "SpexSol Chatbot Data Processing Agreement — SpexSol",
       "description": "How SpexSol processes personal data as a processor for SpexSol Chatbot customers under Article 28 GDPR."
