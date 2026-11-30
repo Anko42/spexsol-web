@@ -11,7 +11,8 @@
 - `/$lang/chatbot-dpa` — SpexSol Chatbot data processing agreement (part of the chatbot terms)
 
 ## Chatbot terms and DPA
-- Content: top-level keys `chatbotTerms` and `chatbotDpa` in both `legal.json`, shape `{ title, lastUpdatedLabel, lastUpdated, intro, sections: [{ heading, paragraphs: string[], items: string[] }], related, meta: { title, description } }`. `items` is always present (may be `[]`); headings carry their number. Add or reorder sections in the array; no code change.
+- Content: top-level keys `chatbotTerms` and `chatbotDpa` in both `legal.json`, shape `{ title, lastUpdatedLabel, lastUpdated, intro, sections: [{ heading, paragraphs: string[], items: string[] }], related, meta: { title, description } }`. `items` is always present (may be `[]`); headings carry their number. Add or reorder sections in the array; no code change. Optional `cta.heading` overrides the bottom box heading (falls back to `terms.cta.heading`).
+- Cross-references: write `[[terms]]`, `[[privacy]]`, `[[chatbotTerms]]` or `[[chatbotDpa]]` in a paragraph or in `related`; it renders as a link to that page in the same language, labelled with the document's `title` (so the sentence must read with the title in nominative). No plain URLs.
 - Rendered by `src/components/legal/LegalDocument.tsx`. The provider block reuses `terms.sections.contact.*`, so company details live only in the Terms of Use keys.
 - **Lawyer gate:** both documents are templates until a lawyer has reviewed them in both languages. Before go-live, `grep -c "TODO(F7" src/i18n/locales/*/legal.json` must print `0` (hosting provider, off-site backup retention) and `lastUpdated` must be bumped. See `docs/plans/F7.md` Go-live.
 
