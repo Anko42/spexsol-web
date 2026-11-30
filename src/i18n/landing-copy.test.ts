@@ -675,3 +675,135 @@ test('chatbot sales flag: off by default, product page hides buying when off', (
     assert.ok(c.pricing.soon, `${l} soon`)
   }
 })
+
+const NBSP = ' '
+const SIMPLE = { en: [/a few days to 2 weeks/, /2 to 8 weeks/], sk: [/niekoľko dní až 2 týždne/, /2 až 8 týždňov/] }
+const priceTier = (g: string) => (cs as { priceTier?: (g: string) => string }).priceTier?.(g)
+const pricing = (l: string) => loc(l, 'caseStudies').pricing ?? {}
+
+test('AC-822 from-price in the hero line and meta, not on home', async () => {
+  for (const l of ['en', 'sk']) assert.ok(String(loc(l, 'products').chatbot?.from ?? '').includes('{{price}}'), l)
+  assert.ok(chatbotRoute().includes("t('chatbot.from', { price: price.format(PACKAGES[0].month) })"), 'hero line')
+  assert.match(sp(loc('en', 'products').chatbot?.meta?.description ?? ''), /From €60 per month/)
+  assert.match(sp(loc('sk', 'products').chatbot?.meta?.description ?? ''), /Od 60 € mesačne/)
+  assert.ok(String(loc('sk', 'products').chatbot?.meta?.description ?? '').includes(`60${NBSP}€`), 'raw sk nbsp')
+  const { products } = await import('../data/products.ts')
+  const tagline = products.find((p) => p.slug === 'chatbot')?.tagline
+  for (const l of ['en', 'sk'] as const) assert.doesNotMatch(tagline?.[l] ?? '', /€|\d/, `tagline.${l}`)
+})
+
+test('AC-823 setup offer under the packages', () => {
+  const [en, sk] = ['en', 'sk'].map((l) => String(loc(l, 'products').chatbot?.pricing?.setup ?? ''))
+  for (const re of [/€300 one-off/, /free/]) assert.match(sp(en), re)
+  for (const re of [/300 € jednorazovo/, /zadarmo/]) assert.match(sp(sk), re)
+  for (const s of [en, sk]) assert.ok(s.includes('<contact>') && s.includes('</contact>'), s)
+  assert.ok(chatbotRoute().includes('i18nKey="chatbot.pricing.setup"'), 'route uses setup')
+})
+
+test('AC-824 chatbot that acts shows in both sales states', () => {
+  const want = {
+    en: { price: [/€1,500 one-off/, /package/] },
+    sk: { price: [/1 500 € jednorazovo/, /balík/] },
+  }
+  for (const l of ['en', 'sk'] as const) {
+    const a = loc(l, 'products').chatbot?.actions ?? {}
+    assert.equal(a.items?.length, 5, `${l} items`)
+    for (const re of want[l].price) assert.match(sp(a.price ?? ''), re, `${l} price`)
+    for (const re of SIMPLE[l]) assert.match(sp(a.timeframe ?? ''), re, `${l} timeframe`)
+    assert.ok(String(a.contact ?? '').includes('<contact>') && String(a.contact).includes('</contact>'), `${l} contact`)
+  }
+  const src = chatbotRoute()
+  const [p, a, f] = ['pricing-title', 'actions-title', 'faq-title'].map((s) => src.indexOf(s))
+  assert.ok(p > 0 && p < a && a < f, 'pricing < actions < faq')
+  assert.doesNotMatch(src, /SALES_OPEN[^\n]*\n\s*<section aria-labelledby="actions-title"/)
+})
+
+test('AC-825 price tier comes from the group', () => {
+  assert.equal(priceTier('live'), 'automation')
+  assert.equal(priceTier('workflow'), 'automation')
+  assert.equal(priceTier('ai'), 'individual')
+  const tier = (slug: string) => priceTier(cs.getCaseStudyBySlug(slug)?.group ?? '')
+  assert.equal(tier('jarvis'), 'automation')
+  assert.equal(tier('fieldflow'), 'automation')
+  assert.equal(tier('knowledge-assistant'), 'individual')
+  for (const c of cs.caseStudies) assert.ok(['automation', 'individual'].includes(priceTier(c.group) ?? ''), c.slug)
+  const src = read('../routes/$lang/case-studies/$slug.tsx')
+  for (const s of ['priceTier(caseStudy.group)', "t('pricing.spec.price')", "t('pricing.spec.timeframe')"])
+    assert.ok(src.includes(s), s)
+})
+
+test('AC-826 tier prices and timeframes', () => {
+  const want = { en: [/€1,500/, /VAT/], sk: [/1 500 €/, /DPH/] }
+  for (const l of ['en', 'sk'] as const) {
+    const a = pricing(l).automation ?? {}
+    for (const re of want[l]) assert.match(sp(a.price ?? ''), re, `${l} price`)
+    for (const k of ['timeframe', 'detail'])
+      for (const re of SIMPLE[l]) assert.match(sp(a[k] ?? ''), re, `${l} ${k}`)
+    for (const [k, v] of strings(pricing(l).individual ?? {})) assert.doesNotMatch(v, /\d|€/, `${l} individual.${k}`)
+  }
+  assert.ok(String(pricing('sk').automation?.price ?? '').includes(`1${NBSP}500${NBSP}€`), 'raw sk nbsp')
+  assert.equal(pricing('en').individual?.price, 'Priced individually')
+  assert.equal(pricing('sk').individual?.price, 'Individuálna cena')
+})
+
+test('AC-827 one shared pricing section before the closing CTA', () => {
+  const want = {
+    en: { audit: [/€500/, /credited against the project/], maintenance: /individually/, exVat: /VAT/ },
+    sk: { audit: [/500 €/, /odpočítame/], maintenance: /individuálne/, exVat: /DPH/ },
+  }
+  const norm = (s: unknown) => sp(String(s ?? '')).trim().toLowerCase()
+  for (const l of ['en', 'sk'] as const) {
+    const p = pricing(l)
+    for (const re of want[l].audit) assert.match(sp(p.section?.audit ?? ''), re, `${l} audit`)
+    assert.match(sp(p.section?.maintenance ?? ''), want[l].maintenance, `${l} maintenance`)
+    assert.match(sp(p.exVat ?? ''), want[l].exVat, `${l} exVat`)
+    assert.ok(norm(p.section?.label), `${l} label`)
+    assert.notEqual(norm(p.section?.label), norm(p.section?.heading), `${l} label vs heading`)
+    const c = loc(l, 'caseStudies')
+    for (const { slug } of cs.caseStudies) assert.equal(c[slug]?.pricing, undefined, `${l} ${slug}.pricing`)
+  }
+  const src = read('../routes/$lang/case-studies/$slug.tsx')
+  const i = src.indexOf('id="pricing"')
+  assert.ok(i > 0 && i < src.indexOf('<ContactLegalCTA'), 'pricing before closing CTA')
+})
+
+test('AC-828 case-study list shows every offer', () => {
+  const VOID = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']
+  const want = {
+    en: [/€60 per month/, /€300 one-off/, /€1,500 one-off/, /^from €1,500$/, /^from €1,500$/, /^priced individually$/, /^priced individually$/, /€500/],
+    sk: [/60 € mesačne/, /300 € jednorazovo/, /1 500 € jednorazovo/, /^od 1 500 €$/, /^od 1 500 €$/, /^individuálne$/, /^individuálne$/, /500 €/],
+  }
+  for (const l of ['en', 'sk'] as const) {
+    const p = pricing(l)
+    const items: { name?: string; price?: string }[] = p.list?.items ?? []
+    assert.equal(items.length, 8, `${l} items`)
+    items.forEach((it, i) => {
+      assert.ok(it.name?.trim() && it.price?.trim(), `${l} item ${i}`)
+      assert.match(sp(it.price ?? ''), want[l][i], `${l} item ${i} price`)
+    })
+    assert.ok(items[0]?.name?.includes('<chatbot>'), `${l} chatbot link`)
+    assert.ok(items[3]?.name?.includes('<jarvis>'), `${l} jarvis link`)
+    for (const [k, v] of strings(p))
+      for (const [, tag] of v.matchAll(/<\/?([a-z][\w-]*)\b/gi))
+        assert.ok(!VOID.includes(tag.toLowerCase()), `${l} pricing.${k}: <${tag}>`)
+    for (const re of SIMPLE[l]) assert.match(sp(p.list?.timeframe ?? ''), re, `${l} list.timeframe`)
+  }
+  assert.doesNotMatch(JSON.stringify(pricing('en').list?.items ?? []), /MVP|SEO/)
+  const src = read('../routes/$lang/case-studies/index.tsx')
+  for (const s of ['to="/$lang/products/chatbot"', "slug: 'jarvis'", 'pricing.exVat']) assert.ok(src.includes(s), s)
+  const pt = src.indexOf('prices-title')
+  assert.ok(pt > 0 && pt < src.indexOf('live-title'), 'prices before live')
+})
+
+test('AC-829 llms.txt states the prices', () => {
+  const txt = read('../../public/llms.txt')
+  const lines = txt.split('\n')
+  const bot = lines.find((s) => s.includes('/en/products/chatbot)')) ?? ''
+  for (const re of [/from 60 EUR per month/, /Start 60, Business 140, Pro 290/, /600, 1,400, 2,900/, /300 EUR/, /1,500 EUR/])
+    assert.match(bot, re)
+  const prices = lines.filter((s) => s.startsWith('Prices (excl. VAT):'))
+  assert.equal(prices.length, 1, 'one prices line')
+  for (const re of [/60 EUR/, /300 EUR/, /1,500 EUR/, /500 EUR/, /priced individually/, /2 to 8 weeks/])
+    assert.match(prices[0] ?? '', re)
+  assert.doesNotMatch(txt, /\b(49|119|249)\b/)
+})

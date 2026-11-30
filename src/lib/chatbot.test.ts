@@ -17,11 +17,11 @@ test('AC-811 six buy links per language', () => {
   assert.equal(RETURN_URL, 'https://chatbot.spexsol.sk/checkout/return')
 })
 
-test('AC-812 prices and limits match the package file', () => {
+test("AC-821 prices and limits match the owner's decision (replaces AC-812)", () => {
   assert.deepEqual(PACKAGES, [
-    { id: 'start', month: 49, year: 490, messages: 1000, badge: true },
-    { id: 'business', month: 119, year: 1190, messages: 3000, badge: true },
-    { id: 'pro', month: 249, year: 2490, messages: 10000, badge: false },
+    { id: 'start', month: 60, year: 600, messages: 1000, badge: true },
+    { id: 'business', month: 140, year: 1400, messages: 3000, badge: true },
+    { id: 'pro', month: 290, year: 2900, messages: 10000, badge: false },
   ])
   for (const p of PACKAGES) assert.equal(p.year, p.month * 10, p.id)
   assert.equal(parsePeriod('year'), 'year')
