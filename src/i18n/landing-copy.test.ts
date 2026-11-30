@@ -491,6 +491,22 @@ test('AC-801 chatbot legal pages exist with a date and the shared provider block
   const src = existsSync(docSrc) ? readFileSync(docSrc, 'utf8') : ''
   assert.ok(src.includes('terms.sections.contact.company'), 'provider block: company')
   assert.ok(src.includes('terms.sections.contact.ico'), 'provider block: ico')
+  // cross-references are [[doc]] markers rendered as links to the same-language route
+  const routes: Record<string, string> = {
+    terms: '/$lang/terms-of-use', privacy: '/$lang/privacy-policy',
+    chatbotTerms: '/$lang/chatbot-terms', chatbotDpa: '/$lang/chatbot-dpa',
+  }
+  for (const doc of LEGAL_DOCS) {
+    const marks = (l: string) => [...joined(loc(l, 'legal')[doc]).matchAll(/\[\[(\w+)\]\]/g)].map((m) => m[1]).sort()
+    assert.ok(marks('en').length > 0, `${doc} links other documents`)
+    assert.deepEqual(marks('sk'), marks('en'), `${doc} same links in en and sk`)
+    for (const k of marks('en')) assert.ok(src.includes(`${k}: '${routes[k]}'`), `${k} resolves to ${routes[k]}`)
+    for (const l of ['en', 'sk']) assert.ok(!joined(loc(l, 'legal')[doc]).includes('https://spexsol.sk'), `${l} ${doc} plain URL`)
+    assert.doesNotMatch(joined(loc('sk', 'legal')[doc]), /e-mail/i, `sk ${doc} uses a non-breaking hyphen`)
+  }
+  const ctas = ['en', 'sk'].map((l) => loc(l, 'legal').chatbotDpa?.cta?.heading)
+  assert.deepEqual(ctas, ['Questions about data processing?', 'Máte otázky k spracúvaniu údajov?'])
+  assert.ok(src.includes('`${doc}.cta.heading`'), 'DPA box uses its own heading key')
   for (const r of ['chatbot-terms', 'chatbot-dpa']) {
     const p = new URL(`../routes/$lang/${r}.tsx`, import.meta.url)
     const route = existsSync(p) ? readFileSync(p, 'utf8') : ''
@@ -502,8 +518,10 @@ test('AC-802 terms state the billing lifecycle', () => {
   for (const l of ['en', 'sk']) {
     const text = joined(loc(l, 'legal').chatbotTerms)
     for (const re of [/\b14\b/, /\b15\b/, /\b30\b/, /Stripe/, /EUR/]) assert.match(text, re, `${l} ${re}`)
-    assert.ok(text.includes(`https://spexsol.sk/${l}/chatbot-dpa`), `${l} names the DPA address`)
+    const contract = sectionsOf(loc(l, 'legal').chatbotTerms).find((s) => /Stripe Checkout/.test(joined(s)))
+    assert.ok(joined(contract).includes('[[chatbotDpa]]'), `${l} contract section links the DPA`)
   }
+  assert.ok(read('../components/legal/LegalDocument.tsx').includes("chatbotDpa: '/$lang/chatbot-dpa'"), 'DPA link target')
   const en = joined(loc('en', 'legal').chatbotTerms)
   assert.match(en, /companies|business/i)
   assert.match(en, /Slovak/)
