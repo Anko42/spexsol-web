@@ -577,3 +577,44 @@ test('AC-804 only the two known placeholders', () => {
       assert.ok(!text.includes('57004196') && !text.includes('Bojničky'), `${l} ${d} repeats company data`)
     }
 })
+
+const chatbotRoute = () => {
+  const u = new URL('../routes/$lang/products/chatbot.tsx', import.meta.url)
+  return existsSync(u) ? readFileSync(u, 'utf8') : ''
+}
+
+test('AC-815 comeback form posts email and lang by GET', () => {
+  const src = chatbotRoute()
+  for (const s of ['method="get"', 'action={RETURN_URL}', 'type="email"', 'name="email"', 'required', 'name="lang"', 'htmlFor='])
+    assert.ok(src.includes(s), s)
+  assert.ok(!src.includes('chatbot.spexsol.sk'), 'no checkout address literal')
+  assert.ok(!src.includes('useState'), 'no client state')
+})
+
+test('AC-816 chatbot is listed', async () => {
+  const { products } = await import('../data/products.ts')
+  const list = products.filter((p) => p.slug === 'chatbot')
+  assert.equal(list.length, 1)
+  for (const l of ['en', 'sk'] as const)
+    for (const k of ['tagline', 'description'] as const) {
+      const v = list[0]?.[k]?.[l] ?? ''
+      assert.ok(v.trim(), `${k}.${l}`)
+      if (l === 'sk') assert.doesNotMatch(v, /(?<!\p{L})[kosuvz] /iu, `${k}.sk`)
+    }
+  assert.ok(existsSync(new URL('../../public/icon-192.png', import.meta.url)), 'icon exists')
+})
+
+test('AC-817 page copy is complete in both languages', () => {
+  for (const l of ['en', 'sk']) {
+    const c = loc(l, 'products').chatbot
+    assert.equal(c?.features?.items?.length, 5, `${l} features`)
+    assert.equal(c?.faq?.items?.length, 6, `${l} faq`)
+  }
+  const en = sp(loc('en', 'products').chatbot?.pricing?.terms ?? '')
+  for (const re of [/14 days/, /card/i, /VAT/]) assert.match(en, re)
+  const sk = sp(loc('sk', 'products').chatbot?.pricing?.terms ?? '')
+  for (const re of [/14 dní/, /DPH/]) assert.match(sk, re)
+  const src = chatbotRoute()
+  for (const s of ['to="/$lang/chatbot-terms"', 'to="/$lang/chatbot-dpa"', 'to="/$lang/contact"', 'role="status"', 'checkoutUrl('])
+    assert.ok(src.includes(s), s)
+})
