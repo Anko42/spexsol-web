@@ -4,12 +4,13 @@
 
 Contact: skalicky@spexsol.sk. Replies within one business day.
 Company ID (IČO): 57004196. VAT ID (DIČ): 2122528089.
+Prices (excl. VAT): chatbot packages from 60 EUR per month; chatbot setup by SpexSol 300 EUR one-off; chatbot that takes actions from 1,500 EUR one-off plus the package; process automation from 1,500 EUR; AI assistant for a team from 1,500 EUR; AI over company data and maintenance are priced individually; audit and written plan from 500 EUR, credited against the project. Timeframes: simple work takes a few days to 2 weeks, complex work 2 to 8 weeks. Prices are shown on the chatbot page and on the case studies page.
 
 ## Pages
 
 - [Home](https://spexsol.sk/en): services, offer, FAQ, contact form
 - [Products & partnerships](https://spexsol.sk/en/products): apps and websites built, past collaborations
-  - [SpexSol Chatbot](https://spexsol.sk/en/products/chatbot): website chatbot for companies that answers from the customer's own website and documents and collects leads; one instance with its own database per customer, hosted in the EU; three monthly or yearly packages, 14-day free trial, self-service checkout
+  - [SpexSol Chatbot](https://spexsol.sk/en/products/chatbot): website chatbot for companies that answers from the customer's own website and documents and collects leads; one instance with its own database per customer, hosted in the EU; three monthly or yearly packages from 60 EUR per month excl. VAT (Start 60, Business 140, Pro 290; yearly 600, 1,400, 2,900), 14-day free trial, self-service checkout; optional setup by SpexSol for 300 EUR one-off; a chatbot that takes actions (bookings, cart, orders, CRM) from 1,500 EUR one-off plus the package
 - [Case studies](https://spexsol.sk/en/case-studies): one internal AI assistant in production (JARVIS) plus concept case studies showing problem framing and solution design
   - [FieldFlow](https://spexsol.sk/en/case-studies/fieldflow): concept (not a delivered product) for turning photographed field service reports into structured, human-reviewed records with AI-assisted extraction. Status: Concept / Planned MVP. No client, no measured results.
   - [InvoiceFlow](https://spexsol.sk/en/case-studies/invoiceflow): concept (not a delivered product) for collecting supplier invoices in one place, extracting key fields with AI assistance and routing them through human approval. Status: Concept / Planned MVP. No client, no measured results.

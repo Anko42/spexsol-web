@@ -1,5 +1,5 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { CaseStudyCard } from '~/components/case-studies/CaseStudyCard'
 import { ValueCalculator } from '~/components/case-studies/ValueCalculator'
 import { PageHeader } from '~/components/site/PageHeader'
@@ -21,11 +21,41 @@ export const Route = createFileRoute('/$lang/case-studies/')({
 function CaseStudiesIndex() {
   const lang = useLang()
   const { t } = useTranslation('caseStudies')
+  const prices = t('pricing.list.items', { returnObjects: true }) as { name: string; price: string }[]
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
       <PageHeader eyebrow={t('eyebrow')} title={t('pageTitle')} subtitle={t('pageSubtitle')} />
-      <section aria-labelledby="live-title">
+      <section aria-labelledby="prices-title">
+        <SectionHead id="prices-title" title={t('pricing.list.title')} description={t('pricing.list.intro')} />
+        <dl className="mt-8 max-w-4xl border-b border-line">
+          {prices.map((p, i) => (
+            <div key={i} className="grid grid-cols-1 gap-1 border-t border-line py-3 sm:grid-cols-2 sm:gap-6">
+              <dt className="text-[15px] leading-6 text-fg">
+                <Trans
+                  t={t}
+                  i18nKey={`pricing.list.items.${i}.name`}
+                  components={{
+                    chatbot: <Link to="/$lang/products/chatbot" params={{ lang }} className="link-underline font-medium" />,
+                    jarvis: (
+                      <Link
+                        to="/$lang/case-studies/$slug"
+                        params={{ lang, slug: 'jarvis' }}
+                        className="link-underline font-medium"
+                      />
+                    ),
+                  }}
+                />
+              </dt>
+              <dd className="text-[15px] leading-6 font-medium text-fg">{p.price}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="label mt-4">
+          {t('pricing.list.timeframe')} {t('pricing.exVat')}
+        </p>
+      </section>
+      <section aria-labelledby="live-title" className="mt-24">
         <SectionHead id="live-title" title={t('live.title')} description={t('live.intro')} />
         <div className="mt-8">
           <CaseStudyList group="live" />
