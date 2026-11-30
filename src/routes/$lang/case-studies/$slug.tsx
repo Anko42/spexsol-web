@@ -6,7 +6,7 @@ import { ContactLegalCTA } from '~/components/legal/ContactLegalCTA'
 import { PageHeader } from '~/components/site/PageHeader'
 import { SectionHead } from '~/components/site/SectionHead'
 import { Button, ButtonArrow } from '~/components/ui/button'
-import { getCaseStudyBySlug } from '~/data/case-studies'
+import { getCaseStudyBySlug, priceTier } from '~/data/case-studies'
 import { useLang } from '~/hooks/useLang'
 import { pageHead } from '~/utils/seo'
 
@@ -35,6 +35,7 @@ function CaseStudyDetail() {
   const planned = t(`${k}.value.planned`, { returnObjects: true, defaultValue: [] }) as string[]
   const principles = t(`${k}.principles.items`, { returnObjects: true }) as string[]
   const status = t(`status.${caseStudy.status}`)
+  const tier = priceTier(caseStudy.group)
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
@@ -54,6 +55,8 @@ function CaseStudyDetail() {
             </Spec>
             <Spec term={t(`${k}.spec.category`)}>{t(`${k}.category`)}</Spec>
             <Spec term={t(`${k}.spec.audience`)}>{t(`${k}.spec.audienceValue`)}</Spec>
+            <Spec term={t('pricing.spec.price')}>{t(`pricing.${tier}.price`)}</Spec>
+            <Spec term={t('pricing.spec.timeframe')}>{t(`pricing.${tier}.timeframe`)}</Spec>
           </dl>
         </div>
       </PageHeader>
@@ -113,6 +116,16 @@ function CaseStudyDetail() {
 
       <Section id="next" label={t([`${k}.sections.nextSteps`, 'sections.nextSteps'])} heading={t(`${k}.nextSteps.heading`)}>
         <Prose>{t(`${k}.nextSteps.body`)}</Prose>
+      </Section>
+
+      <Section id="pricing" label={t('pricing.section.label')} heading={t('pricing.section.heading')}>
+        <Prose>{t('pricing.section.body')}</Prose>
+        <div className="mt-6">
+          <Bullets
+            items={[t(`pricing.${tier}.detail`), t('pricing.section.audit'), t('pricing.section.maintenance')]}
+          />
+        </div>
+        <p className="label mt-4">{t('pricing.exVat')}</p>
       </Section>
 
       <div className="mt-24">

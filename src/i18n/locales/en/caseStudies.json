@@ -1250,5 +1250,68 @@
   "workflow": {
     "title": "Workflow automation",
     "intro": "Proposed solutions for everyday administration: documents converted into structured data."
+  },
+  "pricing": {
+    "spec": {
+      "price": "Price",
+      "timeframe": "Timeframe"
+    },
+    "exVat": "Prices excl. VAT.",
+    "automation": {
+      "price": "From €1,500 excl. VAT",
+      "timeframe": "Simple: a few days to 2 weeks. Complex: 2 to 8 weeks.",
+      "detail": "Automation or an AI assistant for your team starts at €1,500. A simple job takes a few days to 2 weeks, a complex one 2 to 8 weeks."
+    },
+    "individual": {
+      "price": "Priced individually",
+      "timeframe": "Agreed together with the price",
+      "detail": "An assistant like this works with your company data, so we price it individually and agree the timeframe together with the price."
+    },
+    "section": {
+      "label": "Price and timeframe",
+      "heading": "What something like this costs",
+      "body": "This case study is one example. We build automation and AI assistants around your own processes.",
+      "audit": "Audit and written plan: from €500, credited against the project.",
+      "maintenance": "Maintenance and changes after launch: priced individually."
+    },
+    "list": {
+      "title": "What it costs",
+      "intro": "So you know the starting price before you write to us.",
+      "timeframe": "Automation and assistants: a simple job takes a few days to 2 weeks, a complex one 2 to 8 weeks.",
+      "items": [
+        {
+          "name": "<chatbot>SpexSol Chatbot</chatbot>: answers from your website and documents",
+          "price": "from €60 per month"
+        },
+        {
+          "name": "Chatbot setup by us: content import, tone, testing, installing the widget",
+          "price": "€300 one-off, then the package"
+        },
+        {
+          "name": "Chatbot that acts: bookings, cart, purchase, order status, CRM",
+          "price": "from €1,500 one-off, plus the package"
+        },
+        {
+          "name": "Automation of a process, such as <jarvis>JARVIS</jarvis>",
+          "price": "from €1,500"
+        },
+        {
+          "name": "AI assistant for your team: email, invoices, CRM, documents and reports in Slack, Teams or web chat, with role-based permissions",
+          "price": "from €1,500"
+        },
+        {
+          "name": "AI over your company data",
+          "price": "priced individually"
+        },
+        {
+          "name": "Maintenance and changes",
+          "price": "priced individually"
+        },
+        {
+          "name": "Audit and written plan",
+          "price": "from €500, credited against the project"
+        }
+      ]
+    }
   }
 }

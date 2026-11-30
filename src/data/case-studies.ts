@@ -27,6 +27,9 @@ export const caseStudies: CaseStudy[] = [
   { slug: 'workflow-coordinator', status: 'concept', group: 'ai' },
 ]
 
+// The task fixes the tier by group; the copy lives under `pricing.<tier>` in caseStudies.json.
+export const priceTier = (group: CaseStudyGroup) => (group === 'ai' ? 'individual' : 'automation')
+
 export const getCaseStudyBySlug = (slug: string): CaseStudy | undefined =>
   caseStudies.find((c) => c.slug === slug)
 
