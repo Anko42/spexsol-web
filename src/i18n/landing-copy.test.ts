@@ -493,7 +493,8 @@ test('AC-801 chatbot legal pages exist with a date and the shared provider block
   assert.ok(src.includes('terms.sections.contact.ico'), 'provider block: ico')
   for (const r of ['chatbot-terms', 'chatbot-dpa']) {
     const p = new URL(`../routes/$lang/${r}.tsx`, import.meta.url)
-    assert.ok(existsSync(p) && readFileSync(p, 'utf8').includes('LegalDocument'), r)
+    const route = existsSync(p) ? readFileSync(p, 'utf8') : ''
+    for (const s of ['LegalDocument', `'/$lang/${r}'`, `'/${r}'`]) assert.ok(route.includes(s), `${r} ${s}`)
   }
 })
 
@@ -507,6 +508,25 @@ test('AC-802 terms state the billing lifecycle', () => {
   assert.match(en, /companies|business/i)
   assert.match(en, /Slovak/)
   assert.match(joined(loc('sk', 'legal').chatbotTerms), /Slovensk/)
+  // each billing step must sit in its own section, so dropping one fails
+  const rules: Record<string, Array<[RegExp, RegExp[]]>> = {
+    en: [
+      [/Trial/, [/\b14-day\b/, /day 15\b/]],
+      [/Non-Payment/, [/up to 14 days/, /within 30 days of the pause/]],
+      [/Removal/, [/paused for 30 days/, /export/]],
+    ],
+    sk: [
+      [/skúšobné/, [/14-dňové/, /15\. deň/]],
+      [/Neuhradená/, [/najviac 14 dní/, /do 30 dní od pozastavenia/]],
+      [/Odstránenie/, [/pozastavená 30 dní/, /export/]],
+    ],
+  }
+  for (const [l, list] of Object.entries(rules))
+    for (const [heading, res] of list) {
+      const s = sectionsOf(loc(l, 'legal').chatbotTerms).find((x) => heading.test(String(x.heading ?? '')))
+      const text = joined(s)
+      for (const re of res) assert.match(text, re, `${l} ${heading} ${re}`)
+    }
 })
 
 test('AC-803 dpa names roles and sub-processors', () => {
