@@ -79,7 +79,7 @@
       {
         "heading": "9. Odstránenie služby a export údajov",
         "paragraphs": [
-          "Ak je služba pozastavená 30 dní, pošleme vlastníkovi inštancie e-mailom export údajov a potom inštanciu aj jej databázu vymažeme.",
+          "Ak je služba pozastavená 30 dní, pošleme vlastníkovi inštancie e-mailom export údajov (bez súborov, ktoré ste nahrali) a potom inštanciu aj jej databázu vymažeme.",
           "Ak sa vrátite v rámci týchto 30 dní, obnovíme vám tú istú inštanciu. Nové bezplatné skúšobné obdobie vám v takom prípade nevzniká."
         ],
         "items": []
@@ -258,7 +258,7 @@
       {
         "heading": "10. Súčinnosť",
         "paragraphs": [
-          "Administračné rozhranie umožňuje zákazníkovi exportovať a vymazať údaje dotknutej osoby. Takto zákazník vybavuje žiadosti o prístup k údajom alebo o ich vymazanie.",
+          "V administračnom rozhraní môže zákazník zobraziť a vymazať jednotlivé konverzácie a kontakty záujemcov a exportovať všetky údaje. Takto zákazník vybavuje žiadosti o prístup k údajom alebo o ich vymazanie.",
           "V primeranom rozsahu zákazníkovi pomôžeme aj s ďalšími žiadosťami dotknutých osôb, s posúdením vplyvu na ochranu údajov a s predchádzajúcou konzultáciou s dozorným orgánom."
         ],
         "items": []
@@ -274,9 +274,10 @@
       {
         "heading": "12. Vymazanie a vrátenie údajov",
         "paragraphs": [
-          "Po skončení služby pošleme vlastníkovi inštancie e-mailom export údajov a potom inštanciu aj jej databázu vymažeme.",
-          "Našu šifrovanú kópiu exportu vymažeme do 30 dní.",
-          "Lokálne zálohy zaniknú do 14 dní a zálohy uložené mimo servera do TODO(F7-BACKUP-RETENTION).",
+          "Po skončení služby pošleme vlastníkovi inštancie e-mailom export údajov (bez súborov, ktoré zákazník nahral) a potom inštanciu aj jej databázu vymažeme.",
+          "Kópiu exportu si neponechávame.",
+          "Pri odstránení inštancie vymažeme aj jej lokálne zálohy. Zálohy uložené mimo servera zaniknú do TODO(F7-BACKUP-RETENTION).",
+          "Konverzácie sa automaticky vymažú 90 dní od ich vytvorenia. Kontakty záujemcov uchovávame, kým ich zákazník nevymaže.",
           "Na žiadosť zákazníka údaje vymažeme okamžite, ak ich uchovávanie nevyžaduje právny predpis."
         ],
         "items": []

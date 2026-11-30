@@ -79,7 +79,7 @@
       {
         "heading": "9. Removal and Data Export",
         "paragraphs": [
-          "If the service stays paused for 30 days, we email an export of your data to the owner of the instance and then delete the instance and its database.",
+          "If the service stays paused for 30 days, we email an export of your data (files you uploaded are not included) to the owner of the instance and then delete the instance and its database.",
           "If you come back within those 30 days, we restore the same instance. No new free trial is available in that case."
         ],
         "items": []
@@ -258,7 +258,7 @@
       {
         "heading": "10. Assistance",
         "paragraphs": [
-          "The dashboard lets the customer export and delete the data of a data subject. This is how the customer handles requests for access or erasure.",
+          "In the dashboard the customer can view and delete individual conversations and leads and export all data. This is how the customer handles requests for access or erasure.",
           "Within reason, we also help the customer with other data subject requests, data protection impact assessments and prior consultation with the supervisory authority."
         ],
         "items": []
@@ -274,9 +274,10 @@
       {
         "heading": "12. Deletion and Return",
         "paragraphs": [
-          "When the service ends, we email an export of the data to the owner of the instance and then delete the instance and its database.",
-          "We delete our encrypted copy of that export within 30 days.",
-          "Local backups expire within 14 days and off-site backups within TODO(F7-BACKUP-RETENTION).",
+          "When the service ends, we email an export of the data (files the customer uploaded are not included) to the owner of the instance and then delete the instance and its database.",
+          "We keep no copy of the export.",
+          "When the instance is removed, we also delete its local backups. Off-site backups expire within TODO(F7-BACKUP-RETENTION).",
+          "Conversations are deleted automatically 90 days after they were created. Leads are kept until the customer deletes them.",
           "On the customer's request we delete the data immediately, unless the law requires us to keep it."
         ],
         "items": []
