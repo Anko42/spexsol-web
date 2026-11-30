@@ -52,7 +52,7 @@
     "screenshot": "{{name}}, snímka obrazovky {{n}}"
   },
   "chatbot": {
-    "from": "Od {{price}} mesačne, bez DPH.",
+    "from": "<amount>Od {{price}} mesačne</amount>, bez DPH.",
     "cta": "Pozrieť balíky a ceny",
     "features": {
       "title": "Čo robí",
@@ -93,7 +93,7 @@
       "buy": "Vyskúšať zadarmo",
       "soon": "Čoskoro",
       "terms": "14 dní zadarmo, potrebná platobná karta, zrušenie kedykoľvek. Len pre firmy. Ceny sú bez DPH.",
-      "setup": "Chcete, aby sme chatbot nastavili my? Za 300 € jednorazovo nahráme váš obsah, vyladíme tón odpovedí, otestujeme ich a vložíme chat na váš web. Potom platíte už len balík. Ak si chatbot nastavíte sami, je to zadarmo. <contact>Napíšte nám</contact>.",
+      "setup": "Chcete, aby sme chatbot nastavili my? Za 300 € jednorazovo nahráme váš obsah, vyladíme tón odpovedí, otestujeme ich a vložíme chat na váš web. Potom platíte už len balík. Ak si chatbot nastavíte sami, je to zadarmo. <contact>Požiadať o nastavenie</contact>.",
       "legal": "Pred objednávkou si prečítajte <terms>obchodné podmienky</terms> a <dpa>zmluvu o spracúvaní osobných údajov</dpa>.",
       "custom": "Potrebujete vlastnú doménu alebo vyššie limity? <contact>Napíšte nám</contact>."
     },
@@ -119,16 +119,17 @@
     "actions": {
       "title": "Chatbot, ktorý aj koná",
       "intro": "Balíky vyššie odpovedajú na otázky a zbierajú kontakty. Po prepojení s vašimi systémami vie chatbot za návštevníka aj niečo vybaviť.",
-      "price": "Od 1 500 € jednorazovo bez DPH, plus balík.",
-      "timeframe": "Jednoduché prepojenie trvá niekoľko dní až 2 týždne, zložité 2 až 8 týždňov.",
-      "contact": "<contact>Napíšte nám, čo má chatbot vybaviť</contact>, a ozveme sa s cenou a termínom.",
       "items": [
         "Rezervovať termín",
         "Pridať tovar do košíka",
-        "Dokončiť nákup",
+        "Poslať návštevníka do pokladne",
         "Zistiť stav objednávky",
         "Poslať kontakt do vášho CRM"
-      ]
+      ],
+      "price": "Od 1 500 € jednorazovo bez DPH, plus balík.",
+      "timeframe": "Jednoduché prepojenie trvá niekoľko dní až 2 týždne, zložité 2 až 8 týždňov.",
+      "contact": "Napíšte nám, čo má chatbot vybaviť",
+      "reply": "Ozveme sa s cenou a termínom."
     },
     "faq": {
       "title": "Časté otázky",

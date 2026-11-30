@@ -91,7 +91,12 @@ function ChatbotPage() {
         <div className="lg:col-span-7">
           <ProductHero product={product} />
           <p className="mt-4 text-[17px] leading-7 text-fg">
-            {t('chatbot.from', { price: price.format(PACKAGES[0].month) })}
+            <Trans
+              t={t}
+              i18nKey="chatbot.from"
+              values={{ price: price.format(PACKAGES[0].month) }}
+              components={{ amount: <span className="font-semibold" /> }}
+            />
           </p>
           <div className="mt-8">
             <Button asChild size="lg" variant="accent">
@@ -195,7 +200,7 @@ function ChatbotPage() {
 
         <div className="mt-6 flex max-w-[68ch] flex-col gap-2 text-[15px] leading-6 text-fg-muted">
           <p className="text-fg">{t('chatbot.pricing.terms')}</p>
-          <p>
+          <p className="text-fg">
             <Trans
               t={t}
               i18nKey="chatbot.pricing.setup"
@@ -226,21 +231,26 @@ function ChatbotPage() {
         <SectionHead id="actions-title" title={t('chatbot.actions.title')} description={t('chatbot.actions.intro')} />
         <ul className="mt-8 grid grid-cols-1 border-b border-line sm:grid-cols-2 sm:gap-x-6">
           {actions.map((a) => (
-            <li key={a} className="border-t border-line py-5 text-[17px] font-semibold leading-7 text-fg sm:last:col-span-2">
+            <li
+              key={a}
+              className="border-t border-line py-3 text-[15px] font-medium leading-6 text-fg sm:py-5 sm:text-[17px] sm:font-semibold sm:leading-7 sm:last:col-span-2"
+            >
               {a}
             </li>
           ))}
         </ul>
         <div className="mt-6 flex max-w-[68ch] flex-col gap-2 text-[15px] leading-6 text-fg-muted">
-          <p className="text-fg">{t('chatbot.actions.price')}</p>
+          <p className="font-semibold text-fg">{t('chatbot.actions.price')}</p>
           <p>{t('chatbot.actions.timeframe')}</p>
-          <p>
-            <Trans
-              t={t}
-              i18nKey="chatbot.actions.contact"
-              components={{ contact: <Link to="/$lang/contact" params={{ lang }} className={linkClass} /> }}
-            />
-          </p>
+        </div>
+        <div className="mt-6 flex flex-col items-start gap-3">
+          <Button asChild size="lg" variant="accent">
+            <Link to="/$lang/contact" params={{ lang }}>
+              {t('chatbot.actions.contact')}
+              <ButtonArrow />
+            </Link>
+          </Button>
+          <p className="text-[15px] leading-6 text-fg-muted">{t('chatbot.actions.reply')}</p>
         </div>
       </section>
 

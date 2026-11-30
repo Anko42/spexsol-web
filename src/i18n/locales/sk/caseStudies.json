@@ -1259,12 +1259,11 @@
     "exVat": "Ceny sú bez DPH.",
     "automation": {
       "price": "Od 1\u00a0500\u00a0€ bez DPH",
-      "timeframe": "Jednoduché: niekoľko dní až 2 týždne. Zložité: 2 až 8 týždňov.",
-      "detail": "Automatizácia alebo AI asistent pre váš tím stojí od 1\u00a0500\u00a0€. Jednoduché riešenie trvá niekoľko dní až 2 týždne, zložité 2 až 8 týždňov."
+      "timeframe": "Jednoduché: niekoľko dní až 2\u00a0týždne. Zložité: 2 až 8\u00a0týždňov.",
+      "detail": "Automatizácia alebo AI asistent pre váš tím: jednoduché riešenie trvá niekoľko dní až 2\u00a0týždne, zložité 2 až 8\u00a0týždňov."
     },
     "individual": {
       "price": "Individuálna cena",
-      "timeframe": "Dohodneme spolu s\u00a0cenou",
       "detail": "Takýto asistent pracuje s\u00a0vašimi firemnými údajmi, preto cenu určujeme individuálne a termín dohodneme spolu s\u00a0ňou."
     },
     "section": {
@@ -1277,39 +1276,39 @@
     "list": {
       "title": "Koľko to stojí",
       "intro": "Aby ste poznali východiskovú cenu skôr, než nám napíšete.",
-      "timeframe": "Automatizácia a asistenti: jednoduché riešenie trvá niekoľko dní až 2 týždne, zložité 2 až 8 týždňov.",
+      "timeframe": "Automatizácia a asistenti: jednoduché riešenie trvá niekoľko dní až 2\u00a0týždne, zložité 2 až 8\u00a0týždňov.",
       "items": [
         {
-          "name": "<chatbot>SpexSol Chatbot</chatbot>: odpovedá z\u00a0vášho webu a dokumentov",
-          "price": "od 60\u00a0€ mesačne"
+          "name": "<chatbot>SpexSol Chatbot</chatbot>",
+          "price": "Od 60\u00a0€ mesačne"
         },
         {
-          "name": "Nastavenie chatbota od nás: nahratie obsahu, tón odpovedí, testovanie, vloženie na web",
+          "name": "Nastavenie chatbota od nás",
           "price": "300\u00a0€ jednorazovo, potom balík"
         },
         {
-          "name": "Chatbot, ktorý aj koná: rezervácie, košík, nákup, stav objednávky, CRM",
-          "price": "od 1\u00a0500\u00a0€ jednorazovo, plus balík"
+          "name": "Chatbot, ktorý aj koná: rezervácie, košík, objednávky",
+          "price": "Od 1\u00a0500\u00a0€ jednorazovo, plus balík"
         },
         {
           "name": "Automatizácia procesu, napríklad <jarvis>JARVIS</jarvis>",
-          "price": "od 1\u00a0500\u00a0€"
+          "price": "Od 1\u00a0500\u00a0€"
         },
         {
-          "name": "AI asistent pre váš tím: e‑maily, faktúry, CRM, dokumenty a reporty v\u00a0Slacku, Teams alebo webovom chate, s\u00a0oprávneniami podľa roly",
-          "price": "od 1\u00a0500\u00a0€"
+          "name": "AI asistent pre váš tím",
+          "price": "Od 1\u00a0500\u00a0€"
         },
         {
-          "name": "AI nad firemnými údajmi",
-          "price": "individuálne"
+          "name": "Vyhľadávanie a odpovede nad všetkými firemnými údajmi",
+          "price": "Individuálne"
         },
         {
           "name": "Údržba a zmeny",
-          "price": "individuálne"
+          "price": "Individuálne"
         },
         {
           "name": "Audit a písomný plán",
-          "price": "od 500\u00a0€, odpočítame z\u00a0ceny projektu"
+          "price": "Od 500\u00a0€, odpočítame z\u00a0ceny projektu"
         }
       ]
     }

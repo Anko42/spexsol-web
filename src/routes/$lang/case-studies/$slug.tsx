@@ -40,7 +40,7 @@ function CaseStudyDetail() {
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
       <PageHeader eyebrow={t(`${k}.eyebrow`)} title={t(`${k}.title`)} subtitle={t(`${k}.intro`)}>
-        <div className="mt-8 flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
+        <div className="mt-8 flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between">
           <Button asChild size="lg">
             <Link to="/$lang/contact" params={{ lang }}>
               {t(`${k}.cta`)}
@@ -56,7 +56,9 @@ function CaseStudyDetail() {
             <Spec term={t(`${k}.spec.category`)}>{t(`${k}.category`)}</Spec>
             <Spec term={t(`${k}.spec.audience`)}>{t(`${k}.spec.audienceValue`)}</Spec>
             <Spec term={t('pricing.spec.price')}>{t(`pricing.${tier}.price`)}</Spec>
-            <Spec term={t('pricing.spec.timeframe')}>{t(`pricing.${tier}.timeframe`)}</Spec>
+            {tier === 'automation' && (
+              <Spec term={t('pricing.spec.timeframe')}>{t('pricing.automation.timeframe')}</Spec>
+            )}
           </dl>
         </div>
       </PageHeader>
@@ -119,6 +121,7 @@ function CaseStudyDetail() {
       </Section>
 
       <Section id="pricing" label={t('pricing.section.label')} heading={t('pricing.section.heading')}>
+        <p className="mb-4 text-[17px] font-medium leading-7 text-fg">{t(`pricing.${tier}.price`)}</p>
         <Prose>{t('pricing.section.body')}</Prose>
         <div className="mt-6">
           <Bullets

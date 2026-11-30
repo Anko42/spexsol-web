@@ -21,16 +21,16 @@ export const Route = createFileRoute('/$lang/case-studies/')({
 function CaseStudiesIndex() {
   const lang = useLang()
   const { t } = useTranslation('caseStudies')
-  const prices = t('pricing.list.items', { returnObjects: true }) as { name: string; price: string }[]
+  const prices = t('pricing.list.items', { returnObjects: true }) as { price: string }[]
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
       <PageHeader eyebrow={t('eyebrow')} title={t('pageTitle')} subtitle={t('pageSubtitle')} />
       <section aria-labelledby="prices-title">
         <SectionHead id="prices-title" title={t('pricing.list.title')} description={t('pricing.list.intro')} />
-        <dl className="mt-8 max-w-4xl border-b border-line">
+        <dl className="mt-8 border-b border-line">
           {prices.map((p, i) => (
-            <div key={i} className="grid grid-cols-1 gap-1 border-t border-line py-3 sm:grid-cols-2 sm:gap-6">
+            <div key={i} className="grid grid-cols-1 gap-1 border-t border-line py-3 sm:grid-cols-[1fr_auto] sm:gap-6 sm:px-2">
               <dt className="text-[15px] leading-6 text-fg">
                 <Trans
                   t={t}
@@ -47,13 +47,12 @@ function CaseStudiesIndex() {
                   }}
                 />
               </dt>
-              <dd className="text-[15px] leading-6 font-medium text-fg">{p.price}</dd>
+              <dd className="text-[15px] font-medium leading-6 tabular-nums text-fg sm:text-right">{p.price}</dd>
             </div>
           ))}
         </dl>
-        <p className="label mt-4">
-          {t('pricing.list.timeframe')} {t('pricing.exVat')}
-        </p>
+        <p className="label mt-4">{t('pricing.list.timeframe')}</p>
+        <p className="label mt-1">{t('pricing.exVat')}</p>
       </section>
       <section aria-labelledby="live-title" className="mt-24">
         <SectionHead id="live-title" title={t('live.title')} description={t('live.intro')} />

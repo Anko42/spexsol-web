@@ -52,7 +52,7 @@
     "screenshot": "{{name}} screenshot {{n}}"
   },
   "chatbot": {
-    "from": "From {{price}} per month, excl. VAT.",
+    "from": "<amount>From {{price}} per month</amount>, excl. VAT.",
     "cta": "See packages and prices",
     "features": {
       "title": "What it does",
@@ -93,7 +93,7 @@
       "buy": "Start free trial",
       "soon": "Coming soon",
       "terms": "14 days free, card required, cancel any time. For companies only. Prices excl. VAT.",
-      "setup": "Want us to set it up for you? For €300 one-off we import your content, tune the tone, test the answers and install the widget. After that you pay only for the package. Setting it up yourself stays free. <contact>Contact us</contact>.",
+      "setup": "Want us to set it up for you? For €300 one-off we import your content, tune the tone, test the answers and install the widget. After that you pay only for the package. Setting it up yourself stays free. <contact>Ask us to set it up</contact>.",
       "legal": "Before you order, read the <terms>terms of service</terms> and the <dpa>data processing agreement</dpa>.",
       "custom": "Need your own domain or higher limits? <contact>Contact us</contact>."
     },
@@ -119,16 +119,17 @@
     "actions": {
       "title": "Chatbot that acts",
       "intro": "The packages above answer questions and collect contacts. Connected to your systems, the chatbot can also get things done for the visitor.",
-      "price": "From €1,500 one-off, excl. VAT, plus the package.",
-      "timeframe": "A simple connection takes a few days to 2 weeks, a complex one 2 to 8 weeks.",
-      "contact": "<contact>Tell us what the chatbot should do</contact> and we will reply with a price and a timeframe.",
       "items": [
         "Book an appointment",
         "Add a product to the cart",
-        "Complete a purchase",
+        "Take the visitor to checkout",
         "Check the status of an order",
         "Send a lead to your CRM"
-      ]
+      ],
+      "price": "From €1,500 one-off, excl. VAT, plus the package.",
+      "timeframe": "A simple connection takes a few days to 2 weeks, a complex one 2 to 8 weeks.",
+      "contact": "Tell us what the chatbot should do",
+      "reply": "We will reply with a price and a timeframe."
     },
     "faq": {
       "title": "Questions",

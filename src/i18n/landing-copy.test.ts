@@ -683,7 +683,8 @@ const pricing = (l: string) => loc(l, 'caseStudies').pricing ?? {}
 
 test('AC-822 from-price in the hero line and meta, not on home', async () => {
   for (const l of ['en', 'sk']) assert.ok(String(loc(l, 'products').chatbot?.from ?? '').includes('{{price}}'), l)
-  assert.ok(chatbotRoute().includes("t('chatbot.from', { price: price.format(PACKAGES[0].month) })"), 'hero line')
+  for (const x of ['i18nKey="chatbot.from"', 'values={{ price: price.format(PACKAGES[0].month) }}'])
+    assert.ok(chatbotRoute().includes(x), `hero line ${x}`)
   assert.match(sp(loc('en', 'products').chatbot?.meta?.description ?? ''), /From €60 per month/)
   assert.match(sp(loc('sk', 'products').chatbot?.meta?.description ?? ''), /Od 60 € mesačne/)
   assert.ok(String(loc('sk', 'products').chatbot?.meta?.description ?? '').includes(`60${NBSP}€`), 'raw sk nbsp')
@@ -710,9 +711,11 @@ test('AC-824 chatbot that acts shows in both sales states', () => {
     assert.equal(a.items?.length, 5, `${l} items`)
     for (const re of want[l].price) assert.match(sp(a.price ?? ''), re, `${l} price`)
     for (const re of SIMPLE[l]) assert.match(sp(a.timeframe ?? ''), re, `${l} timeframe`)
-    assert.ok(String(a.contact ?? '').includes('<contact>') && String(a.contact).includes('</contact>'), `${l} contact`)
+    for (const k of ['contact', 'reply']) assert.ok(String(a[k] ?? '').trim(), `${l} ${k}`)
+    assert.doesNotMatch(String(a.contact ?? ''), /</, `${l} contact is a button label`)
   }
   const src = chatbotRoute()
+  assert.ok(src.includes("{t('chatbot.actions.contact')}"), 'contact button')
   const [p, a, f] = ['pricing-title', 'actions-title', 'faq-title'].map((s) => src.indexOf(s))
   assert.ok(p > 0 && p < a && a < f, 'pricing < actions < faq')
   assert.doesNotMatch(src, /SALES_OPEN[^\n]*\n\s*<section aria-labelledby="actions-title"/)
@@ -728,7 +731,7 @@ test('AC-825 price tier comes from the group', () => {
   assert.equal(tier('knowledge-assistant'), 'individual')
   for (const c of cs.caseStudies) assert.ok(['automation', 'individual'].includes(priceTier(c.group) ?? ''), c.slug)
   const src = read('../routes/$lang/case-studies/$slug.tsx')
-  for (const s of ['priceTier(caseStudy.group)', "t('pricing.spec.price')", "t('pricing.spec.timeframe')"])
+  for (const s of ['priceTier(caseStudy.group)', "t('pricing.spec.price')", "t('pricing.spec.timeframe')", "tier === 'automation' && ("])
     assert.ok(src.includes(s), s)
 })
 
@@ -770,8 +773,8 @@ test('AC-827 one shared pricing section before the closing CTA', () => {
 test('AC-828 case-study list shows every offer', () => {
   const VOID = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']
   const want = {
-    en: [/€60 per month/, /€300 one-off/, /€1,500 one-off/, /^from €1,500$/, /^from €1,500$/, /^priced individually$/, /^priced individually$/, /€500/],
-    sk: [/60 € mesačne/, /300 € jednorazovo/, /1 500 € jednorazovo/, /^od 1 500 €$/, /^od 1 500 €$/, /^individuálne$/, /^individuálne$/, /500 €/],
+    en: [/€60 per month/, /€300 one-off/, /€1,500 one-off/, /^From €1,500$/, /^From €1,500$/, /^Priced individually$/, /^Priced individually$/, /€500/],
+    sk: [/60 € mesačne/, /300 € jednorazovo/, /1 500 € jednorazovo/, /^Od 1 500 €$/, /^Od 1 500 €$/, /^Individuálne$/, /^Individuálne$/, /500 €/],
   }
   for (const l of ['en', 'sk'] as const) {
     const p = pricing(l)
