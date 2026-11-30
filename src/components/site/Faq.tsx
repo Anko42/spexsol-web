@@ -1,12 +1,12 @@
 import { useTranslation } from 'react-i18next'
 
 /** Objection handling. Native <details>: keyboard and screen-reader support for free. */
-export function Faq() {
+export function Faq({ items }: { items?: Array<{ q: string; a: string }> }) {
   const { t } = useTranslation('home')
-  const items = t('faq.items', { returnObjects: true }) as Array<{ q: string; a: string }>
+  const list = items ?? (t('faq.items', { returnObjects: true }) as Array<{ q: string; a: string }>)
   return (
     <div className="divide-y divide-line-soft">
-      {items.map(({ q, a }, i) => (
+      {list.map(({ q, a }, i) => (
         <details key={q} open={i < 3} className="group py-4">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[17px] font-medium text-fg [&::-webkit-details-marker]:hidden">
             {q}

@@ -21,6 +21,7 @@ import { Route as LangChatbotDpaRouteImport } from './routes/$lang/chatbot-dpa'
 import { Route as LangAutomationAssessmentRouteImport } from './routes/$lang/automation-assessment'
 import { Route as LangProductsIndexRouteImport } from './routes/$lang/products/index'
 import { Route as LangCaseStudiesIndexRouteImport } from './routes/$lang/case-studies/index'
+import { Route as LangProductsChatbotRouteImport } from './routes/$lang/products/chatbot'
 import { Route as LangProductsSlugRouteImport } from './routes/$lang/products/$slug'
 import { Route as LangCaseStudiesSlugRouteImport } from './routes/$lang/case-studies/$slug'
 
@@ -85,6 +86,11 @@ const LangCaseStudiesIndexRoute = LangCaseStudiesIndexRouteImport.update({
   path: '/case-studies/',
   getParentRoute: () => LangRoute,
 } as any)
+const LangProductsChatbotRoute = LangProductsChatbotRouteImport.update({
+  id: '/products/chatbot',
+  path: '/products/chatbot',
+  getParentRoute: () => LangRoute,
+} as any)
 const LangProductsSlugRoute = LangProductsSlugRouteImport.update({
   id: '/products/$slug',
   path: '/products/$slug',
@@ -109,6 +115,7 @@ export interface FileRoutesByFullPath {
   '/$lang/': typeof LangIndexRoute
   '/$lang/case-studies/$slug': typeof LangCaseStudiesSlugRoute
   '/$lang/products/$slug': typeof LangProductsSlugRoute
+  '/$lang/products/chatbot': typeof LangProductsChatbotRoute
   '/$lang/case-studies/': typeof LangCaseStudiesIndexRoute
   '/$lang/products/': typeof LangProductsIndexRoute
 }
@@ -124,6 +131,7 @@ export interface FileRoutesByTo {
   '/$lang': typeof LangIndexRoute
   '/$lang/case-studies/$slug': typeof LangCaseStudiesSlugRoute
   '/$lang/products/$slug': typeof LangProductsSlugRoute
+  '/$lang/products/chatbot': typeof LangProductsChatbotRoute
   '/$lang/case-studies': typeof LangCaseStudiesIndexRoute
   '/$lang/products': typeof LangProductsIndexRoute
 }
@@ -141,6 +149,7 @@ export interface FileRoutesById {
   '/$lang/': typeof LangIndexRoute
   '/$lang/case-studies/$slug': typeof LangCaseStudiesSlugRoute
   '/$lang/products/$slug': typeof LangProductsSlugRoute
+  '/$lang/products/chatbot': typeof LangProductsChatbotRoute
   '/$lang/case-studies/': typeof LangCaseStudiesIndexRoute
   '/$lang/products/': typeof LangProductsIndexRoute
 }
@@ -159,6 +168,7 @@ export interface FileRouteTypes {
     | '/$lang/'
     | '/$lang/case-studies/$slug'
     | '/$lang/products/$slug'
+    | '/$lang/products/chatbot'
     | '/$lang/case-studies/'
     | '/$lang/products/'
   fileRoutesByTo: FileRoutesByTo
@@ -174,6 +184,7 @@ export interface FileRouteTypes {
     | '/$lang'
     | '/$lang/case-studies/$slug'
     | '/$lang/products/$slug'
+    | '/$lang/products/chatbot'
     | '/$lang/case-studies'
     | '/$lang/products'
   id:
@@ -190,6 +201,7 @@ export interface FileRouteTypes {
     | '/$lang/'
     | '/$lang/case-studies/$slug'
     | '/$lang/products/$slug'
+    | '/$lang/products/chatbot'
     | '/$lang/case-studies/'
     | '/$lang/products/'
   fileRoutesById: FileRoutesById
@@ -286,6 +298,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangCaseStudiesIndexRouteImport
       parentRoute: typeof LangRoute
     }
+    '/$lang/products/chatbot': {
+      id: '/$lang/products/chatbot'
+      path: '/products/chatbot'
+      fullPath: '/$lang/products/chatbot'
+      preLoaderRoute: typeof LangProductsChatbotRouteImport
+      parentRoute: typeof LangRoute
+    }
     '/$lang/products/$slug': {
       id: '/$lang/products/$slug'
       path: '/products/$slug'
@@ -313,6 +332,7 @@ interface LangRouteChildren {
   LangIndexRoute: typeof LangIndexRoute
   LangCaseStudiesSlugRoute: typeof LangCaseStudiesSlugRoute
   LangProductsSlugRoute: typeof LangProductsSlugRoute
+  LangProductsChatbotRoute: typeof LangProductsChatbotRoute
   LangCaseStudiesIndexRoute: typeof LangCaseStudiesIndexRoute
   LangProductsIndexRoute: typeof LangProductsIndexRoute
 }
@@ -327,6 +347,7 @@ const LangRouteChildren: LangRouteChildren = {
   LangIndexRoute: LangIndexRoute,
   LangCaseStudiesSlugRoute: LangCaseStudiesSlugRoute,
   LangProductsSlugRoute: LangProductsSlugRoute,
+  LangProductsChatbotRoute: LangProductsChatbotRoute,
   LangCaseStudiesIndexRoute: LangCaseStudiesIndexRoute,
   LangProductsIndexRoute: LangProductsIndexRoute,
 }
