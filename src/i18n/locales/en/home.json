@@ -162,7 +162,8 @@
   },
   "work": {
     "title": "Products & case studies",
-    "subtitle": "Case studies include proposed solutions and one internal system in production. Each states its status. These are not projects delivered to clients.",
+    "subtitle": "Our chatbot is a product you can buy today. The case studies are proposed solutions and one internal system in production, each with its status; none is a project delivered to a client.",
+    "available": "Available",
     "all": "All case studies"
   },
   "studio": {

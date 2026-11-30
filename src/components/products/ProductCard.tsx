@@ -5,10 +5,12 @@ import { ProductChips } from './ProductChips'
 
 interface ProductCardProps {
   product: Product
+  /** Replaces the category and platform tags with one status chip, as in CaseStudyCard. */
+  status?: string
 }
 
 /** Product as a hairline list row: icon · name + tagline · tags · arrow. */
-export function ProductCard({ product }: ProductCardProps) {
+export function ProductCard({ product, status }: ProductCardProps) {
   const lang = useLang()
 
   return (
@@ -30,9 +32,10 @@ export function ProductCard({ product }: ProductCardProps) {
         <p className="mt-1 md:line-clamp-2 text-[14px] leading-6 text-fg-muted">
           {product.tagline[lang]}
         </p>
+        {status && <span className="tag mt-2 sm:hidden">{status}</span>}
       </div>
       <div className="hidden flex-wrap gap-2 sm:flex">
-        <ProductChips product={product} />
+        {status ? <span className="tag">{status}</span> : <ProductChips product={product} />}
       </div>
       <span
         aria-hidden="true"

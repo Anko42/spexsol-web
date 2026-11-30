@@ -1,3 +1,5 @@
+import type { SupportedLanguage } from '~/i18n/config'
+
 // Mirrors chatbot/ops/packages.json by hand: a price or limit change needs both repos.
 export const PACKAGES = [
   { id: 'start', month: 49, year: 490, messages: 1000, badge: true },
@@ -11,7 +13,7 @@ export type Period = 'month' | 'year'
 const CHECKOUT_URL = 'https://chatbot.spexsol.sk/checkout'
 export const RETURN_URL = `${CHECKOUT_URL}/return`
 
-export const checkoutUrl = (plan: Plan, period: Period, lang: string) =>
+export const checkoutUrl = (plan: Plan, period: Period, lang: SupportedLanguage) =>
   `${CHECKOUT_URL}?plan=${plan}&period=${period}&lang=${lang}`
 
 const STATES = ['success', 'cancelled', 'link-sent'] as const
@@ -22,5 +24,6 @@ export const parseCheckout = (v: unknown): CheckoutState | undefined =>
 
 export const parsePeriod = (v: unknown): Period => (v === 'year' ? 'year' : 'month')
 
-// RED stub, real pattern in the next commit
-export const EMAIL_PATTERN = ''
+// Same rule as the billing service's EMAIL_RE. Browsers compile `pattern` with the v flag,
+// where a literal '-' in a class must be escaped.
+export const EMAIL_PATTERN = '[A-Za-z0-9._%+\\-]+@[A-Za-z0-9.\\-]+\\.[A-Za-z]{2,}'

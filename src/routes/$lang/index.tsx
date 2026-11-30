@@ -59,7 +59,7 @@ function Home() {
           <ul className="mt-8 border-b border-line">
             {products.map((product) => (
               <li key={product.slug}>
-                <ProductCard product={product} />
+                <ProductCard product={product} status={t('work.available')} />
               </li>
             ))}
             {caseStudies.filter((c) => !heroProof.includes(c)).slice(0, 3).map((c) => (

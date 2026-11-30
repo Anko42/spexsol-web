@@ -58,7 +58,7 @@
       "items": [
         {
           "title": "Odpovedá z vášho obsahu",
-          "body": "Prečíta si váš web a dokumenty, ktoré pridáte (PDF, Word alebo text), a odpovedá z nich návštevníkom. V administrácii môžete doplniť aj vlastné odpovede."
+          "body": "Prečíta si váš web a dokumenty, ktoré pridáte (PDF, Word (.docx) alebo text), a odpovedá z nich návštevníkom. V administrácii môžete doplniť aj vlastné odpovede."
         },
         {
           "title": "Získava kontakty",
@@ -92,7 +92,7 @@
       "buy": "Vyskúšať zadarmo",
       "terms": "14 dní zadarmo, potrebná platobná karta, zrušenie kedykoľvek. Len pre firmy. Ceny sú bez DPH.",
       "legal": "Pred objednávkou si prečítajte <terms>obchodné podmienky</terms> a <dpa>zmluvu o spracúvaní osobných údajov</dpa>.",
-      "custom": "Potrebujete vlastnú doménu alebo vyššie limity? <link>Napíšte nám</link>."
+      "custom": "Potrebujete vlastnú doménu alebo vyššie limity? <contact>Napíšte nám</contact>."
     },
     "packages": {
       "start": { "name": "Start", "for": "Pre menší web." },
@@ -100,7 +100,7 @@
       "pro": { "name": "Pro", "for": "Pre veľkú návštevnosť, bez nápisu Spexsol." }
     },
     "banner": {
-      "success": "Ďakujeme. Váš chatbot sa pripravuje. Skontrolujte si e‑mail, prihlasovací odkaz príde o pár minút.",
+      "success": "Ak ste dokončili objednávku, váš chatbot sa pripravuje. Skontrolujte si e‑mail, prihlasovací odkaz príde o pár minút.",
       "cancelled": "Objednávku ste zrušili a nič sa nezaúčtovalo. Balíky nájdete nižšie.",
       "link-sent": "Ak táto adresa patrí k zrušenému predplatnému, poslali sme na ňu odkaz na návrat. Odkaz platí 30 minút."
     },
@@ -108,6 +108,7 @@
       "title": "Už ste zákazník?",
       "body": "Ak ste predplatné zrušili a chatbot bol pozastavený pred menej ako 30 dňami, môžete obnoviť ten istý chatbot aj s údajmi. Zadajte e‑mail z objednávky a pošleme vám odkaz.",
       "label": "E‑mail z objednávky",
+      "placeholder": "meno@firma.sk",
       "hint": "Napíšte ho presne tak ako pri objednávke.",
       "submit": "Poslať odkaz"
     },
@@ -116,7 +117,7 @@
       "items": [
         {
           "q": "Ako sa chatbot dozvie o našej firme?",
-          "a": "Prečíta si váš web. V administrácii môžete pridať dokumenty (PDF, Word, text) a vlastné odpovede na časté otázky."
+          "a": "Prečíta si váš web. V administrácii môžete pridať dokumenty (PDF, Word (.docx), text) a vlastné odpovede na časté otázky."
         },
         {
           "q": "Ako ho pridám na web?",

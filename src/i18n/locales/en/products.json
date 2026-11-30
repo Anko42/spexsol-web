@@ -58,7 +58,7 @@
       "items": [
         {
           "title": "Answers from your own content",
-          "body": "It reads your website and the documents you add (PDF, Word or text) and answers visitors from them. You can also add your own answers in the dashboard."
+          "body": "It reads your website and the documents you add (PDF, Word (.docx) or text) and answers visitors from them. You can also add your own answers in the dashboard."
         },
         {
           "title": "Collects leads",
@@ -92,7 +92,7 @@
       "buy": "Start free trial",
       "terms": "14 days free, card required, cancel any time. For companies only. Prices excl. VAT.",
       "legal": "Before you order, read the <terms>terms of service</terms> and the <dpa>data processing agreement</dpa>.",
-      "custom": "Need your own domain or higher limits? <link>Contact us</link>."
+      "custom": "Need your own domain or higher limits? <contact>Contact us</contact>."
     },
     "packages": {
       "start": { "name": "Start", "for": "For a smaller website." },
@@ -100,7 +100,7 @@
       "pro": { "name": "Pro", "for": "For high traffic, without the Spexsol badge." }
     },
     "banner": {
-      "success": "Thank you. Your chatbot is being set up. Check your email: the sign-in link arrives within a few minutes.",
+      "success": "If you completed checkout, your chatbot is being set up. Check your email: the sign-in link arrives within a few minutes.",
       "cancelled": "Checkout was cancelled and nothing was charged. The packages are below.",
       "link-sent": "If this address belongs to a cancelled subscription, we have sent it a link to come back. The link is valid for 30 minutes."
     },
@@ -108,6 +108,7 @@
       "title": "Already a customer?",
       "body": "If you cancelled and your chatbot was paused less than 30 days ago, you can bring back the same chatbot with its data. Enter the email you used at checkout and we will send you a link.",
       "label": "Email used at checkout",
+      "placeholder": "name@company.com",
       "hint": "Type it exactly as you did at checkout.",
       "submit": "Send link"
     },
@@ -116,7 +117,7 @@
       "items": [
         {
           "q": "How does the chatbot learn about my company?",
-          "a": "It reads your website. In the dashboard you can add documents (PDF, Word, text) and your own answers to common questions."
+          "a": "It reads your website. In the dashboard you can add documents (PDF, Word (.docx), text) and your own answers to common questions."
         },
         {
           "q": "How do I add it to my website?",

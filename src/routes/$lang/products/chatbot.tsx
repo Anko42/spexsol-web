@@ -8,7 +8,15 @@ import { Input } from '~/components/ui/input'
 import { Label } from '~/components/ui/label'
 import { getProductBySlug } from '~/data/products'
 import { useLang } from '~/hooks/useLang'
-import { PACKAGES, RETURN_URL, checkoutUrl, parseCheckout, parsePeriod, type CheckoutState } from '~/lib/chatbot'
+import {
+  EMAIL_PATTERN,
+  PACKAGES,
+  RETURN_URL,
+  checkoutUrl,
+  parseCheckout,
+  parsePeriod,
+  type CheckoutState,
+} from '~/lib/chatbot'
 import { cn } from '~/lib/utils'
 import { pageHead } from '~/utils/seo'
 
@@ -27,6 +35,9 @@ export const Route = createFileRoute('/$lang/products/chatbot')({
 })
 
 const linkClass = 'link-underline text-fg'
+// Stable identity, so React calls it on mount only. The banner is server-rendered, so a live
+// region alone may never be announced; moving focus to it makes screen readers read it.
+const focusOnMount = (el: HTMLElement | null) => el?.focus()
 
 function ChatbotPage() {
   const { checkout, period: periodParam } = Route.useSearch()
@@ -44,7 +55,15 @@ function ChatbotPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 pt-28 sm:px-6 sm:pt-32">
       {checkout && (
-        <p role="status" className="mb-8 rounded-[16px] bg-surface p-4 text-[15px] leading-6 text-fg shadow-[0_0_0_1px_var(--line)] sm:p-5">
+        <p
+          role="status"
+          tabIndex={-1}
+          ref={focusOnMount}
+          className={cn(
+            'mb-8 rounded-[16px] p-4 text-[15px] leading-6 shadow-[0_0_0_1px_var(--line)] outline-none sm:p-5',
+            checkout === 'success' ? 'bg-grow-soft text-grow-text' : 'bg-surface text-fg',
+          )}
+        >
           {t(`chatbot.banner.${checkout}`)}
         </p>
       )}
@@ -69,7 +88,7 @@ function ChatbotPage() {
             </Button>
           </div>
         </div>
-        <div className="flex max-w-[68ch] flex-col gap-5 text-[17px] leading-8 text-fg-muted lg:col-span-5 lg:self-end">
+        <div className="flex max-w-[68ch] flex-col gap-5 text-[17px] leading-8 text-fg-muted lg:col-span-5 lg:self-center">
           {product.description[lang].split(/\n{2,}/).map((para, i) => (
             <p key={i}>{para}</p>
           ))}
@@ -78,9 +97,9 @@ function ChatbotPage() {
 
       <section aria-labelledby="features-title" className="mt-24">
         <SectionHead id="features-title" title={t('chatbot.features.title')} />
-        <ul className="mt-8 grid grid-cols-1 border-b border-line sm:grid-cols-2 sm:gap-x-6 lg:grid-cols-3">
+        <ul className="mt-8 grid grid-cols-1 border-b border-line sm:grid-cols-2 sm:gap-x-6">
           {features.map((f) => (
-            <li key={f.title} className="border-t border-line py-5">
+            <li key={f.title} className="border-t border-line py-5 sm:last:col-span-2">
               <h3 className="text-[17px] font-semibold leading-7 text-fg">{f.title}</h3>
               <p className="mt-2 text-[15px] leading-6 text-fg-muted">{f.body}</p>
             </li>
@@ -91,27 +110,30 @@ function ChatbotPage() {
       <section id="pricing" aria-labelledby="pricing-title" className="mt-24 scroll-mt-24">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHead id="pricing-title" title={t('chatbot.pricing.title')} />
-          <div className="well inline-flex gap-1 !rounded-full p-1">
-            {(['month', 'year'] as const).map((p) => (
-              <Link
-                key={p}
-                to="/$lang/products/chatbot"
-                params={{ lang }}
-                search={p === 'year' ? { period: 'year' } : {}}
-                hash="pricing"
-                resetScroll={false}
-                // exact: the router's own active mark (which forces aria-current="page")
-                // must not land on "monthly" just because {} is a subset of { period: 'year' }
-                activeOptions={{ exact: true }}
-                aria-current={p === period ? 'page' : undefined}
-                className={cn(
-                  'inline-flex h-9 items-center rounded-full px-4 text-[14px] font-medium transition-colors',
-                  p === period ? 'bg-fg text-bg' : 'text-fg-muted hover:text-fg',
-                )}
-              >
-                {t(`chatbot.pricing.${p}`)}
-              </Link>
-            ))}
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="well inline-flex gap-1 !rounded-full p-1">
+              {(['month', 'year'] as const).map((p) => (
+                <Link
+                  key={p}
+                  to="/$lang/products/chatbot"
+                  params={{ lang }}
+                  search={p === 'year' ? { period: 'year' } : {}}
+                  hash="pricing"
+                  resetScroll={false}
+                  // exact: the router's own active mark (which forces aria-current="page")
+                  // must not land on "monthly" just because {} is a subset of { period: 'year' }
+                  activeOptions={{ exact: true }}
+                  aria-current={p === period ? 'page' : undefined}
+                  className={cn(
+                    'inline-flex h-9 items-center rounded-full px-4 text-[14px] font-medium transition-colors',
+                    p === period ? 'bg-fg text-bg' : 'text-fg-muted hover:text-fg',
+                  )}
+                >
+                  {t(`chatbot.pricing.${p}`)}
+                </Link>
+              ))}
+            </div>
+            <p className="label">{t('chatbot.pricing.yearNote')}</p>
           </div>
         </div>
 
@@ -124,7 +146,7 @@ function ChatbotPage() {
               <h3 className="text-[24px] font-semibold leading-8 tracking-[-0.02em] text-fg">
                 {t(`chatbot.packages.${pkg.id}.name`)}
               </h3>
-              <p className="mt-1 text-[15px] leading-6 text-fg-muted">{t(`chatbot.packages.${pkg.id}.for`)}</p>
+              <p className="mt-1 text-[15px] leading-6 text-fg-muted md:min-h-12">{t(`chatbot.packages.${pkg.id}.for`)}</p>
               <p className="mt-6 flex flex-wrap items-baseline gap-x-2">
                 <span className="text-[36px] font-semibold leading-none tracking-[-0.03em] text-fg">
                   {price.format(pkg[period])}
@@ -133,7 +155,6 @@ function ChatbotPage() {
                   {t(`chatbot.pricing.${period === 'year' ? 'perYear' : 'perMonth'}`)} · {t('chatbot.pricing.exVat')}
                 </span>
               </p>
-              {period === 'year' && <p className="label mt-2">{t('chatbot.pricing.yearNote')}</p>}
               <ul className="mt-6 flex flex-1 flex-col gap-2.5">
                 <li className="text-[15px] leading-6 text-fg">
                   {t('chatbot.pricing.messages', { n: pkg.messages.toLocaleString(lang) })}
@@ -170,7 +191,7 @@ function ChatbotPage() {
             <Trans
               t={t}
               i18nKey="chatbot.pricing.custom"
-              components={{ link: <Link to="/$lang/contact" params={{ lang }} className={linkClass} /> }}
+              components={{ contact: <Link to="/$lang/contact" params={{ lang }} className={linkClass} /> }}
             />
           </p>
         </div>
@@ -200,11 +221,13 @@ function ChatbotPage() {
               required
               maxLength={254}
               autoComplete="email"
+              pattern={EMAIL_PATTERN}
+              placeholder={t('chatbot.comeback.placeholder')}
               aria-describedby="comeback-hint"
               className="user-invalid:shadow-[inset_0_0_0_1px_var(--danger)]"
             />
             <input type="hidden" name="lang" value={lang} />
-            <Button type="submit" size="lg">
+            <Button type="submit" size="lg" variant="outline">
               {t('chatbot.comeback.submit')}
             </Button>
           </div>
