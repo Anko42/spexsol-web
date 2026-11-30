@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/products"/>
   </url>
   <url>
+    <loc>https://spexsol.sk/en/products/chatbot</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/products/chatbot"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/products/chatbot"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/products/chatbot"/>
+  </url>
+  <url>
+    <loc>https://spexsol.sk/sk/products/chatbot</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/products/chatbot"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/products/chatbot"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spexsol.sk/en/products/chatbot"/>
+  </url>
+  <url>
     <loc>https://spexsol.sk/en/case-studies</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://spexsol.sk/en/case-studies"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://spexsol.sk/sk/case-studies"/>
