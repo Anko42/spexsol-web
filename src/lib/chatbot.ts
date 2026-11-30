@@ -2,9 +2,9 @@ import type { SupportedLanguage } from '~/i18n/config'
 
 // Mirrors chatbot/ops/packages.json by hand: a price or limit change needs both repos.
 export const PACKAGES = [
-  { id: 'start', month: 49, year: 490, messages: 1000, badge: true },
-  { id: 'business', month: 119, year: 1190, messages: 3000, badge: true },
-  { id: 'pro', month: 249, year: 2490, messages: 10000, badge: false },
+  { id: 'start', month: 60, year: 600, messages: 1000, badge: true },
+  { id: 'business', month: 140, year: 1400, messages: 3000, badge: true },
+  { id: 'pro', month: 290, year: 2900, messages: 10000, badge: false },
 ] as const
 
 export type Plan = (typeof PACKAGES)[number]['id']
