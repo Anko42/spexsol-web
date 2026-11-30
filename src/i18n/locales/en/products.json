@@ -50,5 +50,99 @@
   "alt": {
     "icon": "{{name}} app icon",
     "screenshot": "{{name}} screenshot {{n}}"
+  },
+  "chatbot": {
+    "cta": "See packages and prices",
+    "features": {
+      "title": "What it does",
+      "items": [
+        {
+          "title": "Answers from your own content",
+          "body": "It reads your website and the documents you add (PDF, Word or text) and answers visitors from them. You can also add your own answers in the dashboard."
+        },
+        {
+          "title": "Collects leads",
+          "body": "When a visitor wants to be contacted, the chat asks for a name, an email or phone number and a note, with the visitor's consent. You find them in your dashboard."
+        },
+        {
+          "title": "Its own subdomain",
+          "body": "Your chatbot and its dashboard get their own address, such as yourcompany.chatbot.spexsol.sk. You add the chat to your site with one line of code."
+        },
+        {
+          "title": "Hosted in the EU",
+          "body": "Your chatbot runs on a server in the EU. Visitor conversations are deleted after 90 days."
+        },
+        {
+          "title": "A separate database for each customer",
+          "body": "Your data is never stored together with another customer's. If you leave, we email you an export before anything is deleted."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Packages and prices",
+      "month": "Monthly",
+      "year": "Yearly",
+      "perMonth": "per month",
+      "perYear": "per year",
+      "yearNote": "Paid yearly: two months free.",
+      "exVat": "excl. VAT",
+      "messages": "{{n}} messages per month",
+      "badgeOn": "“Powered by Spexsol” in the chat window",
+      "badgeOff": "No Spexsol badge in the chat window",
+      "buy": "Start free trial",
+      "terms": "14 days free, card required, cancel any time. For companies only. Prices excl. VAT.",
+      "legal": "Before you order, read the <terms>terms of service</terms> and the <dpa>data processing agreement</dpa>.",
+      "custom": "Need your own domain or higher limits? <link>Contact us</link>."
+    },
+    "packages": {
+      "start": { "name": "Start", "for": "For a smaller website." },
+      "business": { "name": "Business", "for": "For a busier website." },
+      "pro": { "name": "Pro", "for": "For high traffic, without the Spexsol badge." }
+    },
+    "banner": {
+      "success": "Thank you. Your chatbot is being set up. Check your email: the sign-in link arrives within a few minutes.",
+      "cancelled": "Checkout was cancelled and nothing was charged. The packages are below.",
+      "link-sent": "If this address belongs to a cancelled subscription, we have sent it a link to come back. The link is valid for 30 minutes."
+    },
+    "comeback": {
+      "title": "Already a customer?",
+      "body": "If you cancelled and your chatbot was paused less than 30 days ago, you can bring back the same chatbot with its data. Enter the email you used at checkout and we will send you a link.",
+      "label": "Email used at checkout",
+      "hint": "Type it exactly as you did at checkout.",
+      "submit": "Send link"
+    },
+    "faq": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "How does the chatbot learn about my company?",
+          "a": "It reads your website. In the dashboard you can add documents (PDF, Word, text) and your own answers to common questions."
+        },
+        {
+          "q": "How do I add it to my website?",
+          "a": "Your dashboard gives you one line of code to paste into your site. It works on any website where you can add a script."
+        },
+        {
+          "q": "What happens when the monthly limit is reached?",
+          "a": "The chatbot stops answering new messages until the 1st of the next month (UTC). You get an email at 80% and at 100% of the limit. You can move to a bigger package any time in the billing portal."
+        },
+        {
+          "q": "How do I cancel?",
+          "a": "In the billing portal, linked from your dashboard. Cancellation takes effect at the end of the paid period. Before your chatbot is removed, we email you an export of your data."
+        },
+        {
+          "q": "Where is our data stored?",
+          "a": "On a server in the EU, in a database used only by your chatbot. Answers are written by a language model from Anthropic. The details are in the data processing agreement."
+        },
+        {
+          "q": "Can we use our own domain or get higher limits?",
+          "a": "Not in the self-service packages yet. Contact us and we will discuss what you need."
+        }
+      ]
+    },
+    "meta": {
+      "title": "SpexSol Chatbot: AI chat for your website — SpexSol",
+      "description": "A chatbot that answers from your website and documents and collects leads. Hosted in the EU, 14 days free."
+    }
   }
 }

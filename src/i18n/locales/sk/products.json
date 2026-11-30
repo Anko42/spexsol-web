@@ -50,5 +50,99 @@
   "alt": {
     "icon": "Ikona aplikácie {{name}}",
     "screenshot": "{{name}}, snímka obrazovky {{n}}"
+  },
+  "chatbot": {
+    "cta": "Pozrieť balíky a ceny",
+    "features": {
+      "title": "Čo robí",
+      "items": [
+        {
+          "title": "Odpovedá z vášho obsahu",
+          "body": "Prečíta si váš web a dokumenty, ktoré pridáte (PDF, Word alebo text), a odpovedá z nich návštevníkom. V administrácii môžete doplniť aj vlastné odpovede."
+        },
+        {
+          "title": "Získava kontakty",
+          "body": "Keď chce návštevník, aby ste ho kontaktovali, chat ho so súhlasom požiada o meno, e‑mail alebo telefón a poznámku. Nájdete ich v administrácii."
+        },
+        {
+          "title": "Vlastná subdoména",
+          "body": "Chatbot aj jeho administrácia majú vlastnú adresu, napríklad vasafirma.chatbot.spexsol.sk. Na web chat pridáte jedným riadkom kódu."
+        },
+        {
+          "title": "Hosting v EÚ",
+          "body": "Váš chatbot beží na serveri v EÚ. Konverzácie návštevníkov sa po 90 dňoch mažú."
+        },
+        {
+          "title": "Samostatná databáza pre každého zákazníka",
+          "body": "Vaše údaje nikdy nie sú uložené spolu s údajmi iného zákazníka. Ak odídete, pred vymazaním vám e‑mailom pošleme ich export."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Balíky a ceny",
+      "month": "Mesačne",
+      "year": "Ročne",
+      "perMonth": "mesačne",
+      "perYear": "ročne",
+      "yearNote": "Pri ročnej platbe máte dva mesiace zadarmo.",
+      "exVat": "bez DPH",
+      "messages": "{{n}} správ mesačne",
+      "badgeOn": "Nápis „Vytvoril Spexsol“ v okne chatu",
+      "badgeOff": "Bez nápisu Spexsol v okne chatu",
+      "buy": "Vyskúšať zadarmo",
+      "terms": "14 dní zadarmo, potrebná platobná karta, zrušenie kedykoľvek. Len pre firmy. Ceny sú bez DPH.",
+      "legal": "Pred objednávkou si prečítajte <terms>obchodné podmienky</terms> a <dpa>zmluvu o spracúvaní osobných údajov</dpa>.",
+      "custom": "Potrebujete vlastnú doménu alebo vyššie limity? <link>Napíšte nám</link>."
+    },
+    "packages": {
+      "start": { "name": "Start", "for": "Pre menší web." },
+      "business": { "name": "Business", "for": "Pre web s väčšou návštevnosťou." },
+      "pro": { "name": "Pro", "for": "Pre veľkú návštevnosť, bez nápisu Spexsol." }
+    },
+    "banner": {
+      "success": "Ďakujeme. Váš chatbot sa pripravuje. Skontrolujte si e‑mail, prihlasovací odkaz príde o pár minút.",
+      "cancelled": "Objednávku ste zrušili a nič sa nezaúčtovalo. Balíky nájdete nižšie.",
+      "link-sent": "Ak táto adresa patrí k zrušenému predplatnému, poslali sme na ňu odkaz na návrat. Odkaz platí 30 minút."
+    },
+    "comeback": {
+      "title": "Už ste zákazník?",
+      "body": "Ak ste predplatné zrušili a chatbot bol pozastavený pred menej ako 30 dňami, môžete obnoviť ten istý chatbot aj s údajmi. Zadajte e‑mail z objednávky a pošleme vám odkaz.",
+      "label": "E‑mail z objednávky",
+      "hint": "Napíšte ho presne tak ako pri objednávke.",
+      "submit": "Poslať odkaz"
+    },
+    "faq": {
+      "title": "Časté otázky",
+      "items": [
+        {
+          "q": "Ako sa chatbot dozvie o našej firme?",
+          "a": "Prečíta si váš web. V administrácii môžete pridať dokumenty (PDF, Word, text) a vlastné odpovede na časté otázky."
+        },
+        {
+          "q": "Ako ho pridám na web?",
+          "a": "V administrácii dostanete jeden riadok kódu, ktorý vložíte na svoj web. Funguje na každom webe, kam môžete pridať skript."
+        },
+        {
+          "q": "Čo sa stane, keď sa minie mesačný limit?",
+          "a": "Chatbot do 1. dňa nasledujúceho mesiaca (UTC) neodpovedá na nové správy. Pri 80 % a 100 % limitu vám príde e‑mail. Na väčší balík môžete prejsť kedykoľvek v platobnom portáli."
+        },
+        {
+          "q": "Ako zruším predplatné?",
+          "a": "V platobnom portáli, odkaz naň nájdete v administrácii. Zrušenie platí od konca zaplateného obdobia. Pred odstránením chatbota vám e‑mailom pošleme export údajov."
+        },
+        {
+          "q": "Kde sú uložené naše údaje?",
+          "a": "Na serveri v EÚ, v databáze, ktorú používa len váš chatbot. Odpovede píše jazykový model od spoločnosti Anthropic. Podrobnosti sú v zmluve o spracúvaní osobných údajov."
+        },
+        {
+          "q": "Môžeme mať vlastnú doménu alebo vyššie limity?",
+          "a": "Zatiaľ nie v rámci samoobslužných balíkov. Napíšte nám a dohodneme sa."
+        }
+      ]
+    },
+    "meta": {
+      "title": "SpexSol Chatbot: AI chat pre váš web — SpexSol",
+      "description": "Chatbot, ktorý odpovedá z vášho webu a dokumentov a získava kontakty. Hosting v EÚ, 14 dní zadarmo."
+    }
   }
 }
