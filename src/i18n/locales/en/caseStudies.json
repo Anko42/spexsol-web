@@ -1274,21 +1274,14 @@
       "maintenance": "Maintenance and changes after launch: priced individually."
     },
     "list": {
-      "title": "What it costs",
+      "link": "See prices",
+      "title": "What automation and AI work costs",
       "intro": "So you know the starting price before you write to us.",
       "timeframe": "Automation and assistants: a simple job takes a few days to 2 weeks, a complex one 2 to 8 weeks.",
       "items": [
         {
-          "name": "<chatbot>SpexSol Chatbot</chatbot>",
-          "price": "From €60 per month"
-        },
-        {
-          "name": "Chatbot setup by us",
-          "price": "€300 one-off, then the package"
-        },
-        {
-          "name": "Chatbot that acts: bookings, cart, orders",
-          "price": "From €1,500 one-off, plus the package"
+          "name": "Audit and written plan",
+          "price": "From €500, deducted from the project price"
         },
         {
           "name": "Process automation, such as <jarvis>JARVIS</jarvis>",
@@ -1307,8 +1300,8 @@
           "price": "Priced individually"
         },
         {
-          "name": "Audit and written plan",
-          "price": "From €500, credited against the project"
+          "name": "Ready-made website chatbot: <chatbot>SpexSol Chatbot</chatbot>",
+          "price": "From €60 per month"
         }
       ]
     }

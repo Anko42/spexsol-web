@@ -770,32 +770,36 @@ test('AC-827 one shared pricing section before the closing CTA', () => {
   assert.ok(i > 0 && i < src.indexOf('<ContactLegalCTA'), 'pricing before closing CTA')
 })
 
-test('AC-828 case-study list shows every offer', () => {
+test('AC-828 case-study list ends with the service price list', () => {
   const VOID = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']
   const want = {
-    en: [/€60 per month/, /€300 one-off/, /€1,500 one-off/, /^From €1,500$/, /^From €1,500$/, /^Priced individually$/, /^Priced individually$/, /€500/],
-    sk: [/60 € mesačne/, /300 € jednorazovo/, /1 500 € jednorazovo/, /^Od 1 500 €$/, /^Od 1 500 €$/, /^Individuálne$/, /^Individuálne$/, /500 €/],
+    en: [/€500/, /^From €1,500$/, /^From €1,500$/, /^Priced individually$/, /^Priced individually$/, /€60 per month/],
+    sk: [/500 €/, /^Od 1 500 €$/, /^Od 1 500 €$/, /^Individuálne$/, /^Individuálne$/, /60 € mesačne/],
   }
   for (const l of ['en', 'sk'] as const) {
     const p = pricing(l)
     const items: { name?: string; price?: string }[] = p.list?.items ?? []
-    assert.equal(items.length, 8, `${l} items`)
+    assert.equal(items.length, 6, `${l} items`)
     items.forEach((it, i) => {
       assert.ok(it.name?.trim() && it.price?.trim(), `${l} item ${i}`)
       assert.match(sp(it.price ?? ''), want[l][i], `${l} item ${i} price`)
     })
-    assert.ok(items[0]?.name?.includes('<chatbot>'), `${l} chatbot link`)
-    assert.ok(items[3]?.name?.includes('<jarvis>'), `${l} jarvis link`)
+    assert.ok(items[1]?.name?.includes('<jarvis>'), `${l} jarvis link`)
+    assert.ok(items[5]?.name?.includes('<chatbot>'), `${l} chatbot link`)
+    assert.ok(p.list?.link?.trim(), `${l} list.link`)
     for (const [k, v] of strings(p))
       for (const [, tag] of v.matchAll(/<\/?([a-z][\w-]*)\b/gi))
         assert.ok(!VOID.includes(tag.toLowerCase()), `${l} pricing.${k}: <${tag}>`)
     for (const re of SIMPLE[l]) assert.match(sp(p.list?.timeframe ?? ''), re, `${l} list.timeframe`)
   }
-  assert.doesNotMatch(JSON.stringify(pricing('en').list?.items ?? []), /MVP|SEO/)
-  const src = read('../routes/$lang/case-studies/index.tsx')
-  for (const s of ['to="/$lang/products/chatbot"', "slug: 'jarvis'", 'pricing.exVat']) assert.ok(src.includes(s), s)
-  const pt = src.indexOf('prices-title')
-  assert.ok(pt > 0 && pt < src.indexOf('live-title'), 'prices before live')
+  assert.doesNotMatch(JSON.stringify(pricing('en').list?.items ?? []), /MVP|SEO|setup|acts/)
+  const src = read('../components/case-studies/PriceList.tsx')
+  for (const s of ['to="/$lang/products/chatbot" hash="pricing"', "slug: 'jarvis'", 'pricing.exVat', 'id="prices"']) assert.ok(src.includes(s), s)
+  const cs = read('../routes/$lang/case-studies/index.tsx')
+  const pl = cs.indexOf('<PriceList')
+  assert.ok(cs.includes('href="#prices"'), 'jump link to prices')
+  assert.ok(pl > cs.indexOf('<ValueCalculator') && pl < cs.indexOf('indexCta'), 'prices after studies, before CTA')
+  assert.ok(!read('../routes/$lang/products/index.tsx').includes('PriceList'), 'not on products page')
 })
 
 test('AC-829 llms.txt states the prices', () => {

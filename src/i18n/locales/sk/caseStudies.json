@@ -1270,45 +1270,38 @@
       "label": "Cena a trvanie",
       "heading": "Koľko niečo také stojí",
       "body": "Táto prípadová štúdia je jeden príklad. Automatizáciu a AI asistentov staviame pre vaše vlastné procesy.",
-      "audit": "Audit a písomný plán: od 500\u00a0€, sumu odpočítame z\u00a0ceny projektu.",
+      "audit": "Audit a písomný plán: od 500\u00a0€, sumu odpočítame z\u00a0ceny projektu.",
       "maintenance": "Údržba a zmeny po spustení: individuálne."
     },
     "list": {
-      "title": "Koľko to stojí",
+      "link": "Pozrieť ceny",
+      "title": "Koľko stojí automatizácia a AI",
       "intro": "Aby ste poznali východiskovú cenu skôr, než nám napíšete.",
       "timeframe": "Automatizácia a asistenti: jednoduché riešenie trvá niekoľko dní až 2\u00a0týždne, zložité 2 až 8\u00a0týždňov.",
       "items": [
         {
-          "name": "<chatbot>SpexSol Chatbot</chatbot>",
-          "price": "Od 60\u00a0€ mesačne"
-        },
-        {
-          "name": "Nastavenie chatbota od nás",
-          "price": "300\u00a0€ jednorazovo, potom balík"
-        },
-        {
-          "name": "Chatbot, ktorý aj koná: rezervácie, košík, objednávky",
-          "price": "Od 1\u00a0500\u00a0€ jednorazovo, plus balík"
+          "name": "Audit a písomný plán",
+          "price": "Od 500 €, odpočítame z ceny projektu"
         },
         {
           "name": "Automatizácia procesu, napríklad <jarvis>JARVIS</jarvis>",
-          "price": "Od 1\u00a0500\u00a0€"
+          "price": "Od 1 500 €"
         },
         {
           "name": "AI asistent pre váš tím",
-          "price": "Od 1\u00a0500\u00a0€"
+          "price": "Od 1 500 €"
         },
         {
-          "name": "Vyhľadávanie a odpovede nad všetkými firemnými údajmi",
+          "name": "Vyhľadávanie a odpovede nad všetkými firemnými údajmi",
           "price": "Individuálne"
         },
         {
-          "name": "Údržba a zmeny",
+          "name": "Údržba a zmeny",
           "price": "Individuálne"
         },
         {
-          "name": "Audit a písomný plán",
-          "price": "Od 500\u00a0€, odpočítame z\u00a0ceny projektu"
+          "name": "Hotový chatbot na web: <chatbot>SpexSol Chatbot</chatbot>",
+          "price": "Od 60 € mesačne"
         }
       ]
     }

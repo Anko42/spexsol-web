@@ -1,7 +1,8 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
-import { Trans, useTranslation } from 'react-i18next'
+import { useTranslation } from 'react-i18next'
 import { CaseStudyCard } from '~/components/case-studies/CaseStudyCard'
 import { ValueCalculator } from '~/components/case-studies/ValueCalculator'
+import { PriceList } from '~/components/case-studies/PriceList'
 import { PageHeader } from '~/components/site/PageHeader'
 import { SectionHead } from '~/components/site/SectionHead'
 import { Button, ButtonArrow } from '~/components/ui/button'
@@ -21,40 +22,17 @@ export const Route = createFileRoute('/$lang/case-studies/')({
 function CaseStudiesIndex() {
   const lang = useLang()
   const { t } = useTranslation('caseStudies')
-  const prices = t('pricing.list.items', { returnObjects: true }) as { price: string }[]
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
-      <PageHeader eyebrow={t('eyebrow')} title={t('pageTitle')} subtitle={t('pageSubtitle')} />
-      <section aria-labelledby="prices-title">
-        <SectionHead id="prices-title" title={t('pricing.list.title')} description={t('pricing.list.intro')} />
-        <dl className="mt-8 border-b border-line">
-          {prices.map((p, i) => (
-            <div key={i} className="grid grid-cols-1 gap-1 border-t border-line py-3 sm:grid-cols-[1fr_auto] sm:gap-6 sm:px-2">
-              <dt className="text-[15px] leading-6 text-fg">
-                <Trans
-                  t={t}
-                  i18nKey={`pricing.list.items.${i}.name`}
-                  components={{
-                    chatbot: <Link to="/$lang/products/chatbot" params={{ lang }} className="link-underline font-medium" />,
-                    jarvis: (
-                      <Link
-                        to="/$lang/case-studies/$slug"
-                        params={{ lang, slug: 'jarvis' }}
-                        className="link-underline font-medium"
-                      />
-                    ),
-                  }}
-                />
-              </dt>
-              <dd className="text-[15px] font-medium leading-6 tabular-nums text-fg sm:text-right">{p.price}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="label mt-4">{t('pricing.list.timeframe')}</p>
-        <p className="label mt-1">{t('pricing.exVat')}</p>
-      </section>
-      <section aria-labelledby="live-title" className="mt-24">
+      <PageHeader eyebrow={t('eyebrow')} title={t('pageTitle')} subtitle={t('pageSubtitle')}>
+        <p className="mt-5 text-[15px]">
+          <a href="#prices" className="link-underline font-medium text-fg">
+            {t('pricing.list.link')}
+          </a>
+        </p>
+      </PageHeader>
+      <section aria-labelledby="live-title">
         <SectionHead id="live-title" title={t('live.title')} description={t('live.intro')} />
         <div className="mt-8">
           <CaseStudyList group="live" />
@@ -74,6 +52,7 @@ function CaseStudiesIndex() {
       </section>
       <ValueCalculator />
       <p className="mt-4 text-sm text-fg-muted">{t('disclosure')}</p>
+      <PriceList className="mt-24" />
       <div className="mt-10">
         <Button asChild size="lg">
           <Link to="/$lang/contact" params={{ lang }}>
